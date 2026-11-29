@@ -320,6 +320,31 @@ check("toutes les pages du sitemap existent", okFichiers);
     const c = join(d, f), r = rel ? rel + "/" + f : f;
     if (statSync(c).isDirectory()) parcourir(c, r); else if (f === "index.html" && /hreflang="ar"/.test(readFileSync(c, "utf8")) && !existsSync(join(root, "ar", r))) orphelines.push(r); } })(root, "");
   check("une adresse par langue : toute page française qui annonce une page arabe l'a bien sur le disque" + (orphelines.length ? " — " + orphelines.slice(0, 5).join(" ; ") : ""), orphelines.length === 0); }
+// 28/11/2026 (règle commune § 73 d'Ahmed : « une page = une seule langue, y compris les textes cachés ») : la carte de la Tunisie avait
+// « <title>Ariana · أريانة : 26</title> » sur les pages françaises et « aria-label="Carte de la Tunisie : …" » sur les pages arabes ;
+// « Voir comment faire » (bouton « ? » du paiement) restait en français sur ar/abonnement/. TOUTES les pages fabriquées (FR + ar/) :
+// textes CACHÉS (<title> de la page et des dessins SVG, alt, aria-label, title, placeholder, meta description / og / twitter) ;
+// page non arabe : aucune lettre arabe (sauf élément marqué lang="…" et bouton de langue) ; page arabe : aucune phrase française ;
+// aucun data-ar-<attribut> laissé (robot/langues.py attributs_langue le traite).
+{ const TEXTES_CACHES = h => { const out = []; const sans = h.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<style[\s\S]*?<\/style>/g, "");
+    for (const m of sans.matchAll(/<title\b([^>]*)>([^<]*)<\/title>/g)) if (!/\blang="ar"/.test(m[1])) out.push(["title", m[2]]);
+    for (const m of sans.matchAll(/<[a-zA-Z][^<>]*>/g)) { const b = m[0];
+      if ((/\slang="/.test(b) && !/^<html\b/i.test(b)) || /class="[^"]*\blangue-btn\b|\shreflang=|data-autre-langue/.test(b)) continue;
+      for (const a of b.matchAll(/\s(alt|aria-label|title|placeholder)="([^"]*)"/g)) out.push([a[1], a[2]]);
+      if (/^<meta\b/.test(b) && /(?:name|property)="(?:description|og:title|og:description|og:image:alt|twitter:title|twitter:description)"/.test(b)) {
+        const c = b.match(/\scontent="([^"]*)"/); if (c) out.push(["meta", c[1]]); } }
+    return out; };
+  const FRANCAIS = v => { const t = v.replace(/&[a-z#0-9]+;/gi, " "); if (/[\u0600-\u06FF]/.test(t)) return false;
+    const mots = t.match(/[A-Za-zÀ-ÿ’']{2,}/g) || [];
+    return mots.length >= 2 && /[a-zàâçéèêëîïôûù]{3}/.test(t); };
+  const pages = []; (function parcourir(d, rel) { for (const f of readdirSync(d)) { if (["node_modules", ".git", "tools", "captures"].includes(f)) continue;
+    const c = join(d, f), r = rel ? rel + "/" + f : f; if (statSync(c).isDirectory()) parcourir(c, r); else if (f === "index.html") pages.push(r); } })(root, "");
+  const fautes = [];
+  for (const p of pages) { const h = lire(p), ar = p.startsWith("ar/");
+    if (/\sdata-ar-(?:aria-label|title|alt|placeholder)=/.test(h)) fautes.push(`${p} : data-ar-… laissé`);
+    for (const [k, v] of TEXTES_CACHES(h)) if (ar ? FRANCAIS(v) : /[\u0600-\u06FF]/.test(v)) { fautes.push(`${p} : ${k} « ${v.slice(0, 50)} »`); break; } }
+  check(`une seule langue aussi dans les textes CACHÉS (titres SVG, alt, aria-label, title, placeholder, meta) : ${pages.length} pages FR + ar/`
+    + (fautes.length ? " — " + fautes.slice(0, 6).join(" ; ") : ""), pages.filter(p => p.startsWith("ar/")).length > 50 && fautes.length === 0); }
   const wa = await page("index.html", "lang=ar"), allees = []; wa.allerVers = u => allees.push(u);
   wa.document.querySelector("#entete .langue").dispatchEvent(new wa.window.Event("click"));
   check("page arabe ar/ : lang=ar, en-tête en arabe, menu vers les pages arabes, bouton de langue -> page française", wa.document.documentElement.lang === "ar"

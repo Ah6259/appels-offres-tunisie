@@ -277,3 +277,15 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   `page()`) ; elle revient seule. Pas de page par appel d'offres (donc pas de fiches expirées). Plan du site : 181 -> 179 adresses.
 - Tests (test_site.mjs, vérifiés par sabotage) : dates pas toutes du jour, date = donnees/lastmod.json, aucune page noindex dans le plan, accueil /
   gouvernorats / métiers… jamais noindex, règle des enchères, lastmod.py avec données inventées.
+
+## 28/11/2026 — une page = une seule langue, y compris les textes CACHÉS (règle commune § 73 d'Ahmed ; même méthode que l'Immobilier)
+- Défauts vus par `controle_seo.mjs` : la carte de la Tunisie avait `<title>Ariana · أريانة : 26</title>` sur les pages FRANÇAISES et
+  `aria-label="Carte de la Tunisie : …"` sur les pages `ar/` ; « Voir comment faire » (bouton « ? » du paiement, title + aria-label) et les alt des
+  écrans D17 / IZI restaient en français sur `ar/abonnement/` ; placeholders de la recherche et choix des listes (`<option>`) en français sur `ar/`.
+- Mécanisme (robot/construire_site.py) : `A(nom, fr, ar)` -> `nom="FR" data-ar-nom="AR"` (aria-label, title, alt) ; `TITRE_SVG(fr, ar)` = un
+  `<title data-l>` par langue (une balise SVG ne peut pas contenir de <span>). `robot/langues.py` `attributs_langue()` : page arabe = valeur arabe,
+  `data-ar-…` retiré des deux pages ; page arabe : placeholder pris dans `data-ar` du champ, texte d'un `<option data-ar>` en arabe (nombre gardé).
+  **Tout nouvel attribut caché avec du texte = A() ou TITRE_SVG(), jamais « FR · AR » ni du français seul.**
+- Test : « une seule langue aussi dans les textes CACHÉS » de tools/test_site.mjs (TOUTES les pages fabriquées, FR + ar/ : <title> des pages et des SVG,
+  alt, aria-label, title, placeholder, meta ; page FR sans lettre arabe hors lang="…" et bouton de langue ; page AR sans phrase française ; aucun
+  data-ar-… laissé), vérifié par 2 sabotages (attributs_langue retiré ; title arabe dans une page FR).

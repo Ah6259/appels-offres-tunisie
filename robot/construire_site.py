@@ -131,6 +131,18 @@ def numero(tid):
     return int(m.group(1)) if m else 0
 
 
+def A(nom, fr, ar):
+    """Attribut caché (aria-label, title, alt) dans LA langue de la page (28/11/2026, règle commune § 73 d'Ahmed : « une page = une
+    seule langue, y compris les textes cachés ») : valeur française + data-ar-<nom> ; robot/langues.py met la valeur arabe dans la page
+    arabe et retire data-ar-<nom> des deux pages. fr et ar = texte brut (sans balise)."""
+    return f'{nom}="{E(fr)}" data-ar-{nom}="{E(ar)}"'
+
+
+def TITRE_SVG(fr, ar):
+    """<title> d'un dessin SVG (ne peut pas contenir de <span>) : un <title> par langue, l'autre retiré par robot/langues.py (§ 73)."""
+    return f'<title data-l="fr">{E(fr)}</title><title data-l="ar">{E(ar)}</title>'
+
+
 def L(fr, ar):
     """Texte bilingue (le bon s'affiche selon la langue de la page)."""
     return f'<span data-l="fr">{fr}</span><span data-l="ar">{ar}</span>'
@@ -277,9 +289,9 @@ def carte_tunisie(comptes, racine, actif=""):
             r = max(r, 11)
         bulles.append(
             f'<a href="{racine}gouvernorat/{slug}/" class="tn-b{" vide" if not n else ""}{" actif" if slug == actif else ""}" data-gouv="{slug}">'
-            f'<title>{E(nom)} · {ar} : {n}</title><circle cx="{x}" cy="{y}" r="{r}"/>'
+            f'{TITRE_SVG(f"{nom} : {n}", f"{ar}: {n}")}<circle cx="{x}" cy="{y}" r="{r}"/>'
             + (f'<text x="{x}" y="{y}">{n}</text>' if n else "") + "</a>")
-    return (f'<svg class="carte-tn" viewBox="0 0 232 462" role="img" aria-label="Carte de la Tunisie : appels d\'offres ouverts par gouvernorat">'
+    return (f'<svg class="carte-tn" viewBox="0 0 232 462" role="img" {A("aria-label", "Carte de la Tunisie : appels d’offres ouverts par gouvernorat", "خريطة تونس: طلبات العروض المفتوحة حسب الولاية")}>'
             f'<path class="tn-terre" d="{_contour()}"/><ellipse class="tn-terre" cx="{dj[0]}" cy="{dj[1]}" rx="9" ry="6.5"/>'
             + "".join(bulles) + "</svg>")
 
@@ -877,7 +889,7 @@ def logo_appli(m):
     return f'<img src="../assets/paiement/{m.lower()}.png" alt="{m}" width="44" height="44">'
 
 
-AIDE_TRANSFERT = '<details class="aide-transfert"><summary title="Voir comment faire" aria-label="Voir comment faire">?</summary><div class="aide-images"><figure><img src="../assets/paiement/transfert-d17.svg" alt="Exemple D17 : Transfert rapide, numéro 24 321 390, montant, Envoyer" width="240" height="300" loading="lazy"><figcaption>D17</figcaption></figure><figure><img src="../assets/paiement/transfert-izi.svg" alt="Exemple IZI : Transfert, montant, numéro 24 321 390, Suivant" width="240" height="300" loading="lazy"><figcaption>IZI</figcaption></figure></div></details>'
+AIDE_TRANSFERT = '<details class="aide-transfert"><summary ' + A("title", "Voir comment faire", "كيف أفعل؟") + ' ' + A("aria-label", "Voir comment faire", "كيف أفعل؟") + '>?</summary><div class="aide-images"><figure><img src="../assets/paiement/transfert-d17.svg" ' + A("alt", "Exemple D17 : Transfert rapide, numéro 24 321 390, montant, Envoyer", "مثال D17: تحويل سريع، الرقم 24321390، المبلغ، إرسال") + ' width="240" height="300" loading="lazy"><figcaption>D17</figcaption></figure><figure><img src="../assets/paiement/transfert-izi.svg" ' + A("alt", "Exemple IZI : Transfert, montant, numéro 24 321 390, Suivant", "مثال IZI: تحويل، المبلغ، الرقم 24321390، التالي") + ' width="240" height="300" loading="lazy"><figcaption>IZI</figcaption></figure></div></details>'
 
 
 def liste_paiements(avec_code=False):
@@ -1288,7 +1300,7 @@ def construire(donnees, sortie, jour):
         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]},
         ensure_ascii=False) + "\n</script>\n"
               + '<script type="application/ld+json">\n' + json.dumps(site_ld, ensure_ascii=False) + "\n</script>\n")   # 2e : site + éditeur Clicvia
-    contenu = f"""<section class="carte resume" aria-label="Résumé">
+    contenu = f"""<section class="carte resume" {A("aria-label", "Résumé", "ملخّص")}>
   <div class="r-nouveaux" id="r-nouveaux"><b>{n_nouv}</b><span>{lib_nouv}</span></div>
   <div class="r-ouverts" id="r-ouverts"><b>{len(vis)}</b><span>{L("appels d'offres ouverts", "طلبات عروض مفتوحة")}</span></div>
   <div class="r-urgent" id="r-urgent"><b>{n_urg}</b><span>{L("clôturent sous 7 jours", "تنتهي خلال 7 أيام")}</span></div>

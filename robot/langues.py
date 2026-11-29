@@ -98,6 +98,37 @@ def retirer_langue(page, autre):
     return "".join(sortie)
 
 
+ATTRS_CACHES = ("aria-label", "title", "alt", "placeholder")
+_BALISE_AR = re.compile(r"<[a-zA-Z][^<>]*\bdata-ar(?:-(?:aria-label|title|alt|placeholder))?=\"[^<>]*>")
+
+
+def attributs_langue(page, langue):
+    """Textes CACHÉS dans la langue de la page (28/11/2026, règle commune § 73 d'Ahmed : « une page = une seule langue, y compris
+    les textes cachés : titres des cartes SVG, alt, aria-label, title, placeholder ») : un attribut écrit en français suivi de
+    data-ar-<nom>="…" (A() de construire_site.py) prend la valeur arabe dans la page arabe ; data-ar-<nom> est retiré des deux pages.
+    Page arabe : un champ avec placeholder + data-ar (case « Rechercher », lue aussi par assets/app.js) reçoit son placeholder arabe,
+    et un choix de liste <option data-ar> son texte arabe (le nombre entre parenthèses est gardé)."""
+    def balise(m):
+        b = m.group(0)
+        for nom in ATTRS_CACHES:
+            v = re.search(rf'\sdata-ar-{nom}="([^"]*)"', b)
+            if not v:
+                continue
+            b = b.replace(v.group(0), "", 1)
+            if langue == "ar":
+                b = re.sub(rf'(\s{nom}=")[^"]*"', lambda x: x.group(1) + v.group(1) + '"', b, count=1)
+        if langue == "ar":
+            ph = re.search(r'\sdata-ar="([^"]*)"', b)
+            if ph and re.search(r'\splaceholder="', b):
+                b = re.sub(r'(\splaceholder=")[^"]*"', lambda x: x.group(1) + ph.group(1) + '"', b, count=1)
+        return b
+    page = _BALISE_AR.sub(balise, page)
+    if langue == "ar":
+        page = re.sub(r'(<option\b[^>]*\bdata-ar="([^"]*)"[^>]*>)[^<(]*?(\s*\([^<()]*\))?(</option>)',
+                      lambda m: m.group(1) + m.group(2) + (m.group(3) or "") + m.group(4), page)
+    return page
+
+
 def _texte(fragment):
     t = re.sub(r"<[^>]+>", " ", fragment)
     return re.sub(r"\s+", " ", H.unescape(t)).replace("⁦", "").replace("⁩", "").strip()
@@ -188,11 +219,11 @@ def versions(page, chemin):
     racine = m.group(1)
 
     page = re.sub(r'\n?<meta name="description-ar" content="[^"]*">', "", page)
-    fr = retirer_langue(page, "ar")
+    fr = attributs_langue(retirer_langue(page, "ar"), "fr")
     fr = fr.replace('<link rel="canonical"', tete + '\n<link rel="canonical"', 1)
     fr = fr.replace(m.group(0), f'<html lang="fr" dir="ltr" translate="no" data-racine="{racine}" data-langue-fixe="fr" data-autre-langue="{vers_ar}">', 1)
 
-    ar = retirer_langue(page, "fr")
+    ar = attributs_langue(retirer_langue(page, "fr"), "ar")
     ar = _reecrire_liens(ar, chemin)
     ar = ar.replace(m.group(0), f'<html lang="ar" dir="rtl" translate="no" data-racine="../{racine}" data-site="{racine}" data-langue-fixe="ar" data-autre-langue="{vers_fr}">', 1)
     url_ar = URL_SITE + "ar/" + chemin
