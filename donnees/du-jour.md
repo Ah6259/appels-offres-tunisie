@@ -1,6 +1,6 @@
 # Appels d'offres publics — Tunisie
 
-Publiés entre le 26/11/2026 et le 28/11/2026 · 37 appels d'offres encore ouverts · mis à jour le 28/11/2026 à 15:01
+Publiés entre le 26/11/2026 et le 28/11/2026 · 37 appels d'offres encore ouverts · mis à jour le 29/11/2026 à 15:03
 
 _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fiche officielle fait foi. Cahier des charges à retirer sur TUNEPS._
 
