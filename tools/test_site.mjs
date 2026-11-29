@@ -671,9 +671,9 @@ check("paiement : logos D17 / IZI dans les boutons, étape 2 pour les deux appli
 }
 check("paiement simple et rassurant (règle commune du 08/10/2026) : 3 étapes numérotées, phrase de confiance, description de l'offre cachée quand « Paiement » est ouvert", /<ol class="paie-etapes">/.test(lire("abonnement/index.html")) && /class="paie-confiance"/.test(lire("abonnement/index.html")) && /class="avantages[^"]*masque-si-paiement/.test(lire("abonnement/index.html")) && lire("assets/style.css").includes(":has(> details.paiement[open]) > .masque-si-paiement{display:none}"));
 const wa = d.getElementById("abo-preuve");
-check("abonnement : bouton vert « Envoyer la preuve de paiement par WhatsApp » vers wa.me/21624321390 avec texte prérempli",
-  !!wa && texte(wa.querySelector('[data-l="fr"]')) === "Envoyer la preuve de paiement par WhatsApp" && wa.href.startsWith("https://wa.me/21624321390?text=") &&
-  /preuve de paiement/.test(decodeURIComponent(wa.href.split("text=")[1])) && wa.rel.includes("noopener") && wa.classList.contains("btn-wa"));
+check("abonnement : bouton vert « J'ai payé : envoyer la capture du reçu » (+ « Sans capture… ») vers wa.me/21624321390 avec texte prérempli",
+  !!wa && texte(wa.querySelector('[data-l="fr"]')) === "J'ai payé : envoyer la capture du reçu" && texte(wa.nextElementSibling).includes("Sans capture et sans paiement reçu, les alertes ne sont pas activées.") && wa.href.startsWith("https://wa.me/21624321390?text=") &&
+  /capture du paiement/.test(decodeURIComponent(wa.href.split("text=")[1])) && wa.rel.includes("noopener") && wa.classList.contains("btn-wa"));
 check("abonnement : « une facture vous est adressée »", /facture vous est adressée/.test(paie));
 const fa = d.getElementById("abo-form");
 const nomsM = [...d.querySelectorAll('#abo-metiers input[name="metiers"]')].map(x => x.value);
@@ -768,8 +768,8 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
       && JSON.stringify(j.metiers) === JSON.stringify(["btp-genie-civil", "informatique"]) && j.gouvernorats.join() === "sfax" && j.formule === "1 mois" && j.lien_telegram === lienA); }
   check("CSP des pages abonnement/ (FR + AR) : connect-src autorise https://api-email.clicvia.com (sinon le navigateur bloque l'e-mail automatique)",
     /connect-src[^;"]*https:\/\/api-email\.clicvia\.com/.test(lire("abonnement/index.html")) && /connect-src[^;"]*https:\/\/api-email\.clicvia\.com/.test(lire("ar/abonnement/index.html")));
-  check("dernière étape (FR) : WhatsApp pré-rempli « Voici ma preuve de paiement — Alertes appels d'offres Tunisie — code <CODE> — <entreprise> — 1 mois » (code ET nom de l'entreprise, 25/11/2026)",
-    [...d.querySelectorAll("a.btn-wa")].every(a => decodeURIComponent(a.getAttribute("href")) === `https://wa.me/21624321390?text=Voici ma preuve de paiement — Alertes appels d'offres Tunisie — code ${codeA} — Société Essai SARL — 1 mois`));
+  check("dernière étape (FR) : WhatsApp pré-rempli « J'ai payé 25 DT, je joins la capture du paiement pour Alertes appels d'offres Tunisie — code <CODE> — 1 mois — <entreprise>. » (29/11/2026)",
+    [...d.querySelectorAll("a.btn-wa")].every(a => decodeURIComponent(a.getAttribute("href")) === `https://wa.me/21624321390?text=J'ai payé 25 DT, je joins la capture du paiement pour Alertes appels d'offres Tunisie — code ${codeA} — 1 mois — Société Essai SARL.`));
   const memo = w.localStorage.getItem("pass-commande"), m = JSON.parse(memo || "{}");
   check("mémoire pass-commande : code, formule, date, lien Telegram — rien de personnel (ni nom, ni entreprise, ni téléphone, ni e-mail)",
     m.code === codeA && m.formule === "1 mois" && /^\d{4}-\d{2}-\d{2}$/.test(m.date) && m.tg === lienA && Object.keys(m).sort().join() === "code,date,formule,tg"
@@ -782,7 +782,7 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
     check("retour sur la page (FR) : bandeau « Votre commande en attente : code … — 1 mois » + 3 étapes du paiement (motif = code) + WhatsApp avec le code + « Ouvrir Telegram » (même lien), formulaire caché",
       !at.hidden && d2.getElementById("abo-form").hidden && /Votre commande en attente :/.test(texte(at)) && at.querySelector("[data-code]").textContent === codeA
       && at.querySelector("[data-formule]").textContent === "1 mois" && at.querySelectorAll(".paie-etapes li").length === 3 && at.querySelector(".code-motif").textContent === codeA
-      && decodeURIComponent(at.querySelector("a.btn-wa").getAttribute("href")) === `https://wa.me/21624321390?text=Voici ma preuve de paiement — Alertes appels d'offres Tunisie — code ${codeA} — 1 mois` && d2.getElementById("abo-attente-tg").getAttribute("href") === lienA
+      && decodeURIComponent(at.querySelector("a.btn-wa").getAttribute("href")) === `https://wa.me/21624321390?text=J'ai payé 25 DT, je joins la capture du paiement pour Alertes appels d'offres Tunisie — code ${codeA} — 1 mois.` && d2.getElementById("abo-attente-tg").getAttribute("href") === lienA
       && /oublié le code/.test(texte(at)));
     d2.getElementById("abo-nouvelle").dispatchEvent(new w2.Event("click"));
     check("« Nouvelle commande » : mémoire effacée, bandeau caché, formulaire de nouveau visible", w2.localStorage.getItem("pass-commande") === null && at.hidden && !d2.getElementById("abo-form").hidden); }
@@ -807,9 +807,9 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
     fA.querySelector('[name="gouvernorats"][value="sfax"]').checked = true; fA.querySelector('input[name="formule"][value="1 an"]').checked = true; fA.querySelector('[name="conditions"]').checked = true;
     fA.dispatchEvent(new wA.Event("submit", { cancelable: true })); await new Promise(r => setTimeout(r, 30));
     const cA = D2.getElementById("abo-code").textContent, tA = D2.getElementById("apres-abo").textContent;
-    check("dernière étape (AR) : code en gros, « هذا رقم طلبك… » + « يصلك أيضًا… » affiché + filet, WhatsApp « هذا وصل الدفع — … — الرمز <CODE> — <المؤسسة> — سنة » (code ET entreprise), code envoyé à Formspree",
+    check("dernière étape (AR) : code en gros, « هذا رقم طلبك… » + « يصلك أيضًا… » affiché + filet, WhatsApp « دفعت 199 دينارًا، وأرفق صورة الوصل لـ… — الرمز <CODE> — سنة — <المؤسسة>. » + «بدون صورة الوصل…», code envoyé à Formspree",
       /^[A-HJ-NP-Z2-9]{6}$/.test(cA) && tA.includes("هذا رقم طلبك: اكتبه في خانة سبب الدفع، يساعدنا على التعرّف على دفعتك.") && !D2.querySelector("#apres-abo [data-email-auto]").hidden
-      && tA.includes("نسيت الرمز في سبب الدفع؟") && decodeURIComponent(D2.getElementById("abo-preuve-apres").getAttribute("href")) === `https://wa.me/21624321390?text=هذا وصل الدفع — طلبات العروض تونس — الرمز ${cA} — شركة — سنة`
+      && tA.includes("نسيت الرمز في سبب الدفع؟") && decodeURIComponent(D2.getElementById("abo-preuve-apres").getAttribute("href")) === `https://wa.me/21624321390?text=دفعت 199 دينارًا، وأرفق صورة الوصل لـطلبات العروض تونس — الرمز ${cA} — سنة — شركة.` && tA.includes("بدون صورة الوصل وبدون وصول الدفع، لا تُفعَّل التنبيهات.")
       && envAr.length === 1 && envAr[0].get("code") === cA && envAr[0].get("pour_activer").endsWith("code: " + cA));
     emailAR = emAr[0];
     check("e-mail automatique (AR) : demande au service en langue ar, avec CE code, le nom et l'entreprise en arabe, la formule « 1 an », métier et gouvernorat",

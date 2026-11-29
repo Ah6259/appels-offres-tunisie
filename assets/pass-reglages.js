@@ -16,7 +16,7 @@
     emailAuto: true,
     ids: { form: "abo-form", statut: "abo-status", apres: "apres-abo", attente: "abo-attente", nouvelle: "abo-nouvelle" },
     code: { alphabet: "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", longueur: 6 },
-    formules: { "1 mois": { ar: "شهر" }, "1 an": { ar: "سنة" } },
+    formules: { "1 mois": { ar: "شهر", prix: 25 }, "1 an": { ar: "سنة", prix: 199 } },   // prix : message WhatsApp « J'ai payé 25 DT… » (29/11/2026)
     formuleDefaut: "1 mois",
     etapes: ["nom",
       function (c) { return c.val("entreprise") ? null : { fr: "Indiquez le nom de votre entreprise.", ar: "اكتب اسم مؤسستك.", champ: "entreprise" }; },
