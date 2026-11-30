@@ -658,15 +658,16 @@ check("abonnement : alertes dès réception du paiement, sans engagement au-del�
 check("abonnement : « la consultation du site reste gratuite »", /consultation du site reste gratuite/.test(mainA));
 const det = d.getElementById("paiement");
 const paie = texte(det);
-check("abonnement : bouton « Paiement » (fermé) qui déplie D17 et IZI (liens vers les applications officielles, mode d'emploi, plus de Wafacash) au 24 321 390, montant et motif",
+check("abonnement : bouton « Paiement » (fermé) qui déplie l'étape de paiement commune (30/11/2026, § 74 : D17, izi, Flouci, Wafacash, liens officiels Google Play / App Store) au 24 321 390, montant et motif",
   det && det.tagName === "DETAILS" && !det.open && texte(det.querySelector('summary [data-l="fr"]')) === "Paiement" &&
-  ["D17", "IZI", "Transfert rapide", "24 321 390", "25 DT / mois", "votre code personnel"].every(x => paie.includes(x)) && !/Wafacash/i.test(det.outerHTML) && ["tn.mobipost", "tn.izi.consumer", "id1475640303", "id1603653941"].every(u => det.querySelector(`a[href*="${u}"]`)));
+  ["Faites un transfert", "24 321 390", "25 DT / mois", "votre code personnel", "Wafacash"].every(x => paie.includes(x)) && ["tn.mobipost", "tn.izi.consumer", "com.kaoun.flouci", "com.b3g.wafacash.jibi"].every(u => det.querySelector(`a[href*="${u}"]`))
+  && ["id1475640303", "id1603653941", "id1486786024", "id1200782472"].every(u => det.querySelector(`a[data-ios*="${u}"]`)));
 { // 30/11/2026 (Ahmed : « tous les sites ont la même chose ») : textes communs du parcours d'achat = ceux du module (bloc PARCOURS de
   // assets/pass-commun.js), écrits dans des éléments data-pc ; aucun message WhatsApp ni texte commun écrit à la main (pages et scripts)
   const { verifierSite } = await import((await import("node:url")).pathToFileURL(join(root, "tools/pass_commun_textes.mjs")).href);
   const pb = verifierSite(root);
   check("textes communs du parcours d'achat = module commun (data-pc), aucun écrit à la main" + (pb.length ? " : " + pb.slice(0, 3).join(" | ") : ""), !pb.length); }
-check("paiement : logos D17 / IZI dans les boutons, étape 2 pour les deux applications, bouton « ? » avec les deux écrans d'exemple", ["d17.png", "izi.png", "transfert-d17.svg", "transfert-izi.svg"].every(f => existsSync(join(root, "assets/paiement", f))) && /class="appli-btn"[^>]*><img src="\.\.\/assets\/paiement\/d17\.png"/.test(lire("abonnement/index.html")) && /class="aide-transfert"/.test(lire("abonnement/index.html")) && /Transfert d’argent/.test(lire("abonnement/index.html")));
+check("paiement : 4 logos dans des boutons « Ouvrir › », « ? » sur D17 et izi (écrans d'exemple du module), plus d'ancien modèle", ["d17.webp", "izi.webp", "flouci.webp", "wafacash.webp", "transfert2-d17.svg", "transfert2-izi.svg"].every(f => existsSync(join(root, "assets/paiement", f))) && /class="btn-appli"[^>]*><img src="\.\.\/assets\/paiement\/d17\.webp"/.test(lire("abonnement/index.html")) && /data-aide="izi"/.test(lire("abonnement/index.html")) && !/aide-transfert|Transfert d’argent|appli-btn/.test(lire("abonnement/index.html")));
 { // 18/10/2026 : le motif du paiement est le CODE PERSONNEL donné à l'inscription (#abo-code) — jamais « votre nom » / « nom de l'entreprise » ailleurs sur la page ou dans les conditions
   const sansBalises = f => lire(f).replace(/<[^>]*>/g, " ");
   const contradictions = [/pour motif (votre nom|le nom)/, /name as reference/, /motif du paiement et facture/];
@@ -757,13 +758,13 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
   && lienA === `https://t.me/${fa.getAttribute("data-robot")}?start=e${codeA}_${w.ESSAI_ALERTES.encoder(["btp-genie-civil", "informatique"], fa.getAttribute("data-metiers").split(","))}_${w.ESSAI_ALERTES.encoder(["sfax"], fa.getAttribute("data-gouv").split(","))}`
   && lienA.split("start=")[1].length <= 64 && corps.get("code") === codeA
   && apresA.querySelectorAll(".etapes-tg li").length === 3 && /DÉMARRER/.test(texte(apresA)) && /le matin suivant, vers 8 h/.test(texte(apresA))
-  && ["D17", "IZI", "24 321 390"].every(x => texte(apresA).includes(x))
+  && ["D17", "izi", "Flouci", "Wafacash", "24 321 390"].every(x => texte(apresA).includes(x))
   && decodeURIComponent(d.getElementById("abo-preuve-apres").href).includes("— code " + codeA + " —"));
 // 25/11/2026 (parcours commun des Pass, règle commune § 70) : page « Dernière étape » + mémoire « pass-commande » (FR puis AR)
 { const txt = texte(apresA);
   check("dernière étape (FR) : code en gros + « numéro de commande … motif du paiement » + « Vous le recevez aussi par e-mail » AFFICHÉ (e-mail automatique en service, EMAIL_AUTO = true) + motif = le code + filet « oublié le code ? » + code dans « pour_activer »",
     apresA.querySelector(".code-commande #abo-code").textContent === codeA && txt.includes("C'est votre numéro de commande : écrivez-le dans le motif du paiement, il nous sert à reconnaître votre paiement.")
-    && apresA.querySelectorAll("[data-email-auto]").length === 1 && !apresA.querySelector("[data-email-auto]").hidden && /Vous le recevez aussi par e-mail/.test(apresA.querySelector("[data-email-auto]").textContent) && apresA.querySelectorAll(".paie-etapes .code-motif").length === 1 && apresA.querySelector(".paie-etapes .code-motif").textContent === codeA
+    && apresA.querySelectorAll("[data-email-auto]").length === 1 && !apresA.querySelector("[data-email-auto]").hidden && /Vous le recevez aussi par e-mail/.test(apresA.querySelector("[data-email-auto]").textContent) && apresA.querySelectorAll(".paie-etapes .paie-code").length === 1 && apresA.querySelector(".paie-etapes .paie-code").textContent === codeA
     && /Vous avez oublié le code dans le motif \? Ce n'est pas grave/.test(txt) && corps.get("pour_activer").endsWith("code: " + codeA));
   { const e = emails[0], j = e ? JSON.parse(e[1].body) : {};
     emailFR = j;
@@ -786,7 +787,7 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
   { const w2 = revenir(abo, URL_SITE + "abonnement/", memo), d2 = w2.document, at = d2.getElementById("abo-attente");
     check("retour sur la page (FR) : bandeau « Votre commande en attente : code … — 1 mois » + 3 étapes du paiement (motif = code) + WhatsApp avec le code + « Ouvrir Telegram » (même lien), formulaire caché",
       !at.hidden && d2.getElementById("abo-form").hidden && /Votre commande en attente :/.test(texte(at)) && at.querySelector("[data-code]").textContent === codeA
-      && at.querySelector("[data-formule]").textContent === "1 mois" && at.querySelectorAll(".paie-etapes li").length === 3 && at.querySelector(".code-motif").textContent === codeA
+      && at.querySelector("[data-formule]").textContent === "1 mois" && at.querySelectorAll(".paie-etapes li").length === 3 && at.querySelector(".paie-code").textContent === codeA
       && decodeURIComponent(at.querySelector("a.btn-wa").getAttribute("href")) === `https://wa.me/21624321390?text=J'ai payé 25 DT, je joins la capture du paiement pour Alertes appels d'offres Tunisie — code ${codeA} — 1 mois.` && d2.getElementById("abo-attente-tg").getAttribute("href") === lienA
       && /oublié le code/.test(texte(at)));
     d2.getElementById("abo-nouvelle").dispatchEvent(new w2.Event("click"));
@@ -852,7 +853,7 @@ w = await page("abonnement/conditions/index.html", "lang=fr");
 }
 const tc = texte(w.document.querySelector("main"));
 check("conditions : prix, paiement D17/IZI (période payée dès l'activation), pas de renouvellement automatique, données personnelles, résiliation",
-  /25 DT par mois ou 199 DT par an/.test(tc) && /commence le jour de l'activation/.test(tc) && !/gratuits/.test(tc) && /D17 ou IZI/.test(tc) &&
+  /25 DT par mois ou 199 DT par an/.test(tc) && /commence le jour de l'activation/.test(tc) && !/gratuits/.test(tc) && /D17, izi, Flouci ou Wafacash/.test(tc) &&
   /aucun renouvellement automatique/.test(tc) && /Sans engagement au-delà d'un an/.test(tc) && /Données personnelles/.test(tc) && /résiliation/.test(tc) && /facture/.test(tc));
 // Aucune donnée d'abonné dans le dépôt PUBLIC (elles vivent dans le dépôt privé Ah6259/appels-offres-abonnes)
 const fichiersAbo = fichiers.filter(f => /abonn[ée]s?[^/\\]*\.json$/i.test(f) || /memoire[^/\\]*\.json$/i.test(f));
