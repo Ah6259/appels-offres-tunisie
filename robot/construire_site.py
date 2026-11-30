@@ -148,6 +148,18 @@ def L(fr, ar):
     return f'<span data-l="fr">{fr}</span><span data-l="ar">{ar}</span>'
 
 
+# Textes COMMUNS du parcours d'achat (30/11/2026, Ahmed : « tous les sites ont la même chose ») : bouton de preuve, phrase « Sans capture… »,
+# numéro de commande, filet, « Nouvelle commande », étapes du paiement… Ils ne s'écrivent JAMAIS ici : ils viennent du module commun
+# (assets/pass-commun.js, bloc PARCOURS) et sont marqués data-pc (le module les réécrit aussi dans la page). Changer un texte = le module.
+sys.path.insert(0, os.path.join(RACINE_SITE, "tools"))
+import pass_commun_textes as PCT  # noqa: E402
+PARCOURS = PCT.lire(os.path.join(RACINE_SITE, "assets", "pass-commun.js"))
+
+
+def PC(cle):
+    return PCT.marque(cle, ("fr", "ar"), PARCOURS)
+
+
 # ------------------------------------------------------------ données
 def charger(chemin):
     """Renvoie (dictionnaire, liste propre) ou (None, []) si le fichier est absent ou illisible."""
@@ -853,14 +865,10 @@ ABO = {
     "paiements": ["D17", "IZI"],
     "formspree": "https://formspree.io/f/mwlpakqj",
 }
-# 25/11/2026 (parcours commun des Pass, règle commune § 70) : message « Voici ma preuve de paiement — <site> — code <CODE> — <entreprise> — <formule> » ;
-# après l'inscription, assets/pass-reglages.js (module commun assets/pass-commun.js) le refait avec le code, le nom de l'entreprise (lu dans le formulaire, jamais gardé par le
-# téléphone) et la formule (le client n'a rien à recopier) ; au retour sur la page (nom inconnu) : code + formule seulement
-# 29/11/2026 (décision d'Ahmed) : bouton « J'ai payé : envoyer la capture du reçu », message « J'ai payé <prix> DT, je joins la capture
-# du paiement pour Alertes appels d'offres Tunisie — code <CODE> — <formule> — <entreprise>. » (prix : `prix` dans assets/pass-reglages.js)
-TEXTE_PREUVE = "J'ai payé, je joins la capture du paiement pour Alertes appels d'offres Tunisie — code "
-BOUTON_PREUVE = L("J'ai payé : envoyer la capture du reçu", "دفعت: أرسل صورة الوصل")
-SANS_CAPTURE = L("Sans capture et sans paiement reçu, les alertes ne sont pas activées.", "بدون صورة الوصل وبدون وصول الدفع، لا تُفعَّل التنبيهات.")
+# Bouton « J'ai payé : envoyer la capture du reçu » et phrase « Sans capture… » : textes communs (PC) ; le message WhatsApp (prix, code, formule,
+# nom de l'entreprise) est écrit par le module commun (assets/pass-commun.js) : le lien de la page n'a pas de texte écrit à la main.
+BOUTON_PREUVE = PC("boutonPreuve")
+SANS_CAPTURE = PC("sansCaptureAlertes")
 ICONE_CLOCHE = '<svg viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.8 1.8H4.2z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>'
 ICONE_WA = '<svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1-1.4-2-1-1 .9c-1-.4-2.1-1.5-2.5-2.5l.9-1-1-2z"/></svg>'
 
@@ -872,9 +880,8 @@ def prix_abo():
 
 
 def lien_preuve(ident="abo-preuve"):
-    import urllib.parse
-    url = f"https://wa.me/{ABO['whatsapp']}?text={urllib.parse.quote(TEXTE_PREUVE)}"
-    return (f'<a class="btn-wa" id="{ident}" href="{E(url)}" data-texte="{E(TEXTE_PREUVE)}" target="_blank" rel="noopener">{ICONE_WA}'
+    url = f"https://wa.me/{ABO['whatsapp']}"
+    return (f'<a class="btn-wa" id="{ident}" href="{E(url)}" target="_blank" rel="noopener">{ICONE_WA}'
             + BOUTON_PREUVE + '</a><p class="petit sans-capture">' + SANS_CAPTURE + "</p>")
 
 
@@ -901,11 +908,11 @@ def liste_paiements(avec_code=False):
     # paiement en 3 étapes numérotées + phrase de confiance (demande d'Ahmed, 08/10/2026 : simple, rassurant)
     applis = "".join(f'<a class="appli-btn" href="{APPLIS[m][0]}" target="_blank" rel="noopener noreferrer">{logo_appli(m)}</a>' for m in ABO["paiements"])
     ios = " · ".join(f'<a class="appli" href="{APPLIS[m][1]}" target="_blank" rel="noopener noreferrer">{m}</a>' for m in ABO["paiements"])
-    e1, e1b = L("Ouvrez l'application :", 'افتح التطبيق:'), L('Sur iPhone :', 'على آيفون:')
-    e2 = L('Dans D17 : « Transfert d’argent » puis « Transfert rapide ». Dans IZI : « Transfert ». Tapez le numéro', 'في D17: « تحويل الأموال » ثم « التحويل السريع ». في IZI: « تحويل ». أدخل الرقم')
-    e2b, e3 = L('Montant :', 'المبلغ:'), L('Motif :', 'سبب الدفع:')
-    e3b = L('Puis envoyez la capture du paiement par WhatsApp (bouton vert).', 'ثم أرسل لقطة الدفع عبر واتساب (الزر الأخضر).')
-    conf = L("Vous payez directement dans l'application officielle de La Poste Tunisienne (D17) ou de Zitouna Paiement (IZI) : nous ne voyons jamais vos codes.", 'تدفع مباشرة في التطبيق الرسمي للبريد التونسي (D17) أو لزيتونة للدفع (IZI): لا نطّلع أبدًا على رموزك.')
+    e1, e1b = PC("paieAppli"), PC("paieIphone")
+    e2 = PC("paieNumero")
+    e2b, e3 = PC("paieMontant"), PC("paieMotif")
+    e3b = PC("paieCapture")
+    conf = PC("paieConfiance")
     motif = L('votre code personnel (donné à l’inscription)', 'رمزك الشخصي (يُعطى عند التسجيل)')
     if avec_code:
         motif = L('votre numéro de commande', 'رقم طلبك') + ' <bdi class="code-motif" data-code dir="ltr"></bdi>'
@@ -916,13 +923,11 @@ def liste_paiements(avec_code=False):
 
 
 # Parcours commun des Pass (règle commune § 70, 25/11/2026) : textes de la page « Dernière étape » et du bandeau « commande en attente »
-PHRASE_CODE = L("C'est votre numéro de commande : écrivez-le dans le motif du paiement, il nous sert à reconnaître votre paiement.",
-                "هذا رقم طلبك: اكتبه في خانة سبب الدفع، يساعدنا على التعرّف على دفعتك.")
+PHRASE_CODE = PC("phraseCode")
 # « reçu aussi par e-mail » : attribut hidden + data-email-auto dans la page ; montrée par le module commun quand emailAuto: true (assets/pass-reglages.js)
 # (e-mail automatique EN SERVICE depuis le 25/11/2026, A.17)
-PHRASE_EMAIL = L("Vous le recevez aussi par e-mail.", "يصلك أيضًا عبر البريد الإلكتروني.")
-FILET = L("Vous avez oublié le code dans le motif ? Ce n'est pas grave : envoyez quand même la preuve sur WhatsApp, nous retrouvons votre demande.",
-          "نسيت الرمز في سبب الدفع؟ لا بأس: أرسل الوصل على واتساب وسنجد طلبك.")
+PHRASE_EMAIL = PC("phraseEmail")
+FILET = PC("filet")
 
 
 def bandeau_attente(robot):
@@ -936,7 +941,7 @@ def bandeau_attente(robot):
     {lien_preuve("abo-preuve-attente")}
     <p class="petit filet">{FILET}</p>
     {tg}
-    <button type="button" class="btn-clair abo-nouvelle" id="abo-nouvelle">{L("Nouvelle commande", "طلب جديد")}</button>
+    <button type="button" class="btn-clair abo-nouvelle" id="abo-nouvelle">{PC("nouvelleCommande")}</button>
   </div>"""
 
 
@@ -1088,7 +1093,7 @@ def pages_abonnement(adr, v, etat):
     <input id="abo-entreprise" name="entreprise" required maxlength="120" autocomplete="organization">
     <label class="abo-etiquette" for="abo-tel">{L("Téléphone (8 chiffres)", "الهاتف (⁦8⁩ أرقام)")}</label>
     <input id="abo-tel" name="telephone" required inputmode="tel" pattern="[0-9 ]{{8,11}}" maxlength="11" autocomplete="tel">
-    <label class="abo-etiquette" for="abo-email">{L("E-mail", "البريد الإلكتروني")}<span data-email-auto hidden>{L(" (vous y recevez votre code et les étapes du paiement)", " (يصلك عليه رمزك وخطوات الدفع)")}</span></label>
+    <label class="abo-etiquette" for="abo-email">{L("E-mail", "البريد الإلكتروني")}<span data-email-auto hidden> {PC("promesseEmail")}</span></label>
     <input id="abo-email" type="email" name="email" required maxlength="200" autocomplete="email">
     <fieldset class="abo-choix" id="abo-metiers">
       <legend>{L("Vos métiers (un ou plusieurs)", "اختصاصاتك (واحد أو أكثر)")}</legend>
