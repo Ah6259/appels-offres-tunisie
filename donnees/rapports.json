@@ -6390,7 +6390,7 @@
      "date_publication": "2026-11-03",
      "gouvernorat": "Médenine",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104572",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104572",
      "objet": "fournitures des pneus",
      "procedure": "Appel d’offres ouvert"
@@ -6438,7 +6438,7 @@
      "date_publication": "2026-11-04",
      "gouvernorat": "Médenine",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104579",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104579",
      "objet": "fourniture des batteries",
      "procedure": "Appel d’offres ouvert"
@@ -6474,7 +6474,7 @@
      "date_publication": "2026-11-04",
      "gouvernorat": "Kébili",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104582",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104582",
      "objet": "Fourniture chargeuse sur pneus",
      "procedure": "Appel d’offres ouvert"
@@ -6942,7 +6942,7 @@
      "date_publication": "2026-11-06",
      "gouvernorat": "National / non précisé",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104631",
-     "metier": "Études / conseil",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104631",
      "objet": "Acquisition de minibus au profit des Instituts supérieurs des études technologiques",
      "procedure": "Appel d’offres ouvert"
@@ -8358,7 +8358,7 @@
      "date_publication": "2026-11-13",
      "gouvernorat": "Tunis",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104762",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104762",
      "objet": "Acquisition de minibus",
      "procedure": "Appel d’offres ouvert"
@@ -9150,7 +9150,7 @@
      "date_publication": "2026-11-19",
      "gouvernorat": "Tunis",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104848",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104848",
      "objet": "Acquisition d’équipements dédiés à la manutention des fourrages (chariots élévateurs Fenwick, convoyeur à bande, vis sans fin, machines pour le pressage, tracteur, faucheuse, râteau faneur, presse ramasseuse)",
      "procedure": "Appel d’offres ouvert"
@@ -9390,7 +9390,7 @@
      "date_publication": "2026-11-20",
      "gouvernorat": "Bizerte",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104870",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104870",
      "objet": "Fourniture des Lubrifiant pour le parc roulant de la SRTB (marché cadre pour 3 ans",
      "procedure": "Appel d’offres ouvert"
@@ -9402,7 +9402,7 @@
      "date_publication": "2026-11-20",
      "gouvernorat": "Bizerte",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104871",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104871",
      "objet": "Fourniture des pneus neufs pour le parc roulant de la SRTB pendant une année",
      "procedure": "Appel d’offres ouvert"
@@ -9414,7 +9414,7 @@
      "date_publication": "2026-11-20",
      "gouvernorat": "Kairouan",
      "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104873",
-     "metier": "Autres",
+     "metier": "Transport / véhicules",
      "numero": "Tender-104873",
      "objet": "ACQUISITION D’UNE TRACTOPELLE",
      "procedure": "Appel d’offres ouvert"
@@ -10582,6 +10582,78 @@
      "numero": "Tender-104981",
      "objet": "PROJET DE RENFORCEMENT DES FONDATIONS DU CENTRE DE MATERNITE ET DE NEONATOLOGIE DE TUNIS « CMNT »",
      "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-104982": {
+     "acheteur": "Université de Gabès",
+     "caution": null,
+     "date_limite": "2026-12-24",
+     "date_publication": "2026-11-30",
+     "gouvernorat": "Gabès",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104982",
+     "metier": "Autres",
+     "numero": "Tender-104982",
+     "objet": "Acquisition des équipements mecanique GCR et chimie procédé au profit de l'ENIG",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-104983": {
+     "acheteur": "Hopital Régional Ibn El Jazzar de Kairouan",
+     "caution": 2500,
+     "date_limite": "2026-12-22",
+     "date_publication": "2026-11-30",
+     "gouvernorat": "Kairouan",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104983",
+     "metier": "Nettoyage / gardiennage",
+     "numero": "Tender-104983",
+     "objet": "Travaux d’entretien des jardins, des espaces verts et des espaces intérieurs de l’hôpital Ibn El Jazzar de Kairouan, de l’unité de santé mentale et de l’unité El Aghaliba de chirurgie qui lui sont rattachées, selon des procédures simplifiées.",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-104986": {
+     "acheteur": "Municipalité Zaouiate Sousse",
+     "caution": 4200,
+     "date_limite": "2026-12-30",
+     "date_publication": "2026-11-30",
+     "gouvernorat": "Sousse",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104986",
+     "metier": "Autres",
+     "numero": "Tender-104986",
+     "objet": "Acquisition d'une benne à ordure ménagère de capacité 16 m3",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-104987": {
+     "acheteur": "Hopital Mahmoud El Matri ARIANA",
+     "caution": 5200,
+     "date_limite": "2026-12-31",
+     "date_publication": "2026-11-30",
+     "gouvernorat": "Ariana",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104987",
+     "metier": "Médical",
+     "numero": "Tender-104987",
+     "objet": "accessoires dialyse",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-104988": {
+     "acheteur": "Office des Oeuvres Universitaires du Nord",
+     "caution": 4000,
+     "date_limite": "2027-01-18",
+     "date_publication": "2026-11-30",
+     "gouvernorat": "Tunis",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104988",
+     "metier": "BTP / génie civil",
+     "numero": "Tender-104988",
+     "objet": "Travaux d'aménagement du bloc A au foyer universitaire El Wardia",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-104989": {
+     "acheteur": "Direction régionale de la santé de Sousse",
+     "caution": 1500,
+     "date_limite": "2027-01-06",
+     "date_publication": "2026-11-30",
+     "gouvernorat": "Sousse",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104989",
+     "metier": "Électricité",
+     "numero": "Tender-104989",
+     "objet": "اشغال تجديد الشبكة الكهربائية ب5 مراكز صحة اساسية : الزاوية القصيبة الثريات محمد علي الهادي شاكر",
+     "procedure": "Appel d’offres ouvert"
     }
    },
    "chiffres": {
@@ -10598,26 +10670,26 @@
      "Office de la Marine Marchande et des Ports": 5,
      "Office du Commerce de Tunisie": 6
     },
-    "appels_offres": 372,
-    "avec_caution": 326,
-    "avec_delai": 371,
+    "appels_offres": 378,
+    "avec_caution": 331,
+    "avec_delai": 377,
     "caution_mediane": 5000,
     "delai_median": 31,
-    "derniere_publication": "2026-11-28",
+    "derniere_publication": "2026-11-30",
     "jour_max": [
      "2026-11-19",
      29
     ],
-    "jours_de_publication": 23,
+    "jours_de_publication": 24,
     "par_gouvernorat": {
-     "Ariana": 22,
+     "Ariana": 23,
      "Ben Arous": 20,
      "Bizerte": 13,
      "Béja": 6,
-     "Gabès": 11,
+     "Gabès": 12,
      "Gafsa": 10,
      "Jendouba": 8,
-     "Kairouan": 10,
+     "Kairouan": 11,
      "Kasserine": 7,
      "Kébili": 13,
      "La Manouba": 4,
@@ -10631,28 +10703,28 @@
      "Sfax": 12,
      "Sidi Bouzid": 3,
      "Siliana": 7,
-     "Sousse": 28,
+     "Sousse": 30,
      "Tataouine": 7,
      "Tozeur": 3,
-     "Tunis": 107,
+     "Tunis": 108,
      "Zaghouan": 7
     },
     "par_metier": {
      "Alimentation": 20,
      "Assurances": 7,
-     "Autres": 65,
-     "BTP / génie civil": 135,
+     "Autres": 59,
+     "BTP / génie civil": 136,
      "Fournitures de bureau": 7,
      "Informatique": 11,
-     "Médical": 28,
-     "Nettoyage / gardiennage": 11,
-     "Transport / véhicules": 22,
-     "Électricité": 20,
-     "Études / conseil": 46
+     "Médical": 29,
+     "Nettoyage / gardiennage": 12,
+     "Transport / véhicules": 31,
+     "Électricité": 21,
+     "Études / conseil": 45
     },
     "par_procedure": {
      "Appel d'offres avec concours": 1,
-     "Appel d’offres ouvert": 370,
+     "Appel d’offres ouvert": 376,
      "Marché négocié": 1
     },
     "premiere_publication": "2026-11-02",
@@ -10661,7 +10733,7 @@
    },
    "complet": true,
    "cree_le": "2026-11-02",
-   "derniere_date": "2026-11-29",
+   "derniere_date": "2026-11-30",
    "fige": false,
    "premier_jour": "2026-11-01",
    "ventes": {}
