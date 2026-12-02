@@ -153,7 +153,11 @@ check("accueil : plus de rangée de badges sans lien ; « Gratuit, sans inscript
   !d.querySelector(".confiance, .badge-c") && /Gratuit, sans inscription/.test(texte(d.querySelector(".intro"))) && /مجاني، دون تسجيل/.test(texte((await page("index.html", `lang=ar&jour=${JOUR}`)).document.querySelector(".intro"))));   // l'arabe est sur ar/ (08/11/2026)
 check("accueil : pastille « Mis à jour le … » avec la date de la dernière lecture",
   texte(d.querySelector('.maj [data-l="fr"]')) === "Mis à jour le" && /\d\d\/\d\d\/\d{4}/.test(texte(d.querySelector(".maj"))));
-check("accueil : pas d'avertissement quand les données sont du jour", !d.getElementById("alerte-panne").classList.contains("on"));
+// 02/12/2026 : quand la lecture du jour a échoué et que les données ont 2 jours ou plus (etat-source.json « bandeau_visible »),
+// l'avertissement daté DOIT être là ; sinon il ne doit pas l'être (le test supposait toujours des données du jour : rouge à tort)
+check(etat.bandeau_visible ? "accueil : avertissement daté quand les données ont 2 jours ou plus (bandeau_visible)" : "accueil : pas d'avertissement quand les données sont du jour",
+  etat.bandeau_visible ? d.getElementById("alerte-panne").classList.contains("on") && /depuis le \d\d\/\d\d\/\d{4}/.test(texte(d.getElementById("alerte-panne")))
+    : !d.getElementById("alerte-panne").classList.contains("on"));
 check("accueil : liens vers les pages métiers et gouvernorats",
   d.querySelectorAll("#grille-metiers a").length === NB_METIERS && d.querySelectorAll("#grille-gouv a").length === 26);
 check("accueil : aucun lien vide ou javascript:", [...d.querySelectorAll("a")].every(a => a.getAttribute("href") && !/^javascript:/i.test(a.getAttribute("href"))));
@@ -235,7 +239,9 @@ check("tout expiré : plus aucune carte à date limite, message « aucun appel d
 // le test prenait « construit le + 1 » = 2 jours après la lecture et sonnait rouge à tort ; règle § 51 : panne d'un jour = pas d'alerte)
 const LU = (etat.derniere_lecture_reussie || JOUR).slice(0, 10);
 w = await page("index.html", `lang=fr&jour=${plus(LU, 1)}`);
-check("données d'hier : pas encore d'avertissement", !w.document.getElementById("alerte-panne").classList.contains("on"));
+// page construite avec le bandeau (bandeau_visible) : il reste affiché quelle que soit la date du visiteur (data-panne="1")
+check(etat.bandeau_visible ? "données d'hier, page construite en panne : avertissement gardé" : "données d'hier : pas encore d'avertissement",
+  w.document.getElementById("alerte-panne").classList.contains("on") === !!etat.bandeau_visible);
 
 // ---- 2. Arabe -------------------------------------------------------------------
 w = await page("index.html", `lang=ar&jour=${JOUR}`);
