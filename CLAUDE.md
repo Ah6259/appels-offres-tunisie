@@ -310,3 +310,8 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   `assets/paiement/` (logos WebP, PNG de l'e-mail `email-*.png`, écrans) — tous recopiés par `synchroniser.py` : NE JAMAIS LES MODIFIER ICI.
 - Garde-fou : le test du site (`verifierSite`) refuse une étape écrite à la main ou différente du module, un style ou un logo différent du module.
   Améliorer l'étape = le module (projets-ahmed), puis `synchroniser.py`, reconstruire, tests, envoyer (robot `pass-commun.yml`).
+
+## 05/12/2026 — DESIGN.1 (§ 77 : amélioration de voiture.clicvia.com faite sur tous les sites)
+- Bloc « DESIGN.1 » de fin d'assets/style.css : liens du pied de page à 44 px à toucher (21 px avant) ; noms de la grille des gouvernorats /
+  métiers sur 2 lignes au plus, jamais coupés par « … » (« Plusieurs gouvernorats », « National / non précisé »). Test « DESIGN.1 » de
+  tools/test_site.mjs (vérifié par sabotage). Contrôle `audit_accueils.mjs` (projets-ahmed) : 0 défaut à 390 et 1280 px.

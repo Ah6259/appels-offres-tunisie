@@ -526,3 +526,10 @@ html[dir="rtl"] .aide-une{right:auto;left:-7px}
 .motif-ligne small{font-size:11px;font-weight:600;opacity:.85;letter-spacing:-.1px}
 .motif-avec-code .a-taper{padding:1px 6px;white-space:nowrap}
 /*PAIEMENT-COMMUN-FIN*/
+
+/* DESIGN.1 (§ 77, 05/12/2026 : amélioration de voiture.clicvia.com faite sur tous les sites) :
+   liens du pied de page à 44 px à toucher (ils faisaient 21 px) ;
+   nom d'un gouvernorat / métier de la grille sur 2 lignes au plus, jamais coupé par « … » (« Plusieurs gouvernorats »). */
+footer nav{gap:0 16px}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+.grille a > span:not(.n):not(.ic-p){white-space:normal;text-overflow:clip;overflow-wrap:anywhere;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}

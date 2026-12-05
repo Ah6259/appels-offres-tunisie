@@ -1171,5 +1171,10 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   } catch (e) { check("robot/lastmod.py (données inventées) : " + e.message, false); }
   finally { rmSync(tmp, { recursive: true, force: true }); }
 }
+// DESIGN.1 (§ 77, 05/12/2026) : liens du pied à 44 px, noms de la grille jamais coupés par « … »
+{ const st = lire("assets/style.css");
+  check("DESIGN.1 : liens du pied de page à 44 px à toucher", /footer nav a\{min-height:44px/.test(st));
+  check("DESIGN.1 : nom de la grille des gouvernorats / métiers sur 2 lignes, jamais coupé par « … »", /\.grille a > span:not\(\.n\):not\(\.ic-p\)\{white-space:normal;text-overflow:clip[^}]*-webkit-line-clamp:2/.test(st));
+}
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);
