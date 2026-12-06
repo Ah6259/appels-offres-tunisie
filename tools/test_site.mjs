@@ -673,6 +673,10 @@ check("abonnement : bouton « Paiement » (fermé) qui déplie l'étape de paiem
   const { verifierSite } = await import((await import("node:url")).pathToFileURL(join(root, "tools/pass_commun_textes.mjs")).href);
   const pb = verifierSite(root);
   check("textes communs du parcours d'achat = module commun (data-pc), aucun écrit à la main" + (pb.length ? " : " + pb.slice(0, 3).join(" | ") : ""), !pb.length); }
+
+// 06/12/2026 (Ahmed : « Comment ça marche ? » prend trop de place) : bloc COMPACT (§ 66) : replié au départ, titre + nombre d'étapes, détails dedans
+for (const f of ["index.html", "ar/index.html", "publier/index.html", "ar/publier/index.html"])
+  check(`${f} : « Comment ça marche ? » compact (§ 66) : replié au départ, titre + nombre d'étapes`, /<section class="carte comment-pass" id="comment-pass">\s*<details class="comment-pli"><summary><h2>[\s\S]{0,120}?(?:Comment ça marche|كيف يعمل)[\s\S]{0,80}?<\/h2><span class="comment-n">[\s\S]{0,80}?(?:étapes|خطوات)[\s\S]{0,40}?<\/summary>[\s\S]*?class="etapes"[\s\S]*?<\/details>\s*<\/section>/.test(lire(f)));
 { // 06/12/2026 (étude « Pass sans achat », « plus de confiance ») : formulaire d'achat JUSTE sous le prix (offre), avant « Comment ça marche ? »,
   // « J'ai un code » toujours avant l'offre ; vendeur nommé (Clicvia, clicvia.com) dans l'étape de paiement ; FR et AR
   for (const f of ["abonnement/index.html", "ar/abonnement/index.html"]) {
@@ -680,6 +684,8 @@ check("abonnement : bouton « Paiement » (fermé) qui déplie l'étape de paiem
     check(`${f} : formulaire d'achat juste sous l'offre (avant « Comment ça marche ? »), « J'ai un code » avant l'offre`,
       iOffre > 0 && iForm > iOffre && h.indexOf('id="code-acces"') < iOffre && h.indexOf('class="etapes"') > iForm
       && !/<section\b/.test(h.slice(h.indexOf("</section>", iOffre), h.lastIndexOf("<section", iForm))));
+    check(`${f} : « Comment ça marche ? » compact (§ 66) : replié au départ, titre + nombre d'étapes, détails dedans`,
+      /<section class="carte comment-pass" id="comment-pass">\s*<details class="comment-pli"><summary><h2>[\s\S]{0,120}?(?:Comment ça marche|كيف يعمل)[\s\S]{0,80}?<\/h2><span class="comment-n">[\s\S]{0,80}?(?:étapes|خطوات)[\s\S]{0,40}?<\/summary>[\s\S]*?class="etapes"[\s\S]*?<\/details>\s*<\/section>/.test(h));
     check(`${f} : vendeur nommé (Clicvia, clicvia.com) dans l'étape de paiement`, /<p class="paie-vendeur"><span[^>]*data-pc="paieVendeur">[^<]*Clicvia[^<]*clicvia\.com/.test(h));
   }
 }

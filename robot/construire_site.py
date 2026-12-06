@@ -1099,8 +1099,8 @@ def pages_abonnement(adr, v, etat):
     <p class="petit">{L(f"Une facture vous est adressée. Pas de renouvellement automatique : nous vous prévenons {rj} jours avant la fin.", f"تُرسل إليك فاتورة. لا تجديد آلي: نعلمك قبل النهاية بـ{ISO(rj)} أيام.")}</p>
   </div>
 </section>
-<section class="carte">
-  <h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2>
+<section class="carte comment-pass" id="comment-pass">
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2><span class="comment-n">{L("4 étapes", "⁦4⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr">
     <li>Vous indiquez votre nom, votre entreprise, votre téléphone WhatsApp et votre e-mail, puis vous choisissez vos <b>métiers</b> et vos <b>gouvernorats</b> dans le formulaire ci-dessus.</li>
     <li>La page vous donne votre <b>code personnel</b> (votre numéro de commande) et un bouton « Ouvrir Telegram » : touchez <b>DÉMARRER</b> (vos choix sont dans le lien).</li>
@@ -1113,6 +1113,7 @@ def pages_abonnement(adr, v, etat):
     <li>تدفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك، وترسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع.</li>
     <li>كل صباح، تصلك طلبات العروض الجديدة التي تهمّك (ومنها «الوطنية» أو «لعدة ولايات» في اختصاصاتك).</li>
   </ol>
+  </details>
 </section>
 <p class="avert">{L("La consultation du site reste <b>gratuite, sans inscription</b> : toutes les annonces restent visibles par métier et par gouvernorat. L'abonnement ajoute seulement l'alerte personnalisée sur Telegram.",
                     "تصفح الموقع يبقى <b>مجانيًا ودون تسجيل</b>: كل الإعلانات تبقى ظاهرة حسب الاختصاص والولاية. الاشتراك يضيف فقط التنبيه الشخصي على تيليغرام.")}</p>"""
@@ -1299,8 +1300,8 @@ def construire(donnees, sortie, jour):
 {grille(items_m, None, "", "metier", cm, "grille-metiers", True)}
 <h2 class="titre-section" id="gouvernorats">{L("Par gouvernorat", "حسب الولاية")}</h2>
 {grille(items_g, None, "", "gouvernorat", cg, "grille-gouv")}
-<section class="carte" style="margin-top:18px">
-  <h2>{L("Comment ça marche ?", "كيف يعمل الموقع؟")}</h2>
+<section class="carte comment-pass" id="comment-pass">
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "كيف يعمل الموقع؟")}</h2><span class="comment-n">{L("3 étapes", "⁦3⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr">
     <li>Chaque jour, un robot lit <b>lentement</b> les nouvelles annonces sur le portail officiel de la <b>HAICOP</b>.</li>
     <li>Chaque appel d'offres est rangé par <b>métier</b> et par <b>gouvernorat</b>.</li>
@@ -1313,6 +1314,7 @@ def construire(donnees, sortie, jour):
   </ol>
   <p class="avert">{L("Ce site n'est pas officiel. Vérifiez toujours la fiche officielle avant de répondre : seule elle fait foi.", "هذا الموقع ليس رسميًا. تثبّت دائمًا من البطاقة الرسمية قبل المشاركة: هي وحدها المرجع.")} </p>
   <p class="lien-comment"><a href="a-propos/">{L("Comment fonctionne le site ?", "كيف يعمل الموقع؟")}</a></p>
+  </details>
 </section>"""
     contenu += "\n" + AVIS
     titre = f"Appels d'offres Tunisie : {len(vis)} ouverts, consultation gratuite"      # <= 70 caractères (SEO)
@@ -1512,8 +1514,8 @@ def construire(donnees, sortie, jour):
                   f'{L("Remplir le formulaire de publication", "املأ استمارة النشر")}</a>')
     else:
         action = (f'<p class="bientot-pub" id="btn-publier">{L("Bientôt : le formulaire de publication sera ouvert ici.", "قريبًا: ستُفتح استمارة النشر هنا.")}</p>')
-    contenu = f"""<section class="carte">
-  <h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2>
+    contenu = f"""<section class="carte comment-pass" id="comment-pass">
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2><span class="comment-n">{L("3 étapes", "⁦3⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr">
     <li>Vous remplissez le formulaire : entreprise, objet, métier, gouvernorat, <b>date limite</b>, contact.</li>
     <li>Un robot contrôle la demande (champs obligatoires, date limite à venir, pas de lien ni de publicité, pas de doublon).</li>
@@ -1526,6 +1528,7 @@ def construire(donnees, sortie, jour):
   </ol>
   {action}
   <p class="avert">{L("C'est gratuit. Les informations envoyées (dont le contact de l'entreprise) sont <b>publiées telles quelles</b> : n'indiquez que des coordonnées professionnelles. Les liens Internet ne sont pas acceptés.", "النشر مجاني. المعلومات المرسلة (ومنها وسيلة اتصال المؤسسة) <b>تُنشر كما هي</b>: لا تذكر إلا معطيات مهنية. الروابط غير مقبولة.")}</p>
+  </details>
 </section>
 {section_prives(prives, "../")}"""
     titre = "Publier gratuitement un appel d'offres privé en Tunisie | Alertes appels d'offres"

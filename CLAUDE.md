@@ -320,3 +320,5 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 - Vendeur nommé dans l'étape de paiement (module commun 2026-12-06b, texte `paieVendeur` : « Vendu par Clicvia (clicvia.com), éditeur de sites web en Tunisie »).
 - abonnement/ : formulaire juste sous l'offre (« Comment ça marche ? » après, dit « ci-dessus »). À 390 px : 1 060 px au lieu de 1 653 (FR), 1 003 au lieu de 1 422 (AR).
   Tests « juste sous l'offre » et « vendeur nommé » (FR + AR).
+- « Comment ça marche ? » COMPACT (règle commune § 66.6, Ahmed 06/12/2026) : `section.comment-pass` > `details.comment-pli` replié, titre + pastille « N étapes » ;
+  style en fin d'assets/style.css (avant PAIEMENT-COMMUN) ; test « compact (§ 66) » (vérifié par sabotage).
