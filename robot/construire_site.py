@@ -1039,21 +1039,6 @@ def pages_abonnement(adr, v, etat):
   </details>
   <a class="btn-pro" href="#inscription">{L("Je m'inscris", "أسجّل")}</a>
 </section>
-<section class="carte">
-  <h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2>
-  <ol class="etapes" data-l="fr">
-    <li>Vous indiquez votre nom, votre entreprise, votre téléphone WhatsApp et votre e-mail, puis vous choisissez vos <b>métiers</b> et vos <b>gouvernorats</b> dans le formulaire ci-dessous.</li>
-    <li>La page vous donne votre <b>code personnel</b> (votre numéro de commande) et un bouton « Ouvrir Telegram » : touchez <b>DÉMARRER</b> (vos choix sont dans le lien).</li>
-    <li>Vous payez par D17, izi, Flouci ou Wafacash, avec pour motif votre code, et envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement.</li>
-    <li>Chaque matin, vous recevez les nouveaux appels d'offres qui vous concernent (y compris ceux « national » ou « plusieurs gouvernorats » de vos métiers).</li>
-  </ol>
-  <ol class="etapes" data-l="ar">
-    <li>تكتب اسمك ومؤسستك وهاتف واتساب وبريدك الإلكتروني، ثم تختار <b>اختصاصاتك</b> و<b>ولاياتك</b> في الاستمارة أسفله.</li>
-    <li>تعطيك الصفحة <b>رمزك الشخصي</b> (رقم طلبك) وزر « افتح تيليغرام »: المس <b>ابدأ</b> (اختياراتك موجودة في الرابط).</li>
-    <li>تدفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك، وترسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع.</li>
-    <li>كل صباح، تصلك طلبات العروض الجديدة التي تهمّك (ومنها «الوطنية» أو «لعدة ولايات» في اختصاصاتك).</li>
-  </ol>
-</section>
 <section class="carte abo" id="inscription" aria-labelledby="abo-titre">
   <h2 id="abo-titre">{L("Inscription", "التسجيل")}</h2>
   {bandeau_attente(adr['robot'])}
@@ -1113,6 +1098,21 @@ def pages_abonnement(adr, v, etat):
     <p class="petit">{L("Pas Telegram ? Il s'installe en une minute (Google Play, App Store), puis revenez toucher le bouton. En attendant, tous les appels d'offres restent consultables gratuitement sur ce site.", "ليس لديك تيليغرام؟ يُثبَّت في دقيقة (Google Play، App Store)، ثم عد والمس الزر. في الأثناء، كل طلبات العروض متاحة مجانًا في هذا الموقع.")}</p>
     <p class="petit">{L(f"Une facture vous est adressée. Pas de renouvellement automatique : nous vous prévenons {rj} jours avant la fin.", f"تُرسل إليك فاتورة. لا تجديد آلي: نعلمك قبل النهاية بـ{ISO(rj)} أيام.")}</p>
   </div>
+</section>
+<section class="carte">
+  <h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2>
+  <ol class="etapes" data-l="fr">
+    <li>Vous indiquez votre nom, votre entreprise, votre téléphone WhatsApp et votre e-mail, puis vous choisissez vos <b>métiers</b> et vos <b>gouvernorats</b> dans le formulaire ci-dessus.</li>
+    <li>La page vous donne votre <b>code personnel</b> (votre numéro de commande) et un bouton « Ouvrir Telegram » : touchez <b>DÉMARRER</b> (vos choix sont dans le lien).</li>
+    <li>Vous payez par D17, izi, Flouci ou Wafacash, avec pour motif votre code, et envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement.</li>
+    <li>Chaque matin, vous recevez les nouveaux appels d'offres qui vous concernent (y compris ceux « national » ou « plusieurs gouvernorats » de vos métiers).</li>
+  </ol>
+  <ol class="etapes" data-l="ar">
+    <li>تكتب اسمك ومؤسستك وهاتف واتساب وبريدك الإلكتروني، ثم تختار <b>اختصاصاتك</b> و<b>ولاياتك</b> في الاستمارة أعلاه.</li>
+    <li>تعطيك الصفحة <b>رمزك الشخصي</b> (رقم طلبك) وزر « افتح تيليغرام »: المس <b>ابدأ</b> (اختياراتك موجودة في الرابط).</li>
+    <li>تدفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك، وترسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع.</li>
+    <li>كل صباح، تصلك طلبات العروض الجديدة التي تهمّك (ومنها «الوطنية» أو «لعدة ولايات» في اختصاصاتك).</li>
+  </ol>
 </section>
 <p class="avert">{L("La consultation du site reste <b>gratuite, sans inscription</b> : toutes les annonces restent visibles par métier et par gouvernorat. L'abonnement ajoute seulement l'alerte personnalisée sur Telegram.",
                     "تصفح الموقع يبقى <b>مجانيًا ودون تسجيل</b>: كل الإعلانات تبقى ظاهرة حسب الاختصاص والولاية. الاشتراك يضيف فقط التنبيه الشخصي على تيليغرام.")}</p>"""
