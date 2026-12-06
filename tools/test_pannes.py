@@ -445,6 +445,9 @@ try:
     vieux = fiche(107030, pub=plus(JOUR, -20), limite=plus(JOUR, 15))
     tous = du_jour + [j2, vieux]
     code, envois, mem, log = lancer_telegram(tmp, tous, secrets=False)
+    # 06/12/2026 (Ahmed) : messages des canaux Telegram envoyés MUETS (jamais de sonnerie chez les abonnés)
+    check("Telegram : messages des canaux envoyés muets (disable_notification)",
+          '"disable_notification": "true"' in open(os.path.join(SITE, "robot", "telegram.py"), encoding="utf-8").read())
     check("Telegram absent (pas de secrets) : rien envoyé, pas d'échec (code 0), pas de mémoire",
           code == 0 and not envois and mem is None and "pas encore configuré" in log)
     code, envois, mem, log = lancer_telegram(tmp, tous)
