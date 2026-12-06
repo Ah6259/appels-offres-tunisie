@@ -316,7 +316,7 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   métiers sur 2 lignes au plus, jamais coupés par « … » (« Plusieurs gouvernorats », « National / non précisé »). Test « DESIGN.1 » de
   tools/test_site.mjs (vérifié par sabotage). Contrôle `audit_accueils.mjs` (projets-ahmed) : 0 défaut à 390 et 1280 px.
 
-## 06/12/2026 — « Plus de confiance » sur les Alertes Pro (étude « Pass sans achat » d'Ahmed ; branche `retouches`, pas encore en ligne)
+## 06/12/2026 — « Plus de confiance » sur les Alertes Pro (étude « Pass sans achat » d'Ahmed ; EN LIGNE le 06/12/2026, tests verts)
 - Vendeur nommé dans l'étape de paiement (module commun 2026-12-06b, texte `paieVendeur` : « Vendu par Clicvia (clicvia.com), éditeur de sites web en Tunisie »).
 - abonnement/ : formulaire juste sous l'offre (« Comment ça marche ? » après, dit « ci-dessus »). À 390 px : 1 060 px au lieu de 1 653 (FR), 1 003 au lieu de 1 422 (AR).
   Tests « juste sous l'offre » et « vendeur nommé » (FR + AR).
