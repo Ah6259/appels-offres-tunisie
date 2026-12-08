@@ -33,6 +33,12 @@ PREFIXE = "https://www.douane.gov.tn/"
 UA = "Mozilla/5.0 (compatible; alertes-ao-tunisie; robot lent, 1 page par jour)"
 FICHIER = os.path.join(os.path.dirname(ICI), "donnees", "encheres.json")
 GARDER_JOURS = 60          # ventes dont l'échéance est passée depuis plus de 60 jours : oubliées
+AUJOURDHUI = None         # 08/12/2026 : date fixée par les tests (sinon le jour réel) : un test à date fixe ne casse plus
+                          # 60 jours plus tard (bombe à retardement du 08/12/2026)
+
+
+def aujourdhui():
+    return dt.date.fromisoformat(AUJOURDHUI) if AUJOURDHUI else dt.date.today()
 SEUIL_CHUTE = 0.3
 # Moins de lignes que ça = lecteur cassé, même à la première lecture (352 lignes le 14/10/2026 ; règle commune § 17, 15/10/2026)
 MINIMUM_LIGNES = 50
@@ -206,7 +212,7 @@ def main():
         sauver(d)
         print(f"  ! échec : {raison} — anciennes ventes gardées ({len(d['ventes'])})")
         return 1
-    oubli = (dt.date.today() - dt.timedelta(days=GARDER_JOURS)).isoformat()
+    oubli = (aujourdhui() - dt.timedelta(days=GARDER_JOURS)).isoformat()
     connues = d["ventes"]
     nouvelles = 0
     for v in ventes:
@@ -223,7 +229,7 @@ def main():
     d["derniere_lecture_reussie"] = maintenant
     d["statut_source"] = {"etat": "ok", "depuis": maintenant, "raison": ""}
     sauver(d)
-    ouvertes = sum(1 for x in d["ventes"].values() if x["date_limite"] >= dt.date.today().isoformat())
+    ouvertes = sum(1 for x in d["ventes"].values() if x["date_limite"] >= aujourdhui().isoformat())
     print(f"  {len(ventes)} lignes lues, {nouvelles} nouvelles, {ouvertes} ventes encore ouvertes")
     return 0
 

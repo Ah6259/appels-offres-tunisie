@@ -569,6 +569,7 @@ with copie_site() as s:
 # =========================================================== F. Ventes aux enchères (Douane)
 print("\nF. Ventes aux enchères (page de la Douane simulée)")
 import lire_douane as D  # noqa: E402
+D.AUJOURDHUI = JOUR       # 08/12/2026 : le robot juge les dates au jour du test (plus de bombe à retardement)
 MINIMUM_VRAI, D.MINIMUM_LIGNES = D.MINIMUM_LIGNES, 5   # les pages simulées ont 13 lignes
 D.DORMIR = ATTENTES.append
 
