@@ -163,6 +163,9 @@ html[dir="rtl"] .hero-illu{float:left;margin:-6px 8px 2px -4px}
 }
 
 /* ---- pied de page ---- */
+/* LANGUES.LIENS (10/12/2026) : lien lisible sans script vers la même page dans l'autre langue (robot/langues.py) */
+.autre-langue{margin:18px auto 0;text-align:center;font-size:14px}
+.autre-langue a{color:var(--texte);font-weight:600;display:inline-block;padding:10px 6px;min-height:44px}
 footer{background:var(--carte);border-top:1px solid var(--ligne);margin-top:24px;padding:22px 0 30px;color:var(--doux);font-size:13.5px}
 footer .pied-logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--texte);margin-bottom:8px}
 footer .pied-logo img{width:24px;height:24px}

@@ -1,791 +1,791 @@
 {
  "_version": 2,
  "a-propos/index.html": {
-  "empreinte": "cbcaac6c5509ff6d",
-  "date": "2026-12-06"
+  "empreinte": "3dc6fb7325815be1",
+  "date": "2026-12-10"
  },
  "abonnement/conditions/index.html": {
-  "empreinte": "50a9fdcb210768e2",
-  "date": "2026-12-06"
+  "empreinte": "cdaee1f5807ebd18",
+  "date": "2026-12-10"
  },
  "abonnement/index.html": {
-  "empreinte": "5002cabf681bb213",
+  "empreinte": "8bc05c2c0dd24ce8",
   "date": "2026-12-10"
  },
  "ar/a-propos/index.html": {
-  "empreinte": "fe865ef0ff9a6771",
-  "date": "2026-12-06"
+  "empreinte": "1769aca4fac26d0e",
+  "date": "2026-12-10"
  },
  "ar/abonnement/conditions/index.html": {
-  "empreinte": "162c4b4c1d0970f2",
-  "date": "2026-12-06"
+  "empreinte": "8c3caaf893864fda",
+  "date": "2026-12-10"
  },
  "ar/abonnement/index.html": {
-  "empreinte": "bb337d6cdd141fce",
+  "empreinte": "204524456b337d55",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/ariana/index.html": {
-  "empreinte": "23f1493382cd3434",
+  "empreinte": "05c34e16bedb33d7",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/beja/index.html": {
-  "empreinte": "86e426d5ab89a1f6",
+  "empreinte": "2b99aded7d103a45",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/ben-arous/index.html": {
-  "empreinte": "583ed05ed086b208",
+  "empreinte": "39893ab6f223d84c",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/bizerte/index.html": {
-  "empreinte": "8256242364f54ad3",
+  "empreinte": "85474653c201899e",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/gabes/index.html": {
-  "empreinte": "f59bddd9aa9aed03",
+  "empreinte": "fa833f5592bad775",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/gafsa/index.html": {
-  "empreinte": "9845bfddf8d9fc6a",
+  "empreinte": "6e1c026889aaab0c",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/jendouba/index.html": {
-  "empreinte": "34412c2133e70947",
+  "empreinte": "52cc8faa50d94734",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/kairouan/index.html": {
-  "empreinte": "c13032676b409a74",
+  "empreinte": "bb9e69e2e229ea06",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/kasserine/index.html": {
-  "empreinte": "10bb16f99c365bca",
+  "empreinte": "702232af5caebfa2",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/kebili/index.html": {
-  "empreinte": "3d338450ee7097ef",
+  "empreinte": "3795a5a00923deb1",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/la-manouba/index.html": {
-  "empreinte": "7d3e55f37a9bfc24",
+  "empreinte": "0de673513a145395",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/le-kef/index.html": {
-  "empreinte": "6568e7f6600c6ece",
+  "empreinte": "287941a9fec7ead7",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/mahdia/index.html": {
-  "empreinte": "4f8709c16321ae8c",
+  "empreinte": "90dc73ec0112550d",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/medenine/index.html": {
-  "empreinte": "e568c45a62e3adfa",
+  "empreinte": "c7842cbb48055153",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/monastir/index.html": {
-  "empreinte": "f869077b1ddd9cef",
+  "empreinte": "9010409daaad8d64",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/nabeul/index.html": {
-  "empreinte": "7a73658cdc9cb4d7",
+  "empreinte": "f7d0c6eeec40c3e2",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/national/index.html": {
-  "empreinte": "be09de3ceac5ceae",
+  "empreinte": "0095584ae063e60a",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/plusieurs/index.html": {
-  "empreinte": "786d190fea850876",
+  "empreinte": "9c18c572ab5a6eab",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/sfax/index.html": {
-  "empreinte": "4c1f9f09ff8d5157",
+  "empreinte": "a1f19a4173a1a0db",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/sidi-bouzid/index.html": {
-  "empreinte": "f81f3d96b04a5ef8",
+  "empreinte": "781183987ad6d3fc",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/siliana/index.html": {
-  "empreinte": "7ac83cd55e76ab19",
+  "empreinte": "dd2166e8a6cfb8ba",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/sousse/index.html": {
-  "empreinte": "f2d7befe17b49b29",
+  "empreinte": "52ef90ad85fc45e4",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/tataouine/index.html": {
-  "empreinte": "3825cdbe54071352",
+  "empreinte": "d4ffd83699b8c3fb",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/tozeur/index.html": {
-  "empreinte": "fecb51e4cedf1987",
+  "empreinte": "32e6df3b7419ec20",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/tunis/index.html": {
-  "empreinte": "81819f1dcd89aa68",
+  "empreinte": "29e779046c13da6d",
   "date": "2026-12-10"
  },
  "ar/gouvernorat/zaghouan/index.html": {
-  "empreinte": "2d80ef76387dd241",
+  "empreinte": "65f6cf51c4b7ce53",
   "date": "2026-12-10"
  },
  "ar/index.html": {
-  "empreinte": "b571d1f33d1ed8a5",
+  "empreinte": "f4f31cab50dddf87",
   "date": "2026-12-10"
  },
  "ar/metier/alimentation/index.html": {
-  "empreinte": "f2151d7e5aff3bd3",
+  "empreinte": "a9a7473e7e9af06b",
   "date": "2026-12-10"
  },
  "ar/metier/assurances/index.html": {
-  "empreinte": "30ada2ca6cc76d3e",
+  "empreinte": "2ebaabf28dcb8121",
   "date": "2026-12-10"
  },
  "ar/metier/autres/index.html": {
-  "empreinte": "7580bfa4a6d55de1",
+  "empreinte": "da3f1f90ee7495e4",
   "date": "2026-12-10"
  },
  "ar/metier/btp-genie-civil/index.html": {
-  "empreinte": "2a011288181983f3",
+  "empreinte": "64693826121f50a7",
   "date": "2026-12-10"
  },
  "ar/metier/electricite/index.html": {
-  "empreinte": "62db50d198097dd1",
+  "empreinte": "e0e051c71c706499",
   "date": "2026-12-10"
  },
  "ar/metier/etudes-conseil/index.html": {
-  "empreinte": "f078e75146221fbb",
+  "empreinte": "0163f0b04a7c303e",
   "date": "2026-12-10"
  },
  "ar/metier/fournitures-bureau/index.html": {
-  "empreinte": "ccb06b27f03b0b42",
+  "empreinte": "8dcce6fae58e244d",
   "date": "2026-12-10"
  },
  "ar/metier/habillement/index.html": {
-  "empreinte": "d694843967ce1e40",
+  "empreinte": "01742d404f0f4627",
   "date": "2026-12-10"
  },
  "ar/metier/informatique/index.html": {
-  "empreinte": "e14efb95f2ab81fb",
+  "empreinte": "a93b3d05bef4c7b4",
   "date": "2026-12-10"
  },
  "ar/metier/medical/index.html": {
-  "empreinte": "7ec667777d4020c9",
+  "empreinte": "de99552319cc153e",
   "date": "2026-12-10"
  },
  "ar/metier/nettoyage-gardiennage/index.html": {
-  "empreinte": "b01d1f7e3bacdf51",
+  "empreinte": "6cf655248ebd6cab",
   "date": "2026-12-10"
  },
  "ar/metier/transport-vehicules/index.html": {
-  "empreinte": "48a83eaf1a9dc05c",
+  "empreinte": "34a8dd9702261f2a",
   "date": "2026-12-10"
  },
  "ar/publier/index.html": {
-  "empreinte": "7d2221f1cdcfa0cf",
-  "date": "2026-12-06"
+  "empreinte": "7b072ff436000cd8",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/ariana/index.html": {
-  "empreinte": "bcb934fdae797ce2",
-  "date": "2026-12-06"
+  "empreinte": "f14982bb34aa521a",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/beja/index.html": {
-  "empreinte": "3263eaa99c2aaf7c",
-  "date": "2026-12-06"
+  "empreinte": "a833f04b0dc595f6",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/ben-arous/index.html": {
-  "empreinte": "d00e373a1a46ae86",
-  "date": "2026-12-06"
+  "empreinte": "ff15ae173e5ce378",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/bizerte/index.html": {
-  "empreinte": "1bd1ee33d6629bb9",
-  "date": "2026-12-06"
+  "empreinte": "344453c6089b49de",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/gabes/index.html": {
-  "empreinte": "f650be4de60d8302",
-  "date": "2026-12-06"
+  "empreinte": "53055dfa48d4ac76",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/gafsa/index.html": {
-  "empreinte": "01e8cfc9c3908de1",
-  "date": "2026-12-06"
+  "empreinte": "a664052943ce4a0c",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/jendouba/index.html": {
-  "empreinte": "c9bfea0757270153",
-  "date": "2026-12-06"
+  "empreinte": "aeef58352a04c658",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/kairouan/index.html": {
-  "empreinte": "42a691a6d3758cde",
-  "date": "2026-12-06"
+  "empreinte": "18a672c8182f0778",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/kasserine/index.html": {
-  "empreinte": "0e737803e8d3dc5e",
-  "date": "2026-12-06"
+  "empreinte": "cc5ff54c2b3c9a8e",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/le-kef/index.html": {
-  "empreinte": "8ebb3198f5741e95",
-  "date": "2026-12-06"
+  "empreinte": "6478271c425ab3bc",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/mahdia/index.html": {
-  "empreinte": "c394e35288d33705",
-  "date": "2026-12-06"
+  "empreinte": "e37f2e2b609a822f",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/monastir/index.html": {
-  "empreinte": "71f9bd37612f2be3",
-  "date": "2026-12-06"
+  "empreinte": "1ebcfb2731c40948",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/nabeul/index.html": {
-  "empreinte": "d8a24c54fe415307",
-  "date": "2026-12-06"
+  "empreinte": "7639c3db4f979d98",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/sfax/index.html": {
-  "empreinte": "e96a49dadcc6a502",
-  "date": "2026-12-06"
+  "empreinte": "8eb53a8a6dd7a698",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/sousse/index.html": {
-  "empreinte": "d38b8babb3aa93a7",
-  "date": "2026-12-06"
+  "empreinte": "a1f8358151191260",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/tunis/index.html": {
-  "empreinte": "780f9edca8d57512",
-  "date": "2026-12-06"
+  "empreinte": "371e671376f959f3",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/gouvernorat/zaghouan/index.html": {
-  "empreinte": "c58093bf61e07d52",
-  "date": "2026-12-06"
+  "empreinte": "de5eec7b478d3a7f",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/index.html": {
-  "empreinte": "e377e499ce04aec5",
-  "date": "2026-12-06"
+  "empreinte": "13346879485b7bcd",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/alimentation/index.html": {
-  "empreinte": "1595e28d1b6383a3",
-  "date": "2026-12-06"
+  "empreinte": "1503c9e841e69ad8",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/btp-genie-civil/index.html": {
-  "empreinte": "743f28c0ae1e9a95",
-  "date": "2026-12-06"
+  "empreinte": "d7fc0374e07d99da",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/electricite/index.html": {
-  "empreinte": "7615ce05258a4e62",
-  "date": "2026-12-06"
+  "empreinte": "2fc98df2230cd8b6",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/etudes-conseil/index.html": {
-  "empreinte": "dfef1f91826af71c",
-  "date": "2026-12-06"
+  "empreinte": "cf4389b532c610ec",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/informatique/index.html": {
-  "empreinte": "9e21965ba4e29fec",
-  "date": "2026-12-06"
+  "empreinte": "120fa08d66cb1fe2",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/medical/index.html": {
-  "empreinte": "f9ea7069cf0dbe87",
-  "date": "2026-12-06"
+  "empreinte": "2fb64e0f173b2890",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/nettoyage-gardiennage/index.html": {
-  "empreinte": "6922a4879a49ab30",
-  "date": "2026-12-06"
+  "empreinte": "2002f4b81b1790e7",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-10/metier/transport-vehicules/index.html": {
-  "empreinte": "54b8adb571e6bdab",
-  "date": "2026-12-06"
+  "empreinte": "96642d4d899b8dd4",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/ariana/index.html": {
-  "empreinte": "bf7dc19e0d097214",
-  "date": "2026-12-06"
+  "empreinte": "8ee6c0ee87b9f6cc",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/ben-arous/index.html": {
-  "empreinte": "83759abaff995bd2",
-  "date": "2026-12-06"
+  "empreinte": "f0aa469346f46a1b",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/bizerte/index.html": {
-  "empreinte": "a130027fafaa1596",
-  "date": "2026-12-06"
+  "empreinte": "bfd1dd5c33dfcce0",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/gabes/index.html": {
-  "empreinte": "20a0c884dc6a31d1",
-  "date": "2026-12-06"
+  "empreinte": "73c177414b1a42da",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/gafsa/index.html": {
-  "empreinte": "6dd1aaba831da05e",
-  "date": "2026-12-06"
+  "empreinte": "74dec0098ed18419",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/kairouan/index.html": {
-  "empreinte": "c58a3fd0678d3c44",
-  "date": "2026-12-06"
+  "empreinte": "76724cc3388d4388",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/kebili/index.html": {
-  "empreinte": "c64a49192c0c7304",
-  "date": "2026-12-06"
+  "empreinte": "1b342a9e36577e7c",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/mahdia/index.html": {
-  "empreinte": "f592cf943454d5ef",
-  "date": "2026-12-06"
+  "empreinte": "335fd9d8657230ec",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/medenine/index.html": {
-  "empreinte": "834680f531ec4804",
-  "date": "2026-12-06"
+  "empreinte": "e5e71884fcc009df",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/nabeul/index.html": {
-  "empreinte": "02cf5b5d22621088",
-  "date": "2026-12-06"
+  "empreinte": "6102f7b1fe4e1752",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/sfax/index.html": {
-  "empreinte": "05da26c125cec9ec",
-  "date": "2026-12-06"
+  "empreinte": "55c502b895b18130",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/sousse/index.html": {
-  "empreinte": "8c4cc116938d31a3",
-  "date": "2026-12-06"
+  "empreinte": "183ba161257a8ed2",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/gouvernorat/tunis/index.html": {
-  "empreinte": "81afb5fd608b048c",
-  "date": "2026-12-06"
+  "empreinte": "ef5864fb676fe4e6",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/index.html": {
-  "empreinte": "40a69e1a2361fbae",
-  "date": "2026-12-06"
+  "empreinte": "26bf84c392cc3d7d",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/alimentation/index.html": {
-  "empreinte": "6e1b310785641c30",
-  "date": "2026-12-06"
+  "empreinte": "7707172c821e02c9",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/btp-genie-civil/index.html": {
-  "empreinte": "772347cb7981573b",
-  "date": "2026-12-06"
+  "empreinte": "e3231de854cbafb1",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/electricite/index.html": {
-  "empreinte": "a1645fb5f8a57b73",
-  "date": "2026-12-06"
+  "empreinte": "93736cd5dedb5fe3",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/etudes-conseil/index.html": {
-  "empreinte": "09cb0baecf75c7e0",
-  "date": "2026-12-06"
+  "empreinte": "8e12a1f7b45dc1f8",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/informatique/index.html": {
-  "empreinte": "5687e67db98caa75",
-  "date": "2026-12-06"
+  "empreinte": "32e5ec5b96b5cc7a",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/medical/index.html": {
-  "empreinte": "aeacbd1b3accd4e5",
-  "date": "2026-12-06"
+  "empreinte": "acf151e69259d4a6",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/nettoyage-gardiennage/index.html": {
-  "empreinte": "54a574b82c481be9",
-  "date": "2026-12-06"
+  "empreinte": "b543e7ea2b2c6b28",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-11/metier/transport-vehicules/index.html": {
-  "empreinte": "184ea8f5f66e4751",
-  "date": "2026-12-06"
+  "empreinte": "48739d363a220bbb",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-12/gouvernorat/tunis/index.html": {
-  "empreinte": "17232a9147950f61",
-  "date": "2026-12-09"
+  "empreinte": "0a609ad2f49e1f13",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-12/index.html": {
-  "empreinte": "cab8a79d7d335f0e",
-  "date": "2026-12-09"
+  "empreinte": "f45446a905a1b296",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-12/metier/btp-genie-civil/index.html": {
-  "empreinte": "f5dd67d5002d7ef6",
-  "date": "2026-12-09"
+  "empreinte": "727bb420aba51c70",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-12/metier/etudes-conseil/index.html": {
-  "empreinte": "47963f0a5ae945e0",
-  "date": "2026-12-09"
+  "empreinte": "f9f9406edfd193c6",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-12/metier/medical/index.html": {
-  "empreinte": "1452bfebece1c85d",
-  "date": "2026-12-09"
+  "empreinte": "9b00938334bd18d1",
+  "date": "2026-12-10"
  },
  "ar/rapports/2026-12/metier/transport-vehicules/index.html": {
-  "empreinte": "097479d44ba2437b",
-  "date": "2026-12-09"
+  "empreinte": "86bfd50b6163454b",
+  "date": "2026-12-10"
  },
  "ar/rapports/index.html": {
-  "empreinte": "cf45c2fa46112138",
-  "date": "2026-12-09"
+  "empreinte": "95bc83f538cc76c1",
+  "date": "2026-12-10"
  },
  "gouvernorat/ariana/index.html": {
-  "empreinte": "867e22171d42b3d4",
+  "empreinte": "8360b522c4d56f42",
   "date": "2026-12-10"
  },
  "gouvernorat/beja/index.html": {
-  "empreinte": "149f6cf24d3bbb66",
+  "empreinte": "616488342a796976",
   "date": "2026-12-10"
  },
  "gouvernorat/ben-arous/index.html": {
-  "empreinte": "ecfdc620154adb8f",
+  "empreinte": "01463c0c3f0f3986",
   "date": "2026-12-10"
  },
  "gouvernorat/bizerte/index.html": {
-  "empreinte": "e06479b0fa8417dc",
+  "empreinte": "d04810fa6ac4c933",
   "date": "2026-12-10"
  },
  "gouvernorat/gabes/index.html": {
-  "empreinte": "bf7bf60d12e7377a",
+  "empreinte": "70656a77d9d619bd",
   "date": "2026-12-10"
  },
  "gouvernorat/gafsa/index.html": {
-  "empreinte": "27442fddbb6f674e",
+  "empreinte": "41cd84198b9c4ce9",
   "date": "2026-12-10"
  },
  "gouvernorat/jendouba/index.html": {
-  "empreinte": "908118b1d1078c0f",
+  "empreinte": "8d1f2f22d29dafd4",
   "date": "2026-12-10"
  },
  "gouvernorat/kairouan/index.html": {
-  "empreinte": "c3ea6d74eebbe60e",
+  "empreinte": "ed7669645b062853",
   "date": "2026-12-10"
  },
  "gouvernorat/kasserine/index.html": {
-  "empreinte": "449e8ceda9695b40",
+  "empreinte": "5f59c361476638db",
   "date": "2026-12-10"
  },
  "gouvernorat/kebili/index.html": {
-  "empreinte": "8cc2a61554163d70",
+  "empreinte": "009306f460b12298",
   "date": "2026-12-10"
  },
  "gouvernorat/la-manouba/index.html": {
-  "empreinte": "172e8994063d8397",
+  "empreinte": "ecf70a471e970eaf",
   "date": "2026-12-10"
  },
  "gouvernorat/le-kef/index.html": {
-  "empreinte": "b81749b71d4ae323",
+  "empreinte": "6c2866bad3de3e15",
   "date": "2026-12-10"
  },
  "gouvernorat/mahdia/index.html": {
-  "empreinte": "acdd86151531d6c3",
+  "empreinte": "077c62df61708e9c",
   "date": "2026-12-10"
  },
  "gouvernorat/medenine/index.html": {
-  "empreinte": "9a593d38fa57b196",
+  "empreinte": "20ce4e7b836db81c",
   "date": "2026-12-10"
  },
  "gouvernorat/monastir/index.html": {
-  "empreinte": "334ad81b70b255e6",
+  "empreinte": "0d5f828ac83d6111",
   "date": "2026-12-10"
  },
  "gouvernorat/nabeul/index.html": {
-  "empreinte": "c5fd9a7d9fe45a7d",
+  "empreinte": "a791aebe65c7f0a9",
   "date": "2026-12-10"
  },
  "gouvernorat/national/index.html": {
-  "empreinte": "bca6ef84158e70be",
+  "empreinte": "3ef4dacfc78faa3a",
   "date": "2026-12-10"
  },
  "gouvernorat/plusieurs/index.html": {
-  "empreinte": "faaf64dbad00cce4",
+  "empreinte": "e8371a4094d9a74b",
   "date": "2026-12-10"
  },
  "gouvernorat/sfax/index.html": {
-  "empreinte": "691996836c7c0675",
+  "empreinte": "4e5b9d2a67a069f9",
   "date": "2026-12-10"
  },
  "gouvernorat/sidi-bouzid/index.html": {
-  "empreinte": "7e647bcafdde63b4",
+  "empreinte": "1cb1247ec13cdd5a",
   "date": "2026-12-10"
  },
  "gouvernorat/siliana/index.html": {
-  "empreinte": "2cc71862b4e5d48e",
+  "empreinte": "c43921c8603e376d",
   "date": "2026-12-10"
  },
  "gouvernorat/sousse/index.html": {
-  "empreinte": "af9e8f69dfd8d134",
+  "empreinte": "bfb3246c88655a9f",
   "date": "2026-12-10"
  },
  "gouvernorat/tataouine/index.html": {
-  "empreinte": "e8d789493fa4e550",
+  "empreinte": "a52bcde45e5318e6",
   "date": "2026-12-10"
  },
  "gouvernorat/tozeur/index.html": {
-  "empreinte": "0e01aadb97df79a0",
+  "empreinte": "6d3a094c3f04501e",
   "date": "2026-12-10"
  },
  "gouvernorat/tunis/index.html": {
-  "empreinte": "5df273d73a5566a0",
+  "empreinte": "671eb046518df7a6",
   "date": "2026-12-10"
  },
  "gouvernorat/zaghouan/index.html": {
-  "empreinte": "d2eec95c65de1b34",
+  "empreinte": "2a96eb00d8fe1e1e",
   "date": "2026-12-10"
  },
  "index.html": {
-  "empreinte": "7d6860e9d12205a8",
+  "empreinte": "b6c8ad678cdf7e49",
   "date": "2026-12-10"
  },
  "metier/alimentation/index.html": {
-  "empreinte": "c9f651f74d25a25f",
+  "empreinte": "ad46e6ad291af70c",
   "date": "2026-12-10"
  },
  "metier/assurances/index.html": {
-  "empreinte": "f5f07d68145d5632",
+  "empreinte": "d4c090799ad17ae6",
   "date": "2026-12-10"
  },
  "metier/autres/index.html": {
-  "empreinte": "9cbc8aba0113b588",
+  "empreinte": "07578f064b228b65",
   "date": "2026-12-10"
  },
  "metier/btp-genie-civil/index.html": {
-  "empreinte": "05907d878345fd4d",
+  "empreinte": "0bde6bb15eca2ec7",
   "date": "2026-12-10"
  },
  "metier/electricite/index.html": {
-  "empreinte": "4ede2909b786e38e",
+  "empreinte": "b96edfbb500e0ecb",
   "date": "2026-12-10"
  },
  "metier/etudes-conseil/index.html": {
-  "empreinte": "65ada67cf05518f7",
+  "empreinte": "cef4ba9a2d4d38b4",
   "date": "2026-12-10"
  },
  "metier/fournitures-bureau/index.html": {
-  "empreinte": "72737c543eb65e6e",
+  "empreinte": "fd39e843774b08ef",
   "date": "2026-12-10"
  },
  "metier/habillement/index.html": {
-  "empreinte": "2bcfefdf20e92adb",
+  "empreinte": "ba468d5807340cd2",
   "date": "2026-12-10"
  },
  "metier/informatique/index.html": {
-  "empreinte": "dc75ce92addfc97a",
+  "empreinte": "96163114853c942c",
   "date": "2026-12-10"
  },
  "metier/medical/index.html": {
-  "empreinte": "fe53b885d6a92893",
+  "empreinte": "0fb14dd2296a5cf3",
   "date": "2026-12-10"
  },
  "metier/nettoyage-gardiennage/index.html": {
-  "empreinte": "5754cf18a60e63d5",
+  "empreinte": "c48b1d3ca3a31971",
   "date": "2026-12-10"
  },
  "metier/transport-vehicules/index.html": {
-  "empreinte": "d5675a2ffb53ced7",
+  "empreinte": "ae19ec0a6efec45b",
   "date": "2026-12-10"
  },
  "publier/index.html": {
-  "empreinte": "2d39d83972cf2b1b",
-  "date": "2026-12-06"
+  "empreinte": "c02b6b0c6166edb4",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/ariana/index.html": {
-  "empreinte": "a269c0353dffb2d3",
-  "date": "2026-12-06"
+  "empreinte": "90a80cbf63e7ba54",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/beja/index.html": {
-  "empreinte": "0b36cdf24ad7da37",
-  "date": "2026-12-06"
+  "empreinte": "9aa281d4ff41bbd9",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/ben-arous/index.html": {
-  "empreinte": "7ffcaa475d6b83da",
-  "date": "2026-12-06"
+  "empreinte": "28b5aa103c8bce4c",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/bizerte/index.html": {
-  "empreinte": "6bfe049a0abdc805",
-  "date": "2026-12-06"
+  "empreinte": "9d14acfb122b2fdd",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/gabes/index.html": {
-  "empreinte": "798d74f27175dec2",
-  "date": "2026-12-06"
+  "empreinte": "484365d047931c5a",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/gafsa/index.html": {
-  "empreinte": "d1e8bf33727c7074",
-  "date": "2026-12-06"
+  "empreinte": "4132beccf8ba570b",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/jendouba/index.html": {
-  "empreinte": "2600e9b13a225924",
-  "date": "2026-12-06"
+  "empreinte": "6d0ab3a3da7df25f",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/kairouan/index.html": {
-  "empreinte": "adfa863316e33228",
-  "date": "2026-12-06"
+  "empreinte": "9d0bf73c30b7624f",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/kasserine/index.html": {
-  "empreinte": "ce84dfb81bac56b4",
-  "date": "2026-12-06"
+  "empreinte": "26a4eba0f56c3dfa",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/le-kef/index.html": {
-  "empreinte": "d9ae71dd5e914b13",
-  "date": "2026-12-06"
+  "empreinte": "63e0dd1e553c9e08",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/mahdia/index.html": {
-  "empreinte": "4bcd0b775c8fd496",
-  "date": "2026-12-06"
+  "empreinte": "84e89d61ae6d35c9",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/monastir/index.html": {
-  "empreinte": "7b49b55db3281510",
-  "date": "2026-12-06"
+  "empreinte": "e24834e61c33dd5d",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/nabeul/index.html": {
-  "empreinte": "70776873dd2fa11b",
-  "date": "2026-12-06"
+  "empreinte": "467cd03341cf9039",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/sfax/index.html": {
-  "empreinte": "4d3586aeb23acd17",
-  "date": "2026-12-06"
+  "empreinte": "01c5674d4230ecfb",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/sousse/index.html": {
-  "empreinte": "14041d66bc16d7da",
-  "date": "2026-12-06"
+  "empreinte": "66a824c723d18e1a",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/tunis/index.html": {
-  "empreinte": "7c79c433fa46a81a",
-  "date": "2026-12-06"
+  "empreinte": "90c5f3a46bc43149",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/gouvernorat/zaghouan/index.html": {
-  "empreinte": "a8c3189151224030",
-  "date": "2026-12-06"
+  "empreinte": "3a7e95d9d5988e53",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/index.html": {
-  "empreinte": "993a5b7705d4168d",
-  "date": "2026-12-06"
+  "empreinte": "bae1c6b6c816f67c",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/alimentation/index.html": {
-  "empreinte": "a4b8d3775c386c18",
-  "date": "2026-12-06"
+  "empreinte": "4cc030b560dcc958",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/btp-genie-civil/index.html": {
-  "empreinte": "dd61d86623b73494",
-  "date": "2026-12-06"
+  "empreinte": "1b71b1fc1cb5697e",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/electricite/index.html": {
-  "empreinte": "b5a380de08bf0924",
-  "date": "2026-12-06"
+  "empreinte": "6fa8c85a3fc28c0d",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/etudes-conseil/index.html": {
-  "empreinte": "1d16f97a3fff5773",
-  "date": "2026-12-06"
+  "empreinte": "ea32c7dda1ed3a6c",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/informatique/index.html": {
-  "empreinte": "9a97f813a11909cb",
-  "date": "2026-12-06"
+  "empreinte": "4c8404ba0b11851e",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/medical/index.html": {
-  "empreinte": "7cd0d7d6341d42d8",
-  "date": "2026-12-06"
+  "empreinte": "58870d4ba0de12c7",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/nettoyage-gardiennage/index.html": {
-  "empreinte": "66ea84942e5ef5da",
-  "date": "2026-12-06"
+  "empreinte": "9bdceafbe9c8d08f",
+  "date": "2026-12-10"
  },
  "rapports/2026-10/metier/transport-vehicules/index.html": {
-  "empreinte": "219189ed6c8dc780",
-  "date": "2026-12-06"
+  "empreinte": "ac54512043226209",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/ariana/index.html": {
-  "empreinte": "ab9fece656b747e8",
-  "date": "2026-12-06"
+  "empreinte": "8610ba64a66fa5c4",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/ben-arous/index.html": {
-  "empreinte": "de44f75d50e4ae1c",
-  "date": "2026-12-06"
+  "empreinte": "a504ff1f638d8c71",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/bizerte/index.html": {
-  "empreinte": "0d304d293b18e185",
-  "date": "2026-12-06"
+  "empreinte": "4147b3edd250f132",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/gabes/index.html": {
-  "empreinte": "a74c4553bcecda4e",
-  "date": "2026-12-06"
+  "empreinte": "6af35d940652f18a",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/gafsa/index.html": {
-  "empreinte": "5f68a116b64760a8",
-  "date": "2026-12-06"
+  "empreinte": "e00b0e1f1cf6c44d",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/kairouan/index.html": {
-  "empreinte": "1bfc83d6001438bf",
-  "date": "2026-12-06"
+  "empreinte": "d8682ee531532bc6",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/kebili/index.html": {
-  "empreinte": "ab04bc98565545ba",
-  "date": "2026-12-06"
+  "empreinte": "e970c04d88b4042f",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/mahdia/index.html": {
-  "empreinte": "4d7e3499a59899d9",
-  "date": "2026-12-06"
+  "empreinte": "10517bcbb916938c",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/medenine/index.html": {
-  "empreinte": "70c5906ca442bc2a",
-  "date": "2026-12-06"
+  "empreinte": "25e864b73d450f6f",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/nabeul/index.html": {
-  "empreinte": "3a0fd87b16102675",
-  "date": "2026-12-06"
+  "empreinte": "852ee4734f6fd1be",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/sfax/index.html": {
-  "empreinte": "bbc70b3b6c80e1ac",
-  "date": "2026-12-06"
+  "empreinte": "f7b938695201e747",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/sousse/index.html": {
-  "empreinte": "5b7c3d06ce53b044",
-  "date": "2026-12-06"
+  "empreinte": "ac9a23ca806e3033",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/gouvernorat/tunis/index.html": {
-  "empreinte": "8e18a2dc3a5a8064",
-  "date": "2026-12-06"
+  "empreinte": "88e3ffd2f0a24001",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/index.html": {
-  "empreinte": "1a479179d423592c",
-  "date": "2026-12-06"
+  "empreinte": "fab75b31135fe6d2",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/alimentation/index.html": {
-  "empreinte": "4e9e00c827e14e30",
-  "date": "2026-12-06"
+  "empreinte": "b18e63687af95523",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/btp-genie-civil/index.html": {
-  "empreinte": "ee636314684d1595",
-  "date": "2026-12-06"
+  "empreinte": "6b2dc116ac22fc5c",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/electricite/index.html": {
-  "empreinte": "fad8ed1443915847",
-  "date": "2026-12-06"
+  "empreinte": "9c993906a7d59a86",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/etudes-conseil/index.html": {
-  "empreinte": "f6dc20e227ea397c",
-  "date": "2026-12-06"
+  "empreinte": "35ba1b90cae8a6a1",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/informatique/index.html": {
-  "empreinte": "89aebf6e2279dfe8",
-  "date": "2026-12-06"
+  "empreinte": "b13b4376ea9352e3",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/medical/index.html": {
-  "empreinte": "4ad336ccd8e09089",
-  "date": "2026-12-06"
+  "empreinte": "987c319eaccf3278",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/nettoyage-gardiennage/index.html": {
-  "empreinte": "ba38693579b90a90",
-  "date": "2026-12-06"
+  "empreinte": "f61055daf4550c24",
+  "date": "2026-12-10"
  },
  "rapports/2026-11/metier/transport-vehicules/index.html": {
-  "empreinte": "b4f15077a64db314",
-  "date": "2026-12-06"
+  "empreinte": "d3c30690ec70578e",
+  "date": "2026-12-10"
  },
  "rapports/2026-12/gouvernorat/tunis/index.html": {
-  "empreinte": "a97896cd9d56f27c",
-  "date": "2026-12-09"
+  "empreinte": "2ad96ae1a139e296",
+  "date": "2026-12-10"
  },
  "rapports/2026-12/index.html": {
-  "empreinte": "167e941353dc1b5f",
-  "date": "2026-12-09"
+  "empreinte": "2a6db1cc92d1b1ad",
+  "date": "2026-12-10"
  },
  "rapports/2026-12/metier/btp-genie-civil/index.html": {
-  "empreinte": "67dbcb3e17947976",
-  "date": "2026-12-09"
+  "empreinte": "5d3e839c9b270fc5",
+  "date": "2026-12-10"
  },
  "rapports/2026-12/metier/etudes-conseil/index.html": {
-  "empreinte": "0d374fb959ed43d3",
-  "date": "2026-12-09"
+  "empreinte": "34dd2b34bf2b674c",
+  "date": "2026-12-10"
  },
  "rapports/2026-12/metier/medical/index.html": {
-  "empreinte": "e6e06d706e82925c",
-  "date": "2026-12-09"
+  "empreinte": "386edda90c0af36a",
+  "date": "2026-12-10"
  },
  "rapports/2026-12/metier/transport-vehicules/index.html": {
-  "empreinte": "5e02d0b1bc7b740c",
-  "date": "2026-12-09"
+  "empreinte": "b17cd9d60091f837",
+  "date": "2026-12-10"
  },
  "rapports/index.html": {
-  "empreinte": "d5bd2b719390680e",
-  "date": "2026-12-09"
+  "empreinte": "460b4d47593dbc8d",
+  "date": "2026-12-10"
  },
  "video/index.html": {
   "empreinte": "c0486386784f3a36",
-  "date": "2026-12-06"
+  "date": "2026-12-10"
  }
 }

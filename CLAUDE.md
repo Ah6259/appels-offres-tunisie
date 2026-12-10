@@ -338,3 +338,11 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   email-clients, après le « oui » d'Ahmed à l'essai (§ 80.3). Envoi : robot du dépôt privé des abonnés (module commun `alertes_email.py`),
   désinscription en 1 clic, carnet `memoire.json` « email ». Détail : projets-ahmed/outils communs/email-clients/LISEZMOI.md.
 - Ahmed (10/12) : phrase « Frais de l'application (environ 2 DT) en plus » RETIRÉE (offre + conditions, FR + AR) ; test qui bloque (jamais remise).
+
+## 10/12/2026 — LANGUES.LIENS (Bing : la bonne langue pour chaque recherche, même réparation que Documents)
+- Cause : le <head> était juste (hreflang, canonical, lang) mais aucune page n'avait de lien <a> lisible SANS script vers l'autre langue
+  (bouton de langue fabriqué par assets/page.js) ; ni <meta http-equiv="content-language">, ni xhtml:link dans le plan du site ;
+  des titres > 60 et descriptions > 155 caractères. Bing ne prend hreflang que comme indice faible.
+- Réparation (générateur) : robot/langues.py (tete_langues + lien_autre_langue, desc_seo 155 sans « … », description arabe coupée proprement), robot/construire_site.py (titre FR <= 60, description <= 155, plan du site avec xhtml:link), robot/rapports.py (titre d'un rapport sans « (n relevés) » s'il dépasse 60 : le mois reste), tools/page_video.py (la page vidéo ne garde ni le lien ni content-language), style .autre-langue. Chaque page FR porte « Cette page en arabe », chaque page AR « هذه الصفحة بالفرنسية »
+  (<a href hreflang rel="alternate">, avant le pied de page, 44 px) ; content-language = lang ; titre FR <= 60 (AR <= 70), description 40-155, jamais « … ».
+- Test qui bloque : tools/test_site.mjs (bloc LANGUES.LIENS, sur toutes les pages du disque) — vérifié par sabotage. Contrôle en ligne commun : `outils visibilite/liens_langues.py <site> --pages 4`.

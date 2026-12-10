@@ -657,6 +657,8 @@ def page_sous(cs, hist, m, e, t, nom, slug, lfr, lar, v, etat, images=False):
             + ("(chiffres définitifs)." if e.get("fige") else f"(chiffres au {cs.dfr(e['derniere_date'])})."))]
     fil_items = [("Accueil", cs.URL_SITE), ("Rapports du mois", cs.URL_SITE + "rapports/"), (mfr, f"{cs.URL_SITE}rapports/{m}/"), (lfr, url)]
     titre = f"{titre_fr} ({nb(n)} relevés) | Alertes appels d'offres"
+    if len(f"{titre_fr} ({nb(n)} relevés)") > 60:      # LANGUES.LIENS (10/12/2026) : titre <= 60 ; le mois (dans titre_fr) reste, sinon même titre chaque mois
+        titre = titre_fr
     desc = (f"{titre_fr} : {nb(n)} appels d'offres publics relevés sur le portail officiel HAICOP, par acheteur, avec la liste et le lien "
             f"vers chaque fiche officielle. Chiffres vérifiables, gratuit. {titre_ar}.")
     ap = apercu(chemin, f"Appels d’offres à {lfr}" if t == "gouvernorat" else f"Appels d’offres publics : {lfr}", m, f"{nb(n)} appels d’offres relevés",

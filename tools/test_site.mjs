@@ -15,6 +15,46 @@ const URL_SITE = "https://appels-offres.clicvia.com/";
 const lire = f => readFileSync(join(root, f), "utf8");
 let erreurs = 0, total = 0;
 const check = (desc, cond) => { total++; if (!cond) { console.log("FAIL " + desc); erreurs++; } else console.log("OK   " + desc); };
+// LANGUES.LIENS (10/12/2026, même réparation que Documents) : Bing montrait la page arabe aux recherches françaises (aucun lien <a> lisible
+// sans script vers l'autre langue). Chaque page à deux langues doit avoir, dans le HTML SERVI : un <a href hreflang rel="alternate"> vers
+// CHAQUE autre version du <head>, <meta http-equiv="content-language"> = <html lang>, titre <= 60 (<= 70 en arabe) sans « … »,
+// description 40-155 ; plan du site avec xmlns:xhtml et les mêmes xhtml:link que le <head>.
+{
+  const LL_BASE = "https://appels-offres.clicvia.com/";
+  const plan = lire("sitemap.xml");
+  const blocs = new Map([...plan.matchAll(/<url><loc>([^<]+)<\/loc>([\s\S]*?)<\/url>/g)].map(m => [m[1], m[2]]));
+  const attrsDe = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1].toLowerCase(), m[2]]));
+  const pb = [];
+  let vues = 0;
+  for (const f of (() => { const l = []; (function voir(d) { for (const x of readdirSync(join(root, d))) { const p = d ? d + "/" + x : x;
+    if (["node_modules", ".git", "tools", "captures", "exemples"].includes(x) || x.startsWith(".")) continue;
+    if (statSync(join(root, p)).isDirectory()) voir(p); else if (x === "index.html") l.push(p); } })(""); return l; })()) {
+    const h = lire(f), url = new URL(f.replace(/index\.html$/, ""), LL_BASE).href;
+    const tete = h.slice(0, h.indexOf("</head>"));
+    const alt = {};
+    for (const t of tete.match(/<link\b[^>]*>/g) || []) { const a = attrsDe(t); if (a.rel === "alternate" && a.hreflang && a.href) alt[a.hreflang] = a.href; }
+    const autres = Object.entries(alt).filter(([l, u]) => l !== "x-default" && u !== url);
+    if (!autres.length) continue;
+    vues++;
+    const lang = (h.match(/<html\b[^>]*\slang="([^"]+)"/) || [])[1] || "";
+    const corps = h.replace(/<script\b[\s\S]*?<\/script>/g, "");
+    const liens = [...corps.matchAll(/<a\b[^>]*>/g)].map(m => attrsDe(m[0])).filter(a => a.href);
+    for (const [l, u] of autres)
+      if (!liens.some(a => a.hreflang === l && new URL(a.href, url).href === u)) pb.push(`${f} : pas de lien <a hreflang="${l}"> vers ${u}`);
+    if ((tete.match(/<meta http-equiv="content-language" content="([^"]*)">/) || [])[1] !== lang) pb.push(`${f} : content-language absent ou différent de lang="${lang}"`);
+    const titre = ((tete.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "").replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"');
+    if (titre.length > (lang === "ar" ? 70 : 60) || /…|\.\.\./.test(titre)) pb.push(`${f} : titre ${titre.length} car. ou coupé « … »`);
+    const desc = ((tete.match(/<meta name="description" content="([^"]*)">/) || [])[1] || "").replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"');
+    if (desc.length < 40 || desc.length > 155) pb.push(`${f} : description ${desc.length} car. (40-155)`);
+    const b = blocs.get(url);
+    if (b !== undefined) {
+      const dans = new Set([...b.matchAll(/<xhtml:link\b[^>]*>/g)].map(m => attrsDe(m[0])).map(a => a.hreflang + " " + a.href));
+      for (const [l, u] of Object.entries(alt)) if (!dans.has(l + " " + u)) pb.push(`sitemap.xml ${url} : xhtml:link ${l} ${u} manquant`);
+    }
+  }
+  check(`LANGUES.LIENS : ${vues} pages à deux langues (lien <a hreflang> sans script, content-language, titre, description, xhtml:link)` + (pb.length ? " : " + pb.slice(0, 4).join(" | ") + (pb.length > 4 ? ` (+${pb.length - 4})` : "") : ""),
+    vues >= 100 && !pb.length && /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/.test(plan));
+}
 { // FREINS a b (10/12/2026, oui d'Ahmed) : b) « Voir un exemple : les alertes du jour » = les 3 derniers appels d'offres publiés (pages du site
   // qui existent), dans l'offre avant « Je m'inscris », replié, texte seulement ; a) choix « e-mail » CACHÉ tant que l'envoi est fermé.
   // Placé en tête : ces vérifications passent même si une partie plus bas du test s'arrête.

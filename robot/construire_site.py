@@ -499,7 +499,7 @@ def filtres(aos, avec_metier=True, avec_gouv=True):
 
 def titre70(long, court):
     """SEO (08/11/2026) : Google coupe les titres vers 60-70 caractères -> version courte si la longue dépasse."""
-    return long if len(long) <= 70 else court
+    return long if len(long) <= 60 else court      # LANGUES.LIENS (10/12/2026) : titre français <= 60 (Bing)
 
 
 # 19/11/2026 (Ahmed, CV.3 « accueils lourds ») : l'accueil écrivait ses 443 appels d'offres (833 Ko, 17 600 éléments : 9 s avant d'être
@@ -607,9 +607,10 @@ AVIS = """<section class="carte avis" id="avis" aria-labelledby="avis-titre">
 </section>"""
 
 
-def titre_seo(t, maxi=70):
+def titre_seo(t, maxi=60):
     """SEO (08/11/2026, plan d'Ahmed pour tous les sites) : Google coupe les titres vers 60-70 caractères. Le suffixe « | Alertes appels
-    d'offres » saute si le titre dépasse ; s'il dépasse encore, coupé au dernier mot entier avec « … »."""
+    d'offres » saute si le titre dépasse ; s'il dépasse encore, coupé à un séparateur ou au dernier mot entier.
+    LANGUES.LIENS (10/12/2026) : titre français <= 60 caractères (Bing), jamais « … »."""
     if len(t) <= maxi:
         return t
     t = t.split(" | ")[0].strip()
@@ -619,16 +620,16 @@ def titre_seo(t, maxi=70):
         i = t.rfind(sep, 0, maxi)
         if i >= 25:
             return t[:i].rstrip(" ,;:—-")
-    return t[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
+    return t[:maxi].rsplit(" ", 1)[0].rstrip(" ,;:—-(")
 
 
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : fin de la dernière phrase entière, sinon dernier mot entier + « … »."""
+def desc_seo(d, maxi=155):
+    """Description <= 155 caractères (LANGUES.LIENS 10/12/2026) : fin de la dernière phrase entière, sinon dernier mot entier."""
     if len(d) <= maxi:
         return d
     coupe = d[:maxi]
     i = coupe.rfind(". ")
-    return coupe[:i + 1] if i >= 60 else coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
+    return coupe[:i + 1] if i >= 60 else coupe.rsplit(" ", 1)[0].rstrip(" ,;:—-(")
 
 
 DESC_AR = {}      # description arabe propre à une page (chemin -> texte), lue par robot/langues.py pour la page ar/<chemin> (08/11/2026)
@@ -1372,8 +1373,8 @@ def construire(donnees, sortie, jour):
 </section>"""
     contenu += "\n" + AVIS
     titre = f"Appels d'offres Tunisie : {len(vis)} ouverts, consultation gratuite"      # <= 70 caractères (SEO)
-    desc = ("Les appels d'offres publics tunisiens du jour (source officielle HAICOP), par métier et gouvernorat, avec date limite et caution. "
-            "Gratuit, sans inscription.")
+    desc = ("Les appels d'offres publics tunisiens du jour (source officielle HAICOP), par métier et gouvernorat, avec date limite. "
+            "Gratuit, sans inscription.")      # LANGUES.LIENS (10/12/2026) : <= 155 caractères
     hero = hero_carte(hero, cg, "")
     pages.append(("", page("", "", titre, desc, hero, contenu, v, etat, jsonld, " hero-photo")))
 
@@ -1675,9 +1676,13 @@ def construire(donnees, sortie, jour):
     adresses_sm = [(a, c) for a, c in adresses_sm if os.path.exists(os.path.join(sortie, a + "index.html")) and not noindex(a)]
     compte_a_rebours = [re.compile(r'<small class="reste">.*?</small>', re.S), re.compile(r'data-panne="\d"'), re.compile(r'<div class="alerte-panne[^"]*" id="alerte-panne"[^>]*>.*?</div>', re.S), re.compile(r"\((?:encore \d+ jours|demain|aujourd’hui)\)")]
     DATES = LM.dates(sortie, [a + "index.html" for a, _ in adresses_sm], jour, "donnees/lastmod.json", compte_a_rebours)
-    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    # LANGUES.LIENS (10/12/2026) : chaque page à deux langues porte ses xhtml:link fr / ar / x-default (mêmes adresses que le <head>)
+    a_deux_langues = {c for c, _ in pages}
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for a, c in adresses_sm:
-        sitemap.append(f"  <url><loc>{URL_SITE}{a}</loc><lastmod>{dates_pages.get(c) or DATES.get(a + 'index.html') or jour}</lastmod></url>")
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in (
+            ("fr", URL_SITE + c), ("ar", URL_SITE + "ar/" + c), ("x-default", URL_SITE + c))) if c in a_deux_langues else ""
+        sitemap.append(f"  <url><loc>{URL_SITE}{a}</loc><lastmod>{dates_pages.get(c) or DATES.get(a + 'index.html') or jour}</lastmod>{alt}</url>")
     sitemap.append("</urlset>")
     ecrire(sortie, "sitemap.xml", "\n".join(sitemap) + "\n")
     print(f"  {len(pages)} pages, {len(vis)} appels d'offres ouverts (sur {len(aos)} en mémoire), "

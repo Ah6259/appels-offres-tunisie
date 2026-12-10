@@ -37,11 +37,12 @@ def titre_seo(t, maxi=70, suffixes=(" | Alertes appels d'offres", " | Alertes ap
         i = t.rfind(sep, 0, place)
         if i >= 38:
             return t[:i].rstrip(" ,;:—-·") + suffixe
-    return t[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-·(") + "…" + suffixe
+    return t[:place].rsplit(" ", 1)[0].rstrip(" ,;:—-·(") + suffixe   # LANGUES.LIENS (10/12/2026) : coupe au mot, jamais « … »
 
 
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : coupée à la fin de la dernière phrase entière, sinon au dernier mot + « … »."""
+def desc_seo(d, maxi=155):
+    """Description <= 155 caractères (LANGUES.LIENS 10/12/2026 : au-delà, Bing coupe ou réécrit) : coupée à la fin de la dernière
+    phrase entière, sinon au dernier mot (jamais « … »)."""
     d = " ".join(str(d).split())
     if len(d) <= maxi:
         return d
@@ -49,7 +50,7 @@ def desc_seo(d, maxi=165):
     i = max(coupe.rfind(". "), coupe.rfind(" ! "), coupe.rfind(" ? "), coupe.rfind("؟ "), coupe.rfind("۔ "))
     if i >= 60:
         return coupe[:i + 1].strip()
-    return coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "…"
+    return coupe.rsplit(" ", 1)[0].rstrip(" ,;:—-(،")
 
 
 def retirer_langue(page, autre):
@@ -150,9 +151,7 @@ def textes_arabes(page):
         if len(t) >= 40 and "clicvia.com" not in t and not re.match(r"^[^\w\u0600-\u06FF]", t):
             desc = t
             break
-    if len(desc) > 158:
-        desc = desc[:155].rsplit(" ", 1)[0] + "…"
-    return titre, desc
+    return titre, desc_seo(desc, 155)
 
 
 MIROIR = set()        # chemins des pages fabriquées à ce passage (elles existent en arabe) ; rempli par construire_site.py
@@ -196,10 +195,21 @@ def _reecrire_liens(page, chemin):
     return re.sub(r'\b(href|src|srcset|action|poster)="([^"]*)"', attr, page)
 
 
-def tete_langues(chemin):
+def tete_langues(chemin, L):
+    """LANGUES.LIENS (10/12/2026) : Bing lit d'abord <meta http-equiv="content-language"> et <html lang> (hreflang = indice faible)."""
     fr, ar = URL_SITE + chemin, URL_SITE + "ar/" + chemin
-    return (f'<link rel="alternate" hreflang="fr" href="{fr}">\n<link rel="alternate" hreflang="ar" href="{ar}">\n'
+    return (f'<meta http-equiv="content-language" content="{L}">\n<link rel="alternate" hreflang="fr" href="{fr}">\n<link rel="alternate" hreflang="ar" href="{ar}">\n'
             f'<link rel="alternate" hreflang="x-default" href="{fr}">')
+
+
+def lien_autre_langue(page, chemin, L, vers):
+    """LANGUES.LIENS (10/12/2026, même solution que Documents) : lien VISIBLE et lisible SANS script vers la même page dans l'autre
+    langue (avant, seul le bouton de langue fabriqué par assets/page.js y menait : Bing montrait la page arabe aux recherches
+    françaises). Texte dans la langue de la page (§ 73), placé juste avant le pied de page."""
+    if '<footer id="pied">' not in page:
+        raise SystemExit(f"ÉCHEC - {chemin or 'accueil'} : <footer id=\"pied\"> attendu (lien vers l'autre langue)")
+    hl, txt = ("fr", "هذه الصفحة بالفرنسية") if L == "ar" else ("ar", "Cette page en arabe")
+    return page.replace('<footer id="pied">', f'<p class="autre-langue wrap"><a href="{vers or "./"}" hreflang="{hl}" rel="alternate">{txt}</a></p>\n<footer id="pied">', 1)
 
 
 def versions(page, chemin):
@@ -209,7 +219,6 @@ def versions(page, chemin):
         titre_ar = re.search(r"<title>(.*?)</title>", page, re.S).group(1).split(" | ")[0]
     if not desc_ar:
         desc_ar = titre_ar
-    tete = tete_langues(chemin)
     profondeur = chemin.count("/")
     vers_ar = "../" * profondeur + "ar/" + chemin            # bouton de langue : adresse relative de l'autre version
     vers_fr = "../" * (profondeur + 1) + chemin
@@ -220,14 +229,16 @@ def versions(page, chemin):
 
     page = re.sub(r'\n?<meta name="description-ar" content="[^"]*">', "", page)
     fr = attributs_langue(retirer_langue(page, "ar"), "fr")
-    fr = fr.replace('<link rel="canonical"', tete + '\n<link rel="canonical"', 1)
+    fr = fr.replace('<link rel="canonical"', tete_langues(chemin, "fr") + '\n<link rel="canonical"', 1)
+    fr = lien_autre_langue(fr, chemin, "fr", vers_ar)
     fr = fr.replace(m.group(0), f'<html lang="fr" dir="ltr" translate="no" data-racine="{racine}" data-langue-fixe="fr" data-autre-langue="{vers_ar}">', 1)
 
     ar = attributs_langue(retirer_langue(page, "fr"), "ar")
     ar = _reecrire_liens(ar, chemin)
     ar = ar.replace(m.group(0), f'<html lang="ar" dir="rtl" translate="no" data-racine="../{racine}" data-site="{racine}" data-langue-fixe="ar" data-autre-langue="{vers_fr}">', 1)
     url_ar = URL_SITE + "ar/" + chemin
-    ar = re.sub(r'<link rel="canonical" href="[^"]*">', lambda x: tete + f'\n<link rel="canonical" href="{url_ar}">', ar, count=1)
+    ar = re.sub(r'<link rel="canonical" href="[^"]*">', lambda x: tete_langues(chemin, "ar") + f'\n<link rel="canonical" href="{url_ar}">', ar, count=1)
+    ar = lien_autre_langue(ar, chemin, "ar", vers_fr)
     ar = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url_ar}">', ar, count=1)
     ar = ar.replace('<meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="ar_AR">',
                     '<meta property="og:locale" content="ar_AR"><meta property="og:locale:alternate" content="fr_FR">', 1)
