@@ -13,7 +13,7 @@ import { fileURLToPath, pathToFileURL } from "url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PAGES = existsSync(join(ROOT, "alertes/index.html")) ? ["alertes/index.html", "ar/alertes/index.html"] : ["abonnement/index.html", "ar/abonnement/index.html"];
-const MAX_ECRANS = 1.55;           // 10/12/2026 : Concours 2,06 -> 1,46 (FR) / 1,43 (AR) ; au-dessus = retour vers les anciennes lignes pleine largeur
+const MAX_ECRANS = 1.65;           // 10/12/2026 : 2,06 -> 1,46 ; puis 1,56-1,63 avec le choix « Telegram / e-mail / les deux » demandé par Ahmed (alertes e-mail OUVERTES) ; au-dessus = retour vers les lignes pleine largeur
 const L = 390, H = 844;
 const CHROMES = [process.env.CHROME, "C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
   "/usr/bin/google-chrome", "/usr/bin/chromium-browser", "/usr/bin/chromium"].filter(Boolean);

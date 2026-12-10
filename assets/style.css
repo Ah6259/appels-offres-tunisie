@@ -340,6 +340,7 @@ html[dir="rtl"] .abo input[type=email],html[dir="rtl"] .abo input[name=telephone
    La case à cocher est cachée (toujours là pour le clavier et les lecteurs d'écran) : la puce entière se colore quand elle est choisie. 44 px à toucher. */
 .abo .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--puce,74px),1fr));gap:5px}
 #abo-metiers .cases{--puce:140px}
+#abo-canal .cases{--puce:96px}
 .abo .case{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;min-width:0;cursor:pointer}
 .abo .cases .case{position:relative;justify-content:center;text-align:center;min-height:44px;box-sizing:border-box;gap:5px;background:var(--bg);border:1.5px solid var(--ligne);border-radius:10px;padding:4px 5px;font-size:13px;line-height:1.15}
 .abo .cases .case input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}

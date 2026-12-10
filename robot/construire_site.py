@@ -1019,9 +1019,11 @@ def choix_canal():
         return ""
     return f"""<fieldset class="abo-choix" id="abo-canal">
       <legend>{L("Recevoir mes alertes par", "استقبال تنبيهاتي عبر")}</legend>
+      <div class="cases">
       <label class="case"><input type="radio" name="canal" value="telegram" checked> <span>Telegram</span></label>
       <label class="case"><input type="radio" name="canal" value="email"> <span>{L("E-mail", "البريد الإلكتروني")}</span></label>
       <label class="case"><input type="radio" name="canal" value="les-deux"> <span>{L("Les deux", "الاثنان")}</span></label>
+      </div>
     </fieldset>"""
 
 
