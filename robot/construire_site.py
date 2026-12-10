@@ -1006,7 +1006,55 @@ def encadre_gouv(slug, nom, ar, n):
     return encadre_abo(t_fr, t_ar, _adresse_abo(gouv=slug), "abonnement-gouvernorat")
 
 
-def pages_abonnement(adr, v, etat):
+# FREINS a (10/12/2026, « freins a b », oui d'Ahmed) : alertes aussi par E-MAIL (au choix : Telegram, e-mail ou les deux). Envoi par le robot
+# du dépôt privé appels-offres-abonnes + Worker email-clients (Resend). Tant qu'Ahmed n'a pas dit « oui » après l'essai (interrupteur
+# ALERTES_EMAIL.clients du Worker fermé), le choix reste CACHÉ : rien n'est écrit dans la page. True = le choix « Recevoir mes alertes par »
+# apparaît dans le formulaire (champ « canal »), à ouvrir EN MÊME TEMPS que l'interrupteur du Worker.
+ALERTES_EMAIL = False
+
+
+def choix_canal():
+    """Champ « Recevoir mes alertes par : Telegram / E-mail / Les deux » (seulement quand ALERTES_EMAIL est ouvert)."""
+    if not ALERTES_EMAIL:
+        return ""
+    return f"""<fieldset class="abo-choix" id="abo-canal">
+      <legend>{L("Recevoir mes alertes par", "استقبال تنبيهاتي عبر")}</legend>
+      <label class="case"><input type="radio" name="canal" value="telegram" checked> <span>Telegram</span></label>
+      <label class="case"><input type="radio" name="canal" value="email"> <span>{L("E-mail", "البريد الإلكتروني")}</span></label>
+      <label class="case"><input type="radio" name="canal" value="les-deux"> <span>{L("Les deux", "الاثنان")}</span></label>
+    </fieldset>"""
+
+
+def exemples_alertes(vis, jour):
+    """FREINS b (10/12/2026, « freins a b », oui d'Ahmed) : avant de payer, le visiteur voit 3 alertes d'exemple du jour = les 3 derniers
+    appels d'offres réellement publiés, écrits comme ils arrivent dans Telegram ou par e-mail. Aperçu du FORMAT, pas un service offert
+    (§ 71 : aucune gratuité, les vraies alertes ne contiennent que les choix de l'abonné). Refait à chaque construction (chaque jour) ;
+    léger (§ 60 : texte seulement) ; couleurs du thème en clair et en sombre (§ 65) ; partie repliée (§ 66) ; dans l'offre, avant « Je m'inscris »."""
+    xs = sorted((a for a in vis if a.get("date_publication")), key=lambda a: (a["date_publication"], a["numero"]), reverse=True)[:3]
+    if not xs:
+        return ""
+    jour = max(a["date_publication"] for a in xs)          # date de la dernière publication : la page ne change que s'il y a du nouveau
+    items = []
+    for a in xs:
+        m, g = M_PAR_NOM[a["metier"]], G_PAR_NOM[a["gouvernorat"]]
+        lim = a.get("date_limite") or ""
+        sens = 'dir="rtl" lang="ar"' if ARABE.search(a["objet"]) else 'dir="ltr" lang="fr"'
+        acheteur = E(a.get("acheteur") or "")
+        items.append(f"""<li><b {sens}>{E(a['objet'][:160])}</b>{(" — <span>" + acheteur + "</span>") if acheteur else ""}
+      <small>{L(E(g[0]) + " · limite " + (dfr(lim)[:5] if lim else "voir la fiche"), g[2] + " · آخر أجل " + (ISO(dfr(lim)[:5]) if lim else "انظر البطاقة"))} · <a href="../metier/{m[1]}/#{E(a['numero'])}">{L("Voir sur le site", "عرض في الموقع")}</a></small></li>""")
+    n = len(xs)
+    return f"""<details class="comment-pli exemples-alertes masque-si-paiement" id="exemples"><summary><b class="exemples-titre">{L("Voir un exemple : les alertes du jour", "شاهد مثالًا: تنبيهات اليوم")}</b><span class="comment-n">{L(f"{n} alertes", f"{ISO(n)} تنبيهات")}</span></summary>
+  <p class="petit">{L(f"Les {n} derniers appels d'offres publiés, écrits comme vous les recevez chaque matin (mis à jour le {dfr(jour)}). Vos alertes ne contiennent que VOS métiers et VOS gouvernorats.",
+                     f"آخر {ISO(n)} طلبات عروض منشورة، مكتوبة كما تصلك كل صباح (تحديث {ISO(dfr(jour))}). تنبيهاتك لا تحتوي إلا على اختصاصاتك وولاياتك.")}</p>
+  <div class="msg-alerte">
+    <p class="msg-titre"><b>{L(f"Vos nouveaux appels d'offres — {dfr(jour)} ({n})", f"طلبات العروض الجديدة — {ISO(dfr(jour))} ({ISO(n)})")}</b></p>
+    <ul>{"".join(items)}</ul>
+    <p class="msg-pied">{L("Source : HAICOP. Seule la fiche officielle fait foi.", "المصدر: الهيئة العليا للطلب العمومي. البطاقة الرسمية وحدها المرجع.")}</p>
+  </div>
+</details>"""
+
+
+def pages_abonnement(adr, v, etat, vis=(), jour=""):
     """Page abonnement/ (prix, avantages, paiement, inscription) et abonnement/conditions/."""
     pm, pa, rj = ABO["prix_mois"], ABO["prix_an"], ABO["rappel_jours"]
     cases_m = "".join(f'<label class="case"><input type="checkbox" name="metiers" value="{slug}"> {icone(slug, "ic-p")}<span>{L(E(fr), ar)}</span></label>'
@@ -1033,6 +1081,7 @@ def pages_abonnement(adr, v, etat):
   </ul>
   <p class="petit masque-si-paiement">{L("Paiement après l'inscription, par D17, izi, Flouci ou Wafacash, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
                       "الدفع بعد التسجيل، عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك الشخصي: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
+  {exemples_alertes(vis, jour)}
   <a class="btn-pro" href="#inscription">{L("Je m'inscris", "أسجّل")}</a>
   <details class="paiement paiement-deja" id="paiement"><summary class="lien-paiement">{L("Déjà inscrit ? Payer avec votre code", "مسجّل من قبل؟ ادفع برمزك")}</summary>
     {liste_paiements()}
@@ -1063,6 +1112,7 @@ def pages_abonnement(adr, v, etat):
       <legend>{L("Vos gouvernorats (un ou plusieurs)", "ولاياتك (واحدة أو أكثر)")}</legend>
       <div class="cases">{cases_g}</div>
     </fieldset>
+    {choix_canal()}
     <fieldset class="abo-choix" id="abo-formule">
       <legend>{L("Votre formule", "صيغتك")}</legend>
       <label class="case"><input type="radio" name="formule" value="1 mois" checked> <span>{L(f"1 mois ({pm} DT)", f"شهر ({ISO(pm)} دينار)")}</span></label>
@@ -1560,7 +1610,7 @@ def construire(donnees, sortie, jour):
     pages.append(("encheres/", page("encheres/", "../", titre, desc, hero, contenu, v, etat_encheres, indexer=bool(encheres))))
 
     # ---- Alertes Pro (abonnement payant) et ses conditions
-    pages += pages_abonnement(adr, v, etat)
+    pages += pages_abonnement(adr, v, etat, vis, jour)
 
     # ---- Rapports du mois (18/10/2026, règle commune § 25) : chiffres tirés des annonces GRATUITES du site,
     # historique donnees/rapports.json (mois en cours recalculé, mois terminé figé ; robot/rapports.py)

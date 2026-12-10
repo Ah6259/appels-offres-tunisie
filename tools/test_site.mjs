@@ -15,6 +15,23 @@ const URL_SITE = "https://appels-offres.clicvia.com/";
 const lire = f => readFileSync(join(root, f), "utf8");
 let erreurs = 0, total = 0;
 const check = (desc, cond) => { total++; if (!cond) { console.log("FAIL " + desc); erreurs++; } else console.log("OK   " + desc); };
+{ // FREINS a b (10/12/2026, oui d'Ahmed) : b) « Voir un exemple : les alertes du jour » = les 3 derniers appels d'offres publiés (pages du site
+  // qui existent), dans l'offre avant « Je m'inscris », replié, texte seulement ; a) choix « e-mail » CACHÉ tant que l'envoi est fermé.
+  // Placé en tête : ces vérifications passent même si une partie plus bas du test s'arrête.
+  for (const f of ["abonnement/index.html", "ar/abonnement/index.html"]) {
+    const h = lire(f), m = h.match(/<details class="comment-pli exemples-alertes masque-si-paiement" id="exemples">([\s\S]*?)<\/details>/);
+    const liens = m ? [...m[1].matchAll(/href="\.\.\/metier\/([a-z0-9-]+)\/#Tender-\d+"/g)].map(x => x[1]) : [];
+    check(`${f} : 3 alertes d'exemple du jour dans l'offre (avant « Je m'inscris »), pages existantes, repliées, sans image`,
+      !!m && liens.length === 3 && liens.every(x => existsSync(join(root, (f.startsWith("ar/") ? "ar/" : "") + "metier/" + x + "/index.html")))
+      && h.indexOf('id="exemples"') > h.indexOf('id="offre"') && h.indexOf('id="exemples"') < h.indexOf('href="#inscription"') && !/<img|<svg/.test(m[1]));
+    check(`${f} : choix « e-mail » caché tant que l'envoi des alertes par e-mail est fermé (aucun champ canal)`, !/name="canal"/.test(h));
+  }
+  check("exemple des alertes : bulle lisible en clair et en sombre (variables du thème)", /\.msg-alerte\{background:var\(--bleu-tres-clair\)[^}]*color:var\(--texte\)/.test(lire("assets/style.css")));
+  // 10/12/2026 (Ahmed : « frais de 2 DT : à retirer ») : jamais de phrase sur les frais de l'application de paiement
+  const frais = /environ 2\s*DT|frais de l.application|معاليم (?:تطبيق|التطبيق)/i;
+  const fautifs = ["abonnement/index.html", "ar/abonnement/index.html", "abonnement/conditions/index.html", "ar/abonnement/conditions/index.html"].filter(f => frais.test(lire(f)));
+  check("frais de l'application (2 DT) absents (offre, conditions)" + (fautifs.length ? " : " + fautifs.join(", ") : ""), !fautifs.length);
+}
 
 // ---- Données de référence (même règle que construire_site.py) ------------------
 const etat = JSON.parse(lire("donnees/etat-source.json"));
