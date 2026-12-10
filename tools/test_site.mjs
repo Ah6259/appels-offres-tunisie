@@ -24,7 +24,7 @@ const check = (desc, cond) => { total++; if (!cond) { console.log("FAIL " + desc
     check(`${f} : 3 alertes d'exemple du jour dans l'offre (avant « Je m'inscris »), pages existantes, repliées, sans image`,
       !!m && liens.length === 3 && liens.every(x => existsSync(join(root, (f.startsWith("ar/") ? "ar/" : "") + "metier/" + x + "/index.html")))
       && h.indexOf('id="exemples"') > h.indexOf('id="offre"') && h.indexOf('id="exemples"') < h.indexOf('href="#inscription"') && !/<img|<svg/.test(m[1]));
-    check(`${f} : choix « e-mail » caché tant que l'envoi des alertes par e-mail est fermé (aucun champ canal)`, !/name="canal"/.test(h));
+    check(`${f} : choix « Recevoir mes alertes par » (Telegram / e-mail / les deux) présent, envoi par e-mail OUVERT le 10/12/2026`, (h.match(/name="canal"/g) || []).length >= 3 && /value="email"/.test(h) && /value="telegram"/.test(h));
   }
   check("exemple des alertes : bulle lisible en clair et en sombre (variables du thème)", /\.msg-alerte\{background:var\(--bleu-tres-clair\)[^}]*color:var\(--texte\)/.test(lire("assets/style.css")));
   // 10/12/2026 (Ahmed : « frais de 2 DT : à retirer ») : jamais de phrase sur les frais de l'application de paiement
