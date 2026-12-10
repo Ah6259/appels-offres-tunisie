@@ -664,8 +664,8 @@ check("abonnement : alertes dès réception du paiement, sans engagement au-del�
 check("abonnement : « la consultation du site reste gratuite »", /consultation du site reste gratuite/.test(mainA));
 const det = d.getElementById("paiement");
 const paie = texte(det);
-check("abonnement : bouton « Paiement » (fermé) qui déplie l'étape de paiement commune (30/11/2026, § 74 : D17, izi, Flouci, Wafacash, liens officiels Google Play / App Store) au 24 321 390, montant et motif",
-  det && det.tagName === "DETAILS" && !det.open && texte(det.querySelector('summary [data-l="fr"]')) === "Paiement" &&
+check("abonnement : lien « Déjà inscrit ? Payer avec votre code » (fermé) qui déplie l'étape de paiement commune (30/11/2026, § 74 : D17, izi, Flouci, Wafacash, liens officiels Google Play / App Store) au 24 321 390, montant et motif",
+  det && det.tagName === "DETAILS" && !det.open && texte(det.querySelector('summary [data-l="fr"]')) === "Déjà inscrit ? Payer avec votre code" &&
   ["Faites un transfert", "24 321 390", "25 DT / mois", "votre code personnel", "Wafacash"].every(x => paie.includes(x)) && ["tn.mobipost", "tn.izi.consumer", "com.kaoun.flouci", "com.b3g.wafacash.jibi"].every(u => det.querySelector(`a[href*="${u}"]`))
   && ["id1475640303", "id1603653941", "id1486786024", "id1200782472"].every(u => det.querySelector(`a[data-ios*="${u}"]`)));
 { // 30/11/2026 (Ahmed : « tous les sites ont la même chose ») : textes communs du parcours d'achat = ceux du module (bloc PARCOURS de
@@ -1227,6 +1227,22 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
       vrai.length === 2 && vrai[0] === `formulaire-alertes-commence@${SITE}` && new RegExp(`^envoi-alertes-[a-z0-9-]+@${SITE}$`).test(vrai[1]));
     check(`CE.FORMULAIRES : robot (champ piège) -> aucun « envoyé » compté (${faux.join(" | ") || "rien"})`, !faux.some(p => p.startsWith("envoi-")));
   }
+}
+// CE.FORMULAIRES (10/12/2026, oui d'Ahmed) — frein 6 : UN seul chemin dans l'offre (gros bouton « Je m'inscris », puis seulement un LIEN
+// « Déjà inscrit ? Payer avec votre code ») ; frein 2 : métiers et gouvernorats en petites cases (puces) sur plusieurs colonnes, 44 px à toucher.
+// La hauteur réelle du formulaire au téléphone est vérifiée dans un vrai Chrome par tools/test_formulaire.mjs.
+for (const f of ["abonnement/index.html", "ar/abonnement/index.html"]) {
+  if (!existsSync(join(root, f))) continue;
+  const offre = (lire(f).match(/<section class="offre-pro" id="offre">([\s\S]*?)<\/section>/) || [])[1] || "";
+  const iBtn = offre.indexOf('class="btn-pro" href="#inscription"'), iPaie = offre.indexOf('id="paiement"');
+  check(`${f} : frein 6 — un seul gros bouton dans l'offre (« Je m'inscris ») AVANT le lien de paiement des inscrits, plus de bouton « Paiement » au-dessus`,
+    iBtn > 0 && iPaie > iBtn && (offre.match(/class="btn-pro"/g) || []).length === 1 && /<summary class="lien-paiement">/.test(offre) && !/<summary class="btn-clair">/.test(offre));
+}
+{
+  const css = lire("assets/style.css");
+  check("frein 2 : cases des métiers / gouvernorats en petites puces sur plusieurs colonnes (74 px gouvernorats, 140 px métiers avec icône), 44 px à toucher, puce choisie colorée, plus de ligne pleine largeur",
+    /\.abo \.cases\{display:grid;grid-template-columns:repeat\(auto-fill,minmax\(var\(--puce,74px\),1fr\)\)/.test(css) && /#abo-metiers \.cases\{--puce:140px\}/.test(css)
+    && /\.abo \.cases \.case\{[^}]*min-height:44px/.test(css) && /\.abo \.cases \.case:has\(input:checked\)\{[^}]*background:var\(--bleu\)/.test(css) && !/minmax\(200px/.test(css));
 }
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);

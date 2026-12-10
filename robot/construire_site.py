@@ -1031,15 +1031,15 @@ def pages_abonnement(adr, v, etat):
     <li>{L(f"Pas de renouvellement automatique : rappel {rj} jours avant la fin, puis l'alerte s'arrête simplement", f"لا تجديد آلي: تذكير قبل النهاية بـ{ISO(rj)} أيام، ثم يتوقف التنبيه ببساطة")}</li>
     <li><strong>{L("Sans engagement au-delà d'un an", "دون التزام بعد السنة")}</strong></li>
   </ul>
-  <p class="petit masque-si-paiement">{L("Paiement par D17, izi, Flouci ou Wafacash (bouton « Paiement »), avec pour motif votre code personnel : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
-                      "الدفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ (زر «الدفع») مع ذكر رمزك الشخصي: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
-  <details class="paiement" id="paiement"><summary class="btn-clair">{L("Paiement", "الدفع")}</summary>
+  <p class="petit masque-si-paiement">{L("Paiement après l'inscription, par D17, izi, Flouci ou Wafacash, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
+                      "الدفع بعد التسجيل، عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك الشخصي: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
+  <a class="btn-pro" href="#inscription">{L("Je m'inscris", "أسجّل")}</a>
+  <details class="paiement paiement-deja" id="paiement"><summary class="lien-paiement">{L("Déjà inscrit ? Payer avec votre code", "مسجّل من قبل؟ ادفع برمزك")}</summary>
     {liste_paiements()}
     {lien_preuve()}
     <p class="petit">{L("Payez avec pour motif votre code personnel (donné à l’inscription), puis envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
                         "ادفع مع ذكر رمزك الشخصي (يُعطى عند التسجيل) كسبب للدفع، ثم أرسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
   </details>
-  <a class="btn-pro" href="#inscription">{L("Je m'inscris", "أسجّل")}</a>
 </section>
 <section class="carte abo" id="inscription" aria-labelledby="abo-titre">
   <h2 id="abo-titre">{L("Inscription", "التسجيل")}</h2>

@@ -335,11 +335,24 @@ html[dir="rtl"] .abo input[type=email],html[dir="rtl"] .abo input[name=telephone
 .abo input:focus{outline:0;border-color:var(--bleu);box-shadow:0 0 0 4px var(--bleu-clair)}
 .abo fieldset{border:0;margin:8px 0 0;padding:0;min-width:0}
 .abo legend{font-weight:800;font-size:14.5px;padding:0;margin:0 0 6px}
-.abo .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:6px}
-#abo-metiers .cases{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+/* CE.FORMULAIRES (10/12/2026, oui d'Ahmed, frein 2) : métiers et gouvernorats en petites cases (puces) sur plusieurs colonnes (4 gouvernorats,
+   3 métiers par ligne au téléphone ; plus sur grand écran), au lieu d'une ligne pleine largeur chacun : « Envoyer » arrive bien plus haut.
+   La case à cocher est cachée (toujours là pour le clavier et les lecteurs d'écran) : la puce entière se colore quand elle est choisie. 44 px à toucher. */
+.abo .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--puce,74px),1fr));gap:5px}
+#abo-metiers .cases{--puce:140px}
 .abo .case{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;min-width:0;cursor:pointer}
-.abo .cases .case{background:var(--bg);border:1px solid var(--ligne);border-radius:10px;padding:7px 10px}
+.abo .cases .case{position:relative;justify-content:center;text-align:center;min-height:44px;box-sizing:border-box;gap:5px;background:var(--bg);border:1.5px solid var(--ligne);border-radius:10px;padding:4px 5px;font-size:13px;line-height:1.15}
+.abo .cases .case input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.abo .cases .case span{overflow-wrap:break-word;hyphens:manual}
+#abo-metiers .cases .case{justify-content:flex-start;text-align:start;padding-inline:8px 14px}
 .abo .cases .case.tous{grid-column:1 / -1;background:var(--bleu-clair)}
+.abo .cases .case:has(input:checked){border-color:var(--bleu);background:var(--bleu);color:var(--carte);font-weight:800}
+.abo .cases .case:has(input:checked)::after{content:"✓";position:absolute;top:2px;inset-inline-end:5px;font-size:12px;line-height:1}
+.abo .cases .case:has(input:focus-visible){outline:3px solid var(--bleu);outline-offset:2px}
+/* frein 6 : un seul gros bouton « Je m'inscris » ; le paiement d'un inscrit (qui a déjà son code) = simple lien en dessous */
+.paiement-deja{margin:10px 0 0;text-align:center}
+.paiement-deja>summary.lien-paiement{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;color:var(--bleu);font-weight:700;font-size:14.5px;text-decoration:underline;text-underline-offset:3px}
+.paiement-deja[open]{text-align:start}
 .abo .case input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--bleu)}
 .abo .case span{min-width:0;overflow-wrap:anywhere}
 .abo input.abo-piege{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0;border:0;padding:0}

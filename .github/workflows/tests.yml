@@ -33,6 +33,8 @@ jobs:
       - run: npm install --no-save --no-package-lock jsdom
       - name: Test du site (pages, filtres, liens HAICOP, FR/AR, SEO)
         run: node tools/test_site.mjs
+      - name: Test du formulaire d'alertes au telephone (hauteur, cases preselectionnees, contraste - CE.FORMULAIRES 10-12-2026)
+        run: node tools/test_formulaire.mjs
       - name: Test du service worker (installation sur le telephone)
         run: node tools/test_sw.mjs
       - name: Test de la vidéo de présentation et du bouton Partager
