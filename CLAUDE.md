@@ -322,3 +322,8 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   Tests « juste sous l'offre » et « vendeur nommé » (FR + AR).
 - « Comment ça marche ? » COMPACT (règle commune § 66.6, Ahmed 06/12/2026) : `section.comment-pass` > `details.comment-pli` replié, titre + pastille « N étapes » ;
   style en fin d'assets/style.css (avant PAIEMENT-COMMUN) ; test « compact (§ 66) » (vérifié par sabotage).
+
+## 10/12/2026 — CE.FORMULAIRES freins 2 et 6 (§ 77, comme Concours)
+- Métiers (2 par ligne, avec icône) et gouvernorats (4 par ligne) en petites cases de 44 px (bloc « CE.FORMULAIRES » d'assets/style.css) :
+  « Envoyer » à 1,52 écran sous le début de l'inscription (2,12 avant). Offre : un seul gros bouton « Je m'inscris », paiement des inscrits =
+  lien « Déjà inscrit ? Payer avec votre code ». Test qui bloque `tools/test_formulaire.mjs` (copie de Concours) dans tests.yml.
