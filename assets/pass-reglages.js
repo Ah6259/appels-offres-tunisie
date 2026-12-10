@@ -7,6 +7,29 @@
 (function () {
   var PC = window.PassCommun;
   if (!PC) return;
+  /* CE.FORMULAIRES (10/12/2026, oui d'Ahmed) : étapes du formulaire d'alertes comptées dans GoatCounter (événements, comme les « envoi-… »
+     des annuaires) : « formulaire-alertes-commence@appels-offres » au 1er champ touché (une fois par page) et « envoi-alertes-<formule>@appels-offres »
+     quand l'inscription part (robot du champ piège : rien). Rien de personnel. Bilan hebdo du cercle : envois / clics vers les alertes. */
+  var CE_SITE = "appels-offres";
+  function ceCompter(path, title) {
+    try { if (window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path: path, title: title, event: true }); } catch (x) {}
+  }
+  function ceBrancher() {
+    var f = document.getElementById("abo-form");
+    if (!f || f.getAttribute("data-ce-etapes")) return;
+    f.setAttribute("data-ce-etapes", "1");
+    var vu = false;
+    function debut() { if (vu) return; vu = true; ceCompter("formulaire-alertes-commence@" + CE_SITE, "Formulaire d'alertes commencé"); }
+    f.addEventListener("input", debut);
+    f.addEventListener("change", debut);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ceBrancher); else ceBrancher();
+  function ceEnvoi(c) {
+    var piege = c && c.form && c.form.querySelector('[name="_gotcha"]');
+    if (piege && piege.value) return;
+    var fo = String((c && c.formule) || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "sans-formule";
+    ceCompter("envoi-alertes-" + fo + "@" + CE_SITE, "Formulaire d'alertes envoyé (" + fo + ")");
+  }
   PC.brancher({
     site: "appels-offres",                          // clé du site dans email-clients/sites.json (e-mail automatique)
     type: "alertes",                                // alertes payées sur Telegram (pas de code à taper sur le site)
@@ -14,6 +37,7 @@
     nomSite: { fr: "Alertes appels d'offres Tunisie", ar: "طلبات العروض تونس" },
     // E-mail automatique (A.17) EN SERVICE depuis le 25/11/2026 ; false = phrases [data-email-auto] cachées et rien envoyé
     emailAuto: true,
+    apresEnvoi: ceEnvoi,                            // CE.FORMULAIRES : « formulaire envoyé » compté (voir plus haut)
     ids: { form: "abo-form", statut: "abo-status", apres: "apres-abo", attente: "abo-attente", nouvelle: "abo-nouvelle" },
     code: { alphabet: "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", longueur: 6 },
     formules: { "1 mois": { ar: "شهر", prix: 25 }, "1 an": { ar: "سنة", prix: 199 } },   // prix : message WhatsApp « J'ai payé 25 DT… » (29/11/2026)
