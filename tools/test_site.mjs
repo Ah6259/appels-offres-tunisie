@@ -851,8 +851,8 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
 check("inscription immédiate : plus d'« activation sous 24 heures » ; listes triées du formulaire = cases",
   !/24 heures/.test(lire("abonnement/index.html")) && JSON.stringify([...fa.querySelectorAll('[name="metiers"]')].map(x => x.value).sort()) === JSON.stringify(fa.getAttribute("data-metiers").split(",")));
 w = await page("abonnement/index.html", "lang=ar");
-check("abonnement en arabe : titre, prix en دينار, bouton الدفع", /تنبيهات Pro/.test(texte(w.document.querySelector("h1"))) &&
-  /دينار/.test(texte(w.document.getElementById("abo-prix"))) && texte(w.document.querySelector('#paiement summary [data-l="ar"]')) === "الدفع");
+check("abonnement en arabe : titre, prix en دينار, lien « مسجّل من قبل؟ ادفع برمزك » (frein 6, 10/12/2026)", /تنبيهات Pro/.test(texte(w.document.querySelector("h1"))) &&
+  /دينار/.test(texte(w.document.getElementById("abo-prix"))) && texte(w.document.querySelector('#paiement summary [data-l="ar"]')) === "مسجّل من قبل؟ ادفع برمزك");
 w = await page("abonnement/conditions/index.html", "lang=fr");
 // 25/11/2026 (A.17) : le JSON envoyé par la page est ACCEPTÉ par le vrai verifier() du Worker « email-clients » (worker.js + sites.json
 // du dépôt privé projets-ahmed, assemblés comme deployer.py). Dépôt absent (GitHub) : contrôle sauté, jamais en échec.
