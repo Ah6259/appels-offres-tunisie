@@ -12984,6 +12984,18 @@
      "numero": "Tender-105199",
      "objet": "Acquisition matériel de transport",
      "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105200": {
+     "acheteur": "Hôpital Régional de Zaghoun",
+     "caution": 200,
+     "date_limite": "2026-12-26",
+     "date_publication": "2026-12-12",
+     "gouvernorat": "Zaghouan",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105200",
+     "metier": "Alimentation",
+     "numero": "Tender-105200",
+     "objet": "التزود بالمواد الغذائية لتغذية المرضى و فريق الاستمرار بالمستشفى الجهوي بزغوان اعادة اولى",
+     "procedure": "Appel d’offres ouvert"
     }
    },
    "chiffres": {
@@ -13004,17 +13016,17 @@
      "Société Tunisienne d’Electricité et de Gaz": 19,
      "Société Tunisinne de Sidérurgie El Fouladh": 4
     },
-    "appels_offres": 186,
-    "avec_caution": 167,
-    "avec_delai": 186,
-    "caution_mediane": 3510,
+    "appels_offres": 187,
+    "avec_caution": 168,
+    "avec_delai": 187,
+    "caution_mediane": 3500,
     "delai_median": 32,
-    "derniere_publication": "2026-12-11",
+    "derniere_publication": "2026-12-12",
     "jour_max": [
      "2026-12-09",
      28
     ],
-    "jours_de_publication": 10,
+    "jours_de_publication": 11,
     "par_gouvernorat": {
      "Ariana": 3,
      "Ben Arous": 9,
@@ -13039,10 +13051,11 @@
      "Sousse": 11,
      "Tataouine": 1,
      "Tozeur": 1,
-     "Tunis": 60
+     "Tunis": 60,
+     "Zaghouan": 1
     },
     "par_metier": {
-     "Alimentation": 6,
+     "Alimentation": 7,
      "Assurances": 1,
      "Autres": 32,
      "BTP / génie civil": 64,
@@ -13057,7 +13070,7 @@
     },
     "par_procedure": {
      "Appel d’offres en deux étapes": 1,
-     "Appel d’offres ouvert": 184,
+     "Appel d’offres ouvert": 185,
      "Appel d’offres restreint": 1
     },
     "premiere_publication": "2026-12-01",
@@ -13066,7 +13079,7 @@
    },
    "complet": true,
    "cree_le": "2026-12-02",
-   "derniere_date": "2026-12-11",
+   "derniere_date": "2026-12-12",
    "fige": false,
    "premier_jour": "2026-12-01",
    "ventes": {}

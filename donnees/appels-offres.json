@@ -33134,21 +33134,51 @@
    "lu_le": "2026-12-11 22:54",
    "metier": "Études / conseil",
    "gouvernorat": "Ben Arous"
+  },
+  "Tender-105200": {
+   "numero": "Tender-105200",
+   "objet": "التزود بالمواد الغذائية لتغذية المرضى و فريق الاستمرار بالمستشفى الجهوي بزغوان اعادة اولى",
+   "descriptif": "",
+   "acheteur": "Hôpital Régional de Zaghoun",
+   "type_commande": "Biens/ Nourriture",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ZAGOUANE",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-12",
+   "date_limite": "2026-12-26",
+   "heure_limite": "10:00",
+   "date_ouverture": "2026-12-26",
+   "cautionnement_provisoire_dt": [
+    200
+   ],
+   "cautionnement_total_dt": 200,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105200",
+   "source": "HAICOP",
+   "lu_le": "2026-12-12 21:34",
+   "metier": "Alimentation",
+   "gouvernorat": "Zaghouan"
   }
  },
- "mis_a_jour": "2026-12-11 22:54",
+ "mis_a_jour": "2026-12-12 21:34",
  "dernier_passage": {
-  "date": "2026-12-11 22:54",
+  "date": "2026-12-12 21:34",
   "liste_ok": true,
-  "lus": 24,
+  "lus": 1,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-11 22:54",
+ "derniere_lecture_reussie": "2026-12-12 21:34",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-11 22:54",
+  "depuis": "2026-12-12 21:34",
   "raison": ""
  }
 }
