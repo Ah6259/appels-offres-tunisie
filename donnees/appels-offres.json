@@ -1334,7 +1334,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104053",
    "source": "HAICOP",
    "lu_le": "2026-10-05 13:11",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104052": {
@@ -1719,7 +1719,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104077",
    "source": "HAICOP",
    "lu_le": "2026-10-06 12:56",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "La Manouba"
   },
   "Tender-104076": {
@@ -2092,7 +2092,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104065",
    "source": "HAICOP",
    "lu_le": "2026-10-06 12:57",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104063": {
@@ -4124,7 +4124,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104166",
    "source": "HAICOP",
    "lu_le": "2026-10-10 12:04",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104165": {
@@ -5003,7 +5003,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104198",
    "source": "HAICOP",
    "lu_le": "2026-10-13 13:35",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104199": {
@@ -9114,7 +9114,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104309",
    "source": "HAICOP",
    "lu_le": "2026-10-20 11:11",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104308": {
@@ -10031,7 +10031,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104337",
    "source": "HAICOP",
    "lu_le": "2026-10-21 11:01",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104330": {
@@ -18041,7 +18041,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104662",
    "source": "HAICOP",
    "lu_le": "2026-11-09 14:45",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104660": {
@@ -19734,7 +19734,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104706",
    "source": "HAICOP",
    "lu_le": "2026-11-11 19:07",
-   "metier": "Études / conseil",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104687": {
@@ -20921,7 +20921,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104768",
    "source": "HAICOP",
    "lu_le": "2026-11-13 13:58",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104765": {
@@ -25010,7 +25010,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104891",
    "source": "HAICOP",
    "lu_le": "2026-11-23 19:03",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-104890": {
@@ -28074,7 +28074,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105019",
    "source": "HAICOP",
    "lu_le": "2026-12-03 05:49",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Gafsa"
   },
   "Tender-105017": {
@@ -29647,7 +29647,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105063",
    "source": "HAICOP",
    "lu_le": "2026-12-05 15:11",
-   "metier": "Autres",
+   "metier": "Informatique",
    "gouvernorat": "Tunis"
   },
   "Tender-105064": {
@@ -33164,21 +33164,352 @@
    "lu_le": "2026-12-12 21:34",
    "metier": "Alimentation",
    "gouvernorat": "Zaghouan"
+  },
+  "Tender-105211": {
+   "numero": "Tender-105211",
+   "objet": "Electrification des stations de pompage des PPI par photovolataique",
+   "descriptif": "Equipement de la station de pompage d’eau Zriba Olia sise à la délégation de Zriba par une installation solaire photovoltaïque, raccordée au réseau électrique Moyenne Tension (MT)",
+   "acheteur": "Commissariat Regional au Developpement Agricole de Zaghouan",
+   "type_commande": "Travaux/ Electricité",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ZAGOUANE",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    1000
+   ],
+   "cautionnement_total_dt": 1000,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105211",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "Électricité",
+   "gouvernorat": "Zaghouan"
+  },
+  "Tender-105210": {
+   "numero": "Tender-105210",
+   "objet": "تزويد قوات الأمن الداخلي وأعوان الحدود البرية التابعين للحرس الوطني بجندوبة بالمواد العطرية للفترة المتبقية لسنة 2026",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Jendouba",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "JENDOUBA",
+   "regions_lots": [
+    "JENDOUBA"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2026-12-21",
+   "heure_limite": "10:00",
+   "date_ouverture": "2026-12-21",
+   "cautionnement_provisoire_dt": [
+    1000
+   ],
+   "cautionnement_total_dt": 1000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105210",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "Autres",
+   "gouvernorat": "Jendouba"
+  },
+  "Tender-105209": {
+   "numero": "Tender-105209",
+   "objet": "Projet de Construction d' un Parc municipal au titre de l’année 2022",
+   "descriptif": "Projet de Construction d' un Parc municipal au titre de l’année 2022",
+   "acheteur": "Municipalite de Soukra",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ARIANA",
+   "regions_lots": [
+    "ARIANA"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    80000
+   ],
+   "cautionnement_total_dt": 80000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "4",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105209",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Ariana"
+  },
+  "Tender-105208": {
+   "numero": "Tender-105208",
+   "objet": "Construction d’un clôture à l’Ecole Primaire El Waha d’El Guetar - Gafsa",
+   "descriptif": "",
+   "acheteur": "Commissariat régional de l'éducation de Gafsa",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "GAFSA",
+   "regions_lots": [
+    "GAFSA"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-18",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-18",
+   "cautionnement_provisoire_dt": [
+    2000
+   ],
+   "cautionnement_total_dt": 2000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105208",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Gafsa"
+  },
+  "Tender-105207": {
+   "numero": "Tender-105207",
+   "objet": "Cables HTA souterrains 10, 15 et 30KV",
+   "descriptif": "",
+   "acheteur": "Société Tunisienne d’Electricité et de Gaz",
+   "type_commande": "Biens/ Autres types de matériels",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2026-12-23",
+   "heure_limite": "09:00",
+   "date_ouverture": "2026-12-23",
+   "cautionnement_provisoire_dt": [
+    40000,
+    300000
+   ],
+   "cautionnement_total_dt": 340000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105207",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "Électricité",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105206": {
+   "numero": "Tender-105206",
+   "objet": "اشغال تهيئة قسم الجراحة و بيت الاموات بالمستشفى الجهوي بسليانة",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Siliana",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SILIANA",
+   "regions_lots": [
+    "SILIANA"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-08",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-08",
+   "cautionnement_provisoire_dt": [
+    10000
+   ],
+   "cautionnement_total_dt": 10000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "3",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105206",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Siliana"
+  },
+  "Tender-105205": {
+   "numero": "Tender-105205",
+   "objet": "التزود بوجبات جاهزة و توزيعها على المرضى و أطباء و أعوان الإستمرار بالمستشفى الجامعي فرحات حشاد بسوسة",
+   "descriptif": "",
+   "acheteur": "Hôpital Universitaire Farhat Hached Sousse",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SOUSSE",
+   "regions_lots": [
+    "SOUSSE"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-14",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-14",
+   "cautionnement_provisoire_dt": [
+    15000
+   ],
+   "cautionnement_total_dt": 15000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105205",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "Autres",
+   "gouvernorat": "Sousse"
+  },
+  "Tender-105204": {
+   "numero": "Tender-105204",
+   "objet": "Acquisition des accessoires médicaux de service laboratoire durant l'année 2027.",
+   "descriptif": "",
+   "acheteur": "Hôpital Régional de Tataouine",
+   "type_commande": "Biens/ Produits pharmaceutiques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TATAOUINE",
+   "regions_lots": [
+    "TATAOUINE"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-20",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-20",
+   "cautionnement_provisoire_dt": [
+    1500
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105204",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "Médical",
+   "gouvernorat": "Tataouine"
+  },
+  "Tender-105203": {
+   "numero": "Tender-105203",
+   "objet": "Acquisition des accessoires pharmaceutiques pour 2027 ح=",
+   "descriptif": "aguilles - seringues - sonde - branules",
+   "acheteur": "Hôpital Régional Sadok Mkaddem de Djerba",
+   "type_commande": "Biens/ Produits pharmaceutiques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-18",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-18",
+   "cautionnement_provisoire_dt": [],
+   "cautionnement_total_dt": null,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "4",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105203",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "Médical",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105201": {
+   "numero": "Tender-105201",
+   "objet": "Travaux d’entretien des réseaux EP, EU et EI du CETEC",
+   "descriptif": "",
+   "acheteur": "Centre D’Essais et des Techniques de Construction",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-07",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-07",
+   "cautionnement_provisoire_dt": [
+    5000
+   ],
+   "cautionnement_total_dt": 5000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105201",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:15",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105202": {
+   "numero": "Tender-105202",
+   "objet": "إقتناء معدّات إعلامية",
+   "descriptif": "Acquisition d'équipements informatiques",
+   "acheteur": "Caisse Nationale de Retraite et de Prévoyance Sociale",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-14",
+   "date_limite": "2027-01-11",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-11",
+   "cautionnement_provisoire_dt": [
+    18000,
+    900,
+    600,
+    1200,
+    4800
+   ],
+   "cautionnement_total_dt": 25500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "5",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105202",
+   "source": "HAICOP",
+   "lu_le": "2026-12-14 23:16",
+   "metier": "Informatique",
+   "gouvernorat": "Tunis"
   }
  },
- "mis_a_jour": "2026-12-13 20:49",
+ "mis_a_jour": "2026-12-14 23:16",
  "dernier_passage": {
-  "date": "2026-12-13 20:49",
+  "date": "2026-12-14 23:16",
   "liste_ok": true,
-  "lus": 0,
+  "lus": 11,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-13 20:49",
+ "derniere_lecture_reussie": "2026-12-14 23:16",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-13 20:49",
+  "depuis": "2026-12-14 23:16",
   "raison": ""
  }
 }
