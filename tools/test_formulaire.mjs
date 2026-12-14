@@ -29,7 +29,7 @@ let ok = 0, ko = 0;
 const check = (nom, cond) => { if (cond) { ok++; console.log("ok    " + nom); } else { ko++; console.log("ÉCHEC " + nom); } };
 
 let cible = null;
-for (let i = 0; i < 60 && !cible; i++) {
+for (let i = 0; i < 240 && !cible; i++) {   // 60 s au plus : sur GitHub, Chrome a mis plus de 15 s à démarrer le 14/12/2026 (robot Tests rouge sans défaut)
   await pause(250);
   try { cible = (await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json()).find(t => t.type === "page"); } catch { /* Chrome démarre */ }
 }
