@@ -602,7 +602,7 @@ AVIS = """<section class="carte avis" id="avis" aria-labelledby="avis-titre">
       <button type="submit" class="avis-envoyer"><span data-l="fr">Envoyer</span><span data-l="ar">إرسال</span></button>
       <span id="avis-status" role="status" aria-live="polite"></span>
     </div>
-    <p class="avis-mention"><span data-l="fr">Votre avis est envoyé au créateur du site (service Formspree). Rien n&#39;est envoyé sans clic sur « Envoyer ».</span><span data-l="ar">يُرسل رأيك إلى صاحب الموقع (خدمة ⁨Formspree⁩). لا يُرسل أي شيء دون الضغط على «إرسال».</span></p>
+    <p class="avis-mention"><span data-l="fr">Votre avis est envoyé au créateur du site. Rien n&#39;est envoyé sans clic sur « Envoyer ».</span><span data-l="ar">يُرسل رأيك إلى صاحب الموقع. لا يُرسل أي شيء دون الضغط على «إرسال».</span></p>
   </form>
 </section>"""
 
@@ -1101,20 +1101,22 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
     <p class="avert abo-repris" id="abo-repris" hidden>{L("Vos choix de la page précédente sont déjà cochés plus bas (métier ou gouvernorat) : vérifiez-les, puis remplissez le reste.", "اختياراتك من الصفحة السابقة محدّدة أسفله (الاختصاص أو الولاية): تحقّق منها ثم أكمل الباقي.")}</p>
     <label class="abo-etiquette" for="abo-nom">{L("Votre nom", "اسمك")}</label>
     <input id="abo-nom" name="nom" required maxlength="100" autocomplete="name">
-    <label class="abo-etiquette" for="abo-entreprise">{L("Entreprise (pour la facture)", "المؤسسة (للفاتورة)")}</label>
-    <input id="abo-entreprise" name="entreprise" required maxlength="120" autocomplete="organization">
     <label class="abo-etiquette" for="abo-tel">{L("Téléphone (8 chiffres)", "الهاتف (⁦8⁩ أرقام)")}</label>
     <input id="abo-tel" name="telephone" required inputmode="tel" pattern="[0-9 ]{{8,11}}" maxlength="11" autocomplete="tel">
     <label class="abo-etiquette" for="abo-email">{L("E-mail", "البريد الإلكتروني")}<span data-email-auto hidden> {PC("promesseEmail")}</span></label>
     <input id="abo-email" type="email" name="email" required maxlength="200" autocomplete="email">
+    <label class="abo-etiquette" for="abo-entreprise">{L("Entreprise (pour la facture)", "المؤسسة (للفاتورة)")}</label>
+    <input id="abo-entreprise" name="entreprise" required maxlength="120" autocomplete="organization">
+    <details class="abo-plie" id="abo-choix-pli"><summary>{L("Choisir mes métiers et gouvernorats (facultatif : sinon tous)", "اختيار اختصاصاتي وولاياتي (اختياري: وإلا فالكل)")}</summary>
     <fieldset class="abo-choix" id="abo-metiers">
-      <legend>{L("Vos métiers (un ou plusieurs)", "اختصاصاتك (واحد أو أكثر)")}</legend>
+      <legend>{L("Vos métiers (aucun coché = tous)", "اختصاصاتك (بدون اختيار = الكل)")}</legend>
       <div class="cases">{cases_m}</div>
     </fieldset>
     <fieldset class="abo-choix" id="abo-gouv">
-      <legend>{L("Vos gouvernorats (un ou plusieurs)", "ولاياتك (واحدة أو أكثر)")}</legend>
+      <legend>{L("Vos gouvernorats (aucun coché = toute la Tunisie)", "ولاياتك (بدون اختيار = كل الولايات)")}</legend>
       <div class="cases">{cases_g}</div>
     </fieldset>
+    </details>
     {choix_canal()}
     <fieldset class="abo-choix" id="abo-formule">
       <legend>{L("Votre formule", "صيغتك")}</legend>
@@ -1126,10 +1128,9 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
     <input type="hidden" name="page" value="">
     <input type="hidden" name="_subject" value="Abonnement Alertes Pro — Alertes appels d&#39;offres Tunisie">
     <input type="text" name="_gotcha" class="abo-piege" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" class="btn-pro">{L("Envoyer mon inscription", "أرسل تسجيلي")}</button>
+    <button type="submit" class="btn-pro">{PC("boutonCommande")}</button>
     <p id="abo-status" role="status" aria-live="polite"></p>
-    <p class="petit">{L("Vos coordonnées servent seulement à l'abonnement et à la facture : elles ne sont jamais publiées ni vendues (envoi par le service Formspree). Rien n'est envoyé sans clic sur « Envoyer ».",
-                        "تُستعمل بياناتك للاشتراك والفاتورة فقط: لا تُنشر ولا تُباع أبدًا (إرسال عبر خدمة ⁨Formspree⁩). لا يُرسل أي شيء دون الضغط على «أرسل».")}</p>
+    <p class="petit">{PC("donneesForm")}</p>
   </form>
   <div class="apres-abo" id="apres-abo" hidden>
     <h3>{L("Dernière étape : payez, puis ouvrez Telegram", "الخطوة الأخيرة: ادفع ثم افتح تيليغرام")}</h3>

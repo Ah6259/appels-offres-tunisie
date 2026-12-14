@@ -341,6 +341,10 @@ html[dir="rtl"] .abo input[type=email],html[dir="rtl"] .abo input[name=telephone
 /* CE.FORMULAIRES (10/12/2026, oui d'Ahmed, frein 2) : métiers et gouvernorats en petites cases (puces) sur plusieurs colonnes (4 gouvernorats,
    3 métiers par ligne au téléphone ; plus sur grand écran), au lieu d'une ligne pleine largeur chacun : « Envoyer » arrive bien plus haut.
    La case à cocher est cachée (toujours là pour le clavier et les lecteurs d'écran) : la puce entière se colore quand elle est choisie. 44 px à toucher. */
+/* § 87 (14/12/2026) : choix détaillés PLIÉS sous les 3 cases (nom, téléphone, e-mail) ; rien coché = tous */
+.abo-plie{margin:12px 0;border:1.5px solid var(--ligne);border-radius:12px;padding:0 12px;background:var(--bg)}
+.abo-plie>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:800;color:var(--bleu)}
+.abo-plie[open]{padding-bottom:10px}
 .abo .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--puce,74px),1fr));gap:5px}
 #abo-metiers .cases{--puce:140px}
 #abo-canal .cases{--puce:96px}

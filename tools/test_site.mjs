@@ -817,7 +817,13 @@ const envoyerAbo = async () => { fa.dispatchEvent(new w.Event("submit", { bubble
     envois.length === 0 && emails.length === 0 && d.getElementById("abo-status").textContent === "Indiquez votre e-mail : vous y recevez votre code et les étapes du paiement.");
   fa.querySelector('[name="email"]').value = "essai@example.com"; }
 await envoyerAbo();
-check("abonnement : sans métier coché -> message d'erreur, rien n'est envoyé", envois.length === 0 && d.getElementById("abo-status").className === "err" && /métier/.test(texte(d.getElementById("abo-status"))));
+// § 87 (14/12/2026) : choix PLIÉS, facultatifs (rien coché = tous) : plus d'erreur « métier », l'étape suivante (conditions) répond
+check("§ 87 : sans métier coché -> pas d'erreur « métier » (= tous), rien n'est envoyé tant que les conditions manquent", envois.length === 0 && d.getElementById("abo-status").className === "err"
+  && !/métier/.test(texte(d.getElementById("abo-status"))) && /conditions/.test(texte(d.getElementById("abo-status"))));
+check("§ 87 : nom, téléphone, e-mail = 3 premières cases (entreprise ensuite) ; métiers et gouvernorats dans un <details> FERMÉ ; bouton « Recevoir mon code — rien à payer maintenant »",
+  [...fa.querySelectorAll("input:not([type=hidden]):not([type=checkbox]):not([type=radio]), select, textarea")].slice(0, 4).map(x => x.name).join() === "nom,telephone,email,entreprise"
+  && fa.querySelector("details#abo-choix-pli #abo-metiers") && fa.querySelector("details#abo-choix-pli #abo-gouv") && !fa.querySelector("details#abo-choix-pli").open
+  && texte(fa.querySelector("button[type=submit]")).trim() === "Recevoir mon code — rien à payer maintenant");
 cocher(fa.querySelector('[name="metiers"][value="informatique"]')); cocher(fa.querySelector('[name="metiers"][value="btp-genie-civil"]'));
 await envoyerAbo();
 check("abonnement : conditions non acceptées -> rien n'est envoyé", envois.length === 0 && /conditions/.test(texte(d.getElementById("abo-status"))));
@@ -1256,8 +1262,10 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
 {
   const PAGE = "abonnement/index.html", SITE = "appels-offres", URL_PAGE = "https://appels-offres.clicvia.com/abonnement/";
   const ph = lire(PAGE), pr = lire("assets/pass-reglages.js");
-  check(`CE.FORMULAIRES : pass-reglages.js compte « formulaire-alertes-commence@${SITE} » et « envoi-alertes-<formule>@${SITE} » (apresEnvoi)`,
-    pr.includes(`var CE_SITE = "${SITE}"`) && pr.includes('"envoi-alertes-"') && pr.includes('"formulaire-alertes-commence@"') && /apresEnvoi: ceEnvoi,/.test(pr));
+  // § 87 (14/12/2026) : compteur remonté dans le module commun (mêmes noms), retiré du réglage du site
+  check(`CE.FORMULAIRES : le module commun compte « formulaire-alertes-commence@${SITE} » et « envoi-alertes-<formule>@${SITE} »`,
+    lire("assets/pass-commun.js").includes('compter("formulaire-" + SORTE + "-commence"') && lire("assets/pass-commun.js").includes('compter("envoi-" + SORTE + "-"')
+    && !/ceCompter|ceEnvoi/.test(pr) && pr.includes(`site: "${SITE}"`) && pr.includes('type: "alertes"'));
   check("CE.FORMULAIRES : la page d'alertes charge pass-reglages.js ET le compteur GoatCounter",
     /assets\/pass-reglages\.js\?v=/.test(ph) && /data-goatcounter="https:\/\/prix-eaux-tunisie\.goatcounter\.com\/count"/.test(ph));
   let J = null; try { ({ JSDOM: J } = await import("jsdom")); } catch (e) {}
