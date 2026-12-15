@@ -35,7 +35,8 @@
     if (charge) return Promise.resolve();
     if (!enCours) enCours = fetch(liste.dataset.reste).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
       liste.insertAdjacentHTML("beforeend", d.html);
-      cartes = Array.from(liste.querySelectorAll(".ao"));
+      const deja = new Set(cartes);     // cartes de la page, peut-être gardées hors de la page par appliquer()
+      cartes = cartes.concat(Array.from(liste.querySelectorAll(".ao")).filter(c => !deja.has(c)));
       cartes.forEach(texteCarte);
       charge = true;
       appliquer();
@@ -126,10 +127,15 @@
       if (tri === "recent") return (b.dataset.pub || "").localeCompare(a.dataset.pub || "") || (+b.dataset.num - +a.dataset.num);
       return (a.dataset.limite || "9999").localeCompare(b.dataset.limite || "9999") || (+b.dataset.num - +a.dataset.num);
     });
-    tries.forEach(c => liste.appendChild(c));
+    cartes = tries;                     // gardées dans l'ordre affiché
     let rang = 0;
     // une carte visée par l'adresse (#Tender-…) est toujours montrée, même au-delà des 15 premières
-    tries.forEach(c => { c.hidden = !c.dataset.ok || (rang++ >= montrees && c.id !== cible); });
+    // 15/12/2026 (§ 60, contrôle complet : 16 349 éléments sur l'accueil le lendemain d'une construction) : seules les cartes montrées
+    // restent DANS la page ; les autres sont gardées en mémoire (tableau « cartes ») et remises au besoin (filtre, « Afficher plus »)
+    tries.forEach(c => {
+      c.hidden = !c.dataset.ok || (rang++ >= montrees && c.id !== cible);
+      if (c.hidden) { if (c.parentNode) c.remove(); } else liste.appendChild(c);
+    });
     const plus = document.getElementById("plus");
     if (plus) {
       const reste = visibles - Math.min(visibles, montrees);
@@ -233,9 +239,9 @@
   function allerA() {
     let id = "";
     try { id = decodeURIComponent((location.hash || "").slice(1)); } catch (e) { return; }
-    const c = id && document.getElementById(id);
+    const c = id && (cartes.find(x => x.id === id) || document.getElementById(id));   // carte peut-être gardée hors de la page
     if (!charge && id && !c) { charger(); return; }           // annonce dans le reste de la liste : chargée puis visée
-    if (!c || !c.classList.contains("ao") || c.parentNode !== liste) return;
+    if (!c || !c.classList.contains("ao") || !cartes.includes(c)) return;
     cible = id;
     appliquer();
     document.querySelectorAll(".ao.visee").forEach(x => x.classList.remove("visee"));
@@ -243,6 +249,7 @@
     if (c.scrollIntoView) c.scrollIntoView({ block: "center" });
   }
 
+  window.aoCartes = () => cartes;     // crochet des tests : toutes les cartes, même gardées hors de la page (15/12/2026)
   document.addEventListener("langue", () => {
     if (!pret) {
       liste = document.getElementById("liste");

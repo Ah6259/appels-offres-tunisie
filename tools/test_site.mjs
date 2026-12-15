@@ -109,7 +109,10 @@ const PASS_JS = readFileSync(join(root, "assets/pass-commun.js"), "utf8") + "\n"
 const EMAIL_AUTO_OK = /emailAuto: true,/.test(readFileSync(join(root, "assets/pass-reglages.js"), "utf8"));   // e-mail automatique en service (A.17)
 const texte = el => (el ? el.textContent : "").replace(/[⁦-⁩ ]/g, " ").replace(/\s+/g, " ").trim();
 // cartes retenues par les filtres (les 15 premières sont affichées, la suite avec « Afficher plus »)
-const visibles = d => [...d.querySelectorAll("#liste .ao")].filter(c => c.dataset.ok === "1");
+// 15/12/2026 : les cartes non montrées sont gardées HORS de la page (§ 60) : lues par le crochet window.aoCartes()
+const toutesCartes = d => d.defaultView.aoCartes ? d.defaultView.aoCartes() : [...d.querySelectorAll("#liste .ao")];
+const visibles = d => toutesCartes(d).filter(c => c.dataset.ok === "1");
+const parId = (d, id) => toutesCartes(d).find(c => c.id === id) || d.getElementById(id);
 const affichees = d => [...d.querySelectorAll("#liste .ao")].filter(c => !c.hidden);
 const changer = (w, id, v) => { const s = w.document.getElementById(id); s.value = v; s.dispatchEvent(new w.Event("change")); };
 
@@ -143,11 +146,11 @@ for (const [f, lg] of [["index.html", "fr"], ["ar/index.html", "ar"]]) {
   const wl = await page(f, `lang=${lg}&jour=${JOUR}`, { leger: true }), dl = wl.document, l = dl.getElementById("liste");
   const reste = f.replace("index.html", "liste.json"), jr = existsSync(join(root, reste)) ? JSON.parse(lire(reste)).html : "";
   check(`accueil léger (${lg}) : 30 annonces au plus dans la page, le reste dans ${reste} (même langue), vrai total affiché`,
-    !!l.dataset.reste && dl.querySelectorAll("#liste .ao").length <= 30 && dl.querySelectorAll("#liste .ao").length + (jr.match(/<article class="ao/g) || []).length === ouverts.length
+    !!l.dataset.reste && toutesCartes(dl).length <= 30 && dl.querySelectorAll("#liste .ao").length <= 15 && toutesCartes(dl).length + (jr.match(/<article class="ao/g) || []).length === ouverts.length
     && texte(dl.getElementById("compte")).includes(String(ouverts.length))
     && (lg === "ar" ? !/data-l="fr"/.test(jr) : !/data-l="ar"/.test(jr)));
   changer(wl, "f-tri", "recent"); await new Promise(r => setTimeout(r, 80));
-  check(`accueil léger (${lg}) : un filtre ou un tri charge toute la liste`, dl.querySelectorAll("#liste .ao").length === ouverts.length);
+  check(`accueil léger (${lg}) : un filtre ou un tri charge toute la liste`, toutesCartes(dl).length === ouverts.length && dl.querySelectorAll("#liste .ao").length <= 15);
 }
 let w = await page("index.html", `lang=fr&jour=${JOUR}`);
 let d = w.document;
@@ -241,7 +244,7 @@ d.getElementById("effacer").dispatchEvent(new w.MouseEvent("click", { bubbles: t
 check("bouton « Tout afficher » remet tout", visibles(d).length === ouverts.length);
 // Gouvernorat seul
 changer(w, "f-gouv", g);
-check("filtre gouvernorat seul", visibles(d).every(c => c.dataset.gouv === g) && visibles(d).length === ouverts.filter(a => d.querySelector(`#${a.numero}`).dataset.gouv === g).length);
+check("filtre gouvernorat seul", visibles(d).every(c => c.dataset.gouv === g) && visibles(d).length === ouverts.filter(a => parId(d, a.numero).dataset.gouv === g).length);
 check("la carte suit le filtre : le gouvernorat choisi, et lui seul, est entouré sur la carte (règle § 11.11)",
   (a => g === "national" || g === "plusieurs" ? a.length === 0 : a.length === 1 && a[0].dataset.gouv === g)([...d.querySelectorAll(".carte-tn .tn-b.actif")]));
 changer(w, "f-gouv", "");
@@ -265,7 +268,7 @@ check("filtre dans l'adresse (?metier=…)", visibles(w.document).length === par
     paires.every(([a, b]) => chercher(a).join() === chercher(b).join()) &&
     paires.every(([a, b]) => S.trouve(S.cle("Commune de " + a), b) && S.trouve(S.cle("Commune de " + b), a)));
   // une paire tirée des VRAIES cartes : un mot d'un titre écrit avec une consonne doublée (« travaux » -> « travvaux »)
-  const mots = [...d2.querySelectorAll("#liste .ao")].flatMap(c => ((c._q || c.textContent.toLowerCase()).match(/\b[a-z]{6,}\b/g) || []).map(m => [m, c.id]));
+  const mots = toutesCartes(d2).flatMap(c => ((c._q || c.textContent.toLowerCase()).match(/\b[a-z]{6,}\b/g) || []).map(m => [m, c.id]));
   const [mot, id] = mots.find(([m]) => /(?<=[a-z])[aeiou][bcdfglmnprstv][aeiou]/.test(m)) || ["", ""];
   const double = mot.replace(/(?<=[a-z])([aeiou])([bcdfglmnprstv])(?=[aeiou])/, "$1$2$2");
   const triple = mot.replace(/(?<=[a-z])([aeiou])([bcdfglmnprstv])(?=[aeiou])/, "$1$2$2$2");   // lettre triplée (« demisssion ») ; jamais au début du mot : « ettudes » y serait lu comme l'article (« Ettadhamen » = « Tadhamen »)
@@ -279,7 +282,7 @@ check("filtre dans l'adresse (?metier=…)", visibles(w.document).length === par
 const premier = ouverts.filter(a => a.date_limite).sort((a, b) => a.date_limite.localeCompare(b.date_limite))[0];
 w = await page("index.html", `lang=fr&jour=${plus(premier.date_limite, 1)}`);
 d = w.document;
-check("un appel d'offres expiré (date du visiteur) est masqué", d.getElementById(premier.numero).hidden);
+check("un appel d'offres expiré (date du visiteur) est masqué", parId(d, premier.numero).hidden);
 // date fixe (3 jours après les données) : le 09/10/2026 un appel d'offres fermait le jour même, « 1er délai + 1 » ne faisait qu'1 jour
 w = await page("index.html", `lang=fr&jour=${plus(JOUR, 3)}`);
 d = w.document;
@@ -441,7 +444,7 @@ for (const u of urls.filter(x => x.startsWith(URL_SITE) && /^(metier|gouvernorat
   const [, type, slug] = chemin.match(/^(metier|gouvernorat)\/([^/]+)\//);
   const pw = await page(chemin, `jour=${JOUR}`);
   const cs = visibles(pw.document);
-  const attendu = ouverts.filter(a => { const c = d.getElementById(a.numero); return c && c.dataset[type === "metier" ? "metier" : "gouv"] === slug; }).length;
+  const attendu = ouverts.filter(a => { const c = parId(d, a.numero); return c && c.dataset[type === "metier" ? "metier" : "gouv"] === slug; }).length;
   const ok = cs.every(c => c.dataset[type === "metier" ? "metier" : "gouv"] === slug) && cs.length === attendu &&
     (cs.length > 0 || !pw.document.getElementById("vide").hidden);
   if (!ok) { console.log(`   ${chemin} : ${cs.length} cartes, attendu ${attendu}`); type === "metier" ? okM = false : okG = false; }
@@ -511,7 +514,7 @@ check(`recherche : insensible aux accents et à la casse (« ETUDE » trouve « 
 // Cas pris dans les données du jour (un appel d'offres fixe finit par expirer) : un titre dont les 2 premiers mots ont un accent
 tape(w, "");
 const sansAcc = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
-const carteAcc = [...d.querySelectorAll("[id^='Tender-']")].find(c => {
+const carteAcc = toutesCartes(d).filter(c => /^Tender-/.test(c.id)).find(c => {
   const m = c.querySelector("h3")?.textContent.trim().split(/\s+/).slice(0, 2);
   return m && m.length === 2 && /[éèêàâîôûç]/i.test(m.join(" ")) && m.every(x => x.length > 2);
 });
@@ -541,7 +544,7 @@ check("recherche dans l'adresse (?q=…)", visibles(w.document).length === 1 && 
 // ---- 7. Résumé traduit (glossaire maison) --------------------------------------
 w = await page("index.html", `lang=fr&jour=${JOUR}`);
 d = w.document;
-const tr = d.querySelector(`#${ID_AR} .trad`);
+const tr = (parId(d, ID_AR) || d).querySelector(".trad");
 check(`résumé traduit : objet arabe -> « ${refAr ? RESUMES[ID_AR].texte : ""} » (${ID_AR})`,
   !!tr && tr.lang === "fr" && texte(tr.querySelector(".trad-t")) === "≈ " + RESUMES[ID_AR].texte);
 // le glossaire lui-même reste vérifié sur l'exemple connu (indépendant des données du jour)
@@ -555,7 +558,7 @@ check(`résumé traduit : chaque carte ouverte = résumé du glossaire (ou rien)
   return r === undefined || (r === null ? !t : !!t && texte(t) === "≈ " + r.texte);
 }));
 check("résumé traduit : mention « traduction automatique approximative » sur chaque résumé",
-  d.querySelectorAll(".trad").length >= 10 && [...d.querySelectorAll(".trad")].every(t => /traduction automatique approximative/.test(texte(t))));
+  toutesCartes(d).flatMap(c => [...c.querySelectorAll(".trad")]).length >= 10 && toutesCartes(d).flatMap(c => [...c.querySelectorAll(".trad")]).every(t => /traduction automatique approximative/.test(texte(t))));
 // un appel d'offres de l'exemple (104006, Carthage) peut être expiré un jour : sinon on prend un objet français quelconque affiché avec un résumé
 check("résumé traduit : objet français -> résumé arabe (rtl)", (() => {
   const t = d.querySelector("#Tender-104006 .trad");
@@ -563,7 +566,7 @@ check("résumé traduit : objet français -> résumé arabe (rtl)", (() => {
   const autres = [...d.querySelectorAll("#liste .ao .trad")].filter(x => x.dir === "rtl" && /[؀-ۿ]/.test(x.textContent));
   return autres.length > 0;
 })());
-check(`résumé traduit : rien d'affiché quand l'objet est trop peu reconnu (${sansResume})`, !!sansResume && !!d.getElementById(sansResume) && !d.querySelector(`#${sansResume} .trad`));
+check(`résumé traduit : rien d'affiché quand l'objet est trop peu reconnu (${sansResume})`, !!sansResume && !!parId(d, sansResume) && !parId(d, sansResume).querySelector(".trad"));
 
 // ---- 8. Rappels avant la date limite (date du téléphone) -------------------------
 const ref = ouverts.filter(a => a.date_limite).sort((a, b) => a.date_limite.localeCompare(b.date_limite)).pop();
