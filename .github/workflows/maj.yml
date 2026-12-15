@@ -6,7 +6,10 @@
 name: maj-appels-offres
 on:
   schedule:
-    - cron: "5 5 * * *"        # 6h05 heure de Tunis, chaque jour
+    - cron: "5 5 * * *"        # 6h05 heure de Tunis, chaque jour : SECOURS seulement (voir le travail « deja » plus bas)
+    # 15/12/2026 : GitHub lançait ce réveil 10 à 17 h en retard (20h-22h UTC au lieu de 5h05, du 05 au 14/12, aussi sur Concours et
+    # Conférences). Le vrai réveil est maintenant le Worker Cloudflare gratuit « reveil-publications » (projets-ahmed,
+    # outils communs/reveil-publications/worker.js, ligne « 05:05 ») ; ce cron ne sert plus que si le Worker n'a pas lancé le robot.
   workflow_dispatch:
     inputs:
       max:
@@ -18,11 +21,32 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  actions: read                # lire si le robot a déjà tourné aujourd'hui (travail « deja »)
 env:
   TZ: Africa/Tunis
   PYTHONIOENCODING: utf-8
 jobs:
+  # Réveil de secours (cron GitHub en retard) : rien à refaire si le robot a déjà réussi aujourd'hui (lancé par le Worker à 5h05 UTC).
+  # Sortie oui/non ; ~10 s sur un dépôt public (minutes gratuites).
+  deja:
+    runs-on: ubuntu-latest
+    outputs:
+      fait: ${{ steps.v.outputs.fait }}
+    steps:
+      - name: Robot deja passe aujourd'hui
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fait=non
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            n=$(gh run list -R "$GITHUB_REPOSITORY" -w maj.yml -s success --created ">=$(date -u +%Y-%m-%d)" --json databaseId -q 'length' || echo 0)
+            if [ "${n:-0}" -gt 0 ]; then fait=oui; fi
+          fi
+          echo "fait=$fait" | tee -a "$GITHUB_OUTPUT"
   maj:
+    needs: deja
+    if: needs.deja.outputs.fait != 'oui'
     runs-on: ubuntu-latest
     # 5 min d'habitude ; jusqu'à ~21 min si HAICOP et la Douane sont relus 3 fois (§ 38, 20/10/2026) : limite = 2 × ce pire cas
     timeout-minutes: 45
