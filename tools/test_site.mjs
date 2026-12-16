@@ -490,7 +490,7 @@ const norm = t => t.toLowerCase().normalize("NFKD").replace(/[\p{M}ـ]/gu, "")
 // Appels d'offres de référence pris dans les données du jour (un numéro fixe finit par expirer : 11/11/2026, Tender-104049) :
 // le résumé ATTENDU de chaque objet ouvert est calculé par le glossaire du robot lui-même (robot/glossaire.py).
 const OUV = Object.entries(brut.appels_offres).filter(([, a]) => ouverts.includes(a)).map(([k, a]) => ({ ...a, id: k }));   // la clé = numéro (id de la carte)
-const RESUMES = JSON.parse(execFileSync(process.env.PYTHON || "python3", ["-c",
+const RESUMES = JSON.parse(execFileSync(process.env.PYTHON || (process.platform === "win32" ? "python" : "python3"), ["-c",
   "import json,sys; sys.path.insert(0, sys.argv[1]); import glossaire; " +
   "d = json.load(sys.stdin); print(json.dumps({k: glossaire.resumer(v) for k, v in d.items()}))", join(root, "robot")],
   { input: JSON.stringify(Object.fromEntries(OUV.map(a => [a.id, a.objet || ""]))), encoding: "utf8" }));
@@ -549,7 +549,7 @@ check(`résumé traduit : objet arabe -> « ${refAr ? RESUMES[ID_AR].texte : ""}
   !!tr && tr.lang === "fr" && texte(tr.querySelector(".trad-t")) === "≈ " + RESUMES[ID_AR].texte);
 // le glossaire lui-même reste vérifié sur l'exemple connu (indépendant des données du jour)
 check("résumé traduit : glossaire « مشروع تهيئة مركز رعاية المسنين بقرمبالية » -> « Aménagement — centre pour personnes âgées — Grombalia »",
-  JSON.parse(execFileSync(process.env.PYTHON || "python3", ["-c", "import json,sys; sys.path.insert(0, sys.argv[1]); import glossaire; print(json.dumps(glossaire.resumer(sys.argv[2])))",
+  JSON.parse(execFileSync(process.env.PYTHON || (process.platform === "win32" ? "python" : "python3"), ["-c", "import json,sys; sys.path.insert(0, sys.argv[1]); import glossaire; print(json.dumps(glossaire.resumer(sys.argv[2])))",
     join(root, "robot"), "مشروع تهيئة مركز رعاية المسنين بقرمبالية"], { encoding: "utf8" }))?.texte === "Aménagement — centre pour personnes âgées — Grombalia");
 // chaque carte affichée a exactement le résumé calculé par le glossaire (ou aucun)
 const cartesTrad = [...d.querySelectorAll("#liste .ao[id^='Tender-']")];
