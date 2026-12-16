@@ -721,7 +721,7 @@ const mainA = texte(d.querySelector("main"));
 check("abonnement : prix 25 DT / mois ou 199 DT / an affiché tout de suite", /25 DT \/ mois/.test(texte(d.getElementById("abo-prix"))) && /199 DT \/ an/.test(texte(d.getElementById("abo-prix"))));
 check("abonnement : alertes dès réception du paiement, sans engagement au-delà d'un an, pas de renouvellement automatique, rappel 3 jours avant",
   /dès réception du paiement/.test(mainA) && /Sans engagement au-delà d'un an/.test(mainA) && /Pas de renouvellement automatique/.test(mainA) && /rappel 3 jours avant la fin/.test(mainA));
-check("abonnement : « la consultation du site reste gratuite »", /consultation du site reste gratuite/.test(mainA));
+check("abonnement : plus de bloc « la consultation du site reste gratuite » (Ahmed, 16/12/2026)", !/consultation du site reste gratuite/.test(mainA));
 const det = d.getElementById("paiement");
 const paie = texte(det);
 check("abonnement : lien « Déjà inscrit ? Payer avec votre code » (fermé) qui déplie l'étape de paiement commune (30/11/2026, § 74 : D17, izi, Flouci, Wafacash, liens officiels Google Play / App Store) au 24 321 390, montant et motif",

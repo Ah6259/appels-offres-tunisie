@@ -1169,9 +1169,7 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
     <li>كل صباح، تصلك طلبات العروض الجديدة التي تهمّك (ومنها «الوطنية» أو «لعدة ولايات» في اختصاصاتك).</li>
   </ol>
   </details>
-</section>
-<p class="avert">{L("La consultation du site reste <b>gratuite, sans inscription</b> : toutes les annonces restent visibles par métier et par gouvernorat. L'abonnement ajoute seulement l'alerte personnalisée sur Telegram.",
-                    "تصفح الموقع يبقى <b>مجانيًا ودون تسجيل</b>: كل الإعلانات تبقى ظاهرة حسب الاختصاص والولاية. الاشتراك يضيف فقط التنبيه الشخصي على تيليغرام.")}</p>"""
+</section>"""
     titre = f"Alertes Pro : appels d'offres de votre métier sur Telegram — {pm} DT / mois | Alertes appels d'offres"
     desc = (f"Recevez chaque matin sur Telegram les nouveaux appels d'offres tunisiens de vos métiers et de vos gouvernorats. "
             f"{pm} DT / mois ou {pa} DT / an, sans renouvellement automatique. "
