@@ -1140,7 +1140,6 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
       <p class="petit" data-email-auto hidden>{PHRASE_EMAIL}</p>
     </div>
     <h3>{L("Paiement", "الدفع")}</h3>
-    <p>{L("Payez par D17, izi, Flouci ou Wafacash, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement.", "ادفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك الشخصي كسبب للدفع: تبدأ تنبيهاتك فور استلام الدفع.")}</p>
     {liste_paiements(avec_code=True)}
     {lien_preuve("abo-preuve-apres")}
     <p class="petit filet">{FILET}</p>
