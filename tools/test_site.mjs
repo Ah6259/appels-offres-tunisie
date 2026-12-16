@@ -209,8 +209,8 @@ check("accueil : date limite en rouge si moins de 7 jours (et seulement alors)",
 check("accueil : « dans N jours » calculé", cartes.every(c => /jours|aujourd|demain|fiche/.test(texte(c.querySelector(".reste")))));
 check("accueil : compteur « nouveaux » présent", /^\d+$/.test(texte(d.querySelector("#r-nouveaux b"))) && /nouveaux/.test(texte(d.querySelector("#r-nouveaux span"))));
 check("accueil : compteur des ouverts = cartes", +texte(d.querySelector("#r-ouverts b")) === ouverts.length);
-check("accueil : plus de rangée de badges sans lien ; « Gratuit, sans inscription » dans le texte d'intro (FR + AR)",
-  !d.querySelector(".confiance, .badge-c") && /Gratuit, sans inscription/.test(texte(d.querySelector(".intro"))) && /مجاني، دون تسجيل/.test(texte((await page("index.html", `lang=ar&jour=${JOUR}`)).document.querySelector(".intro"))));   // l'arabe est sur ar/ (08/11/2026)
+check("accueil : plus de rangée de badges sans lien ; « Gratuit » dans le texte d'intro court (FR + AR, TITRES.COURTS § 93 du 16/12/2026 : « sans inscription » retiré)",
+  !d.querySelector(".confiance, .badge-c") && /Gratuit\./.test(texte(d.querySelector(".intro"))) && texte(d.querySelector(".intro")).split(/\s+/).length <= 14 && /مجاني\./.test(texte((await page("index.html", `lang=ar&jour=${JOUR}`)).document.querySelector(".intro"))));   // l'arabe est sur ar/ (08/11/2026)
 check("accueil : pastille « Mis à jour le … » avec la date de la dernière lecture",
   texte(d.querySelector('.maj [data-l="fr"]')) === "Mis à jour le" && /\d\d\/\d\d\/\d{4}/.test(texte(d.querySelector(".maj"))));
 // 02/12/2026 : quand la lecture du jour a échoué et que les données ont 2 jours ou plus (etat-source.json « bandeau_visible »),
@@ -341,7 +341,7 @@ for (const u of urls) {
   if (!(h.match(/\?v=([0-9a-f]+)/g) || []).every(x => x === "?v=" + v)) { okV = false; console.log("   ?v= périmé : " + chemin); }
   // une adresse par langue (08/11/2026) : page française = H1 français seul ; sa page ar/ = H1 arabe seul
   const estAr = chemin.startsWith("ar/");
-  if (!(estAr ? /<h1><span data-l="ar">[^<]+<\/span><\/h1>/.test(h) && !/data-l="fr"/.test(h) : /<h1><span data-l="fr">[^<]+<\/span><\/h1>/.test(h) && !/data-l="ar"/.test(h))
+  if (!(estAr ? /<h1><span data-l="ar">[^<]+(?:<br>[^<]+)?<\/span><\/h1>/.test(h) && !/data-l="fr"/.test(h) : /<h1><span data-l="fr">[^<]+(?:<br>[^<]+)?<\/span><\/h1>/.test(h) && !/data-l="ar"/.test(h))
       && !(chemin === "video/index.html" && /<h1 data-vfr="[^"]+" data-var="[^"]+">/.test(h))) { okH1 = false; console.log("   h1 une langue : " + chemin); }
   if (!/HAICOP/.test(h) || !/marchespublics\.gov\.tn/.test(h)) okSrc = false;
   if (!/©/.test(h)) okCopy = false;

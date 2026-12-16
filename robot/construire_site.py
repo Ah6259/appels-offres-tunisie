@@ -1314,9 +1314,9 @@ def construire(donnees, sortie, jour):
     n_urg = sum(1 for a in vis if a["date_limite"] and
                 0 <= (dt.date.fromisoformat(a["date_limite"]) - dt.date.fromisoformat(jour)).days < 7)
     hero = f"""{credit_photos(PHOTOS)}
-    <h1>{L("Appels d'offres publics en Tunisie", "طلبات العروض العمومية في تونس")}</h1>
-    <p class="intro">{L("Chaque jour, les nouveaux appels d'offres de l'État, des communes et des entreprises publiques, triés par métier et par gouvernorat. Résumé court, lien vers la fiche officielle. Gratuit, sans inscription.",
-                        "كل يوم، طلبات العروض الجديدة للدولة والبلديات والمنشآت العمومية، مرتبة حسب الاختصاص والولاية، مع ملخص قصير ورابط البطاقة الرسمية. مجاني، دون تسجيل.")}</p>
+    <h1>{L("Appels d'offres publics<br>en Tunisie", "طلبات العروض العمومية<br>في تونس")}</h1>
+    <p class="intro">{L("Chaque jour, les nouveaux appels d'offres publics, par métier et par gouvernorat. Gratuit.",
+                        "كل يوم، طلبات العروض العمومية الجديدة، حسب الاختصاص والولاية. مجاني.")}</p>
 {bouton_pro_accueil()}"""
     faq = [
         ("Où trouver les appels d'offres publics en Tunisie ?",
