@@ -328,7 +328,7 @@ const tuilesSansLien = doc => [...doc.body.querySelectorAll("*")].filter(el => {
 const sitemap = lire("sitemap.xml");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 check("sitemap : au moins 43 pages (accueil, 10 métiers, 26 gouvernorats, à propos, publier, enchères, abonnement, conditions, page vidéo)", urls.length >= 43 && urls.includes(URL_SITE + "video/"));
-const v = createHash("sha1").update(Buffer.concat(["style.css", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"].map(f => Buffer.from(readFileSync(join(root, "assets", f), "latin1").replace(/\r\n/g, "\n"), "latin1")))).digest("hex").slice(0, 8);
+const v = createHash("sha1").update(Buffer.concat(["clicvia-ds/clicvia-ds.css", "style.css", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"].map(f => Buffer.from(readFileSync(join(root, "assets", f), "latin1").replace(/\r\n/g, "\n"), "latin1")))).digest("hex").slice(0, 8);
 let okSeo = true, okSrc = true, okV = true, okH1 = true, okFichiers = true, okCopy = true, okTrad = true, okTuiles = true;
 for (const u of urls) {
   const chemin = u.replace(URL_SITE, "") + "index.html";
@@ -1196,7 +1196,7 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
     if (["node_modules", "tools", "captures", ".git"].includes(n)) continue;
     if (statSync(join(root, r)).isDirectory()) parcourir(r); else if (n === "index.html") pages.push(r); } };
   parcourir("");
-  const sans = pages.filter(p => { const h = lire(p); const pied = (h.match(/<footer id="pied">[\s\S]*?<\/footer>/) || [""])[0];
+  const sans = pages.filter(p => { const h = lire(p); const pied = (h.match(/<footer id="pied"[^>]*>[\s\S]*?<\/footer>/) || [""])[0];
     const l = /<html[^>]*lang="ar"/.test(h) ? "ar" : "fr"; return !LIENS[l].every(u => pied.includes(`href="${u}"`)); });
   check(`pied de page : liens Confidentialité + Conditions d'utilisation sur les ${pages.length} pages` + (sans.length ? " — manquent : " + sans.slice(0, 5).join(", ") : ""), pages.length > 50 && !sans.length);
   const js = lire("assets/page.js");
@@ -1312,5 +1312,30 @@ for (const f of ["abonnement/index.html", "ar/abonnement/index.html"]) {
     /\.abo \.cases\{display:grid;grid-template-columns:repeat\(auto-fill,minmax\(var\(--puce,74px\),1fr\)\)/.test(css) && /#abo-metiers \.cases\{--puce:140px\}/.test(css)
     && /\.abo \.cases \.case\{[^}]*min-height:44px/.test(css) && /\.abo \.cases \.case:has\(input:checked\)\{[^}]*background:var\(--bleu\)/.test(css) && !/minmax\(200px/.test(css));
 }
+
+// ---- clicvia-ds (§ 91, lot 2 du 17/12/2026) : design system COMMUN de tous les sites Clicvia, chargé AVANT style.css (même ?v=),
+// <html class="ds">, police hébergée dans le site (aucun Google Fonts sur AUCUNE page du disque, CSP font-src 'self'), page arabe qui
+// précharge Noto Kufi Arabic, couleur d'identité --p du site, neutres / ombre / arrondis = jetons, pied signé Clicvia, langue « Fr | ع »
+{ const { readFileSync: rf, existsSync: ex, readdirSync: rd, statSync: st } = await import("fs"), { join: jn } = await import("path");
+  const acc = rf(jn(root, "index.html"), "utf8"), arP = jn(root, "ar/index.html"), ar = ex(arP) ? rf(arP, "utf8") : "";
+  const css = rf(jn(root, "assets/style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, ""), pjs = rf(jn(root, "assets/page.js"), "utf8");
+  const avecGoogle = [];
+  (function parcourir(d) { for (const f of rd(d)) { if (["node_modules", ".git", "donnees", "tools", "robot"].includes(f)) continue; const c = jn(d, f);
+    if (st(c).isDirectory()) parcourir(c); else if (f.endsWith(".html") && /fonts\.(googleapis|gstatic)\.com/.test(rf(c, "utf8"))) avecGoogle.push(c.slice(root.length + 1)); } })(root);
+  check("clicvia-ds (§ 91) : module chargé juste avant style.css (même ?v=), <html class=\"ds\">, CSP font-src 'self', fichiers du module présents",
+    /<link rel="stylesheet" href="[^"]*assets\/clicvia-ds\/clicvia-ds\.css\?v=(\w+)">\n<link rel="stylesheet" href="[^"]*assets\/style\.css\?v=\1">/.test(acc)
+    && /<html [^>]*class="ds"/.test(acc) && /font-src 'self';/.test(acc) && !/font-src[^;]*gstatic/.test(acc)
+    && ["clicvia-ds.css", "fonts/figtree-latin.woff2", "fonts/figtree-latin-ext.woff2", "fonts/noto-kufi-arabic.woff2"].every(f => ex(jn(root, "assets/clicvia-ds", f))));
+  check("clicvia-ds (§ 91) : aucune page du disque ne charge Google Fonts (police hébergée dans le site)" + (avecGoogle.length ? " — " + avecGoogle.slice(0, 4).join(" ; ") : ""), avecGoogle.length === 0);
+  check("clicvia-ds (§ 91) : la page française précharge Figtree, la page arabe Noto Kufi Arabic",
+    /fonts\/figtree-latin\.woff2" as="font"/.test(acc) && (!ar || (/fonts\/noto-kufi-arabic\.woff2" as="font"/.test(ar) && /<html [^>]*class="ds"/.test(ar))));
+  check("clicvia-ds (§ 91) : style.css prend les jetons (police, neutres, ombre, arrondis), plus de police écrite en dur",
+    !/"Noto Kufi Arabic"|Figtree,/.test(css) && /--bg:var\(--ds-fond\)/.test(css) && /--ombre:var\(--ds-ombre-1\)/.test(css) && /var\(--ds-r\)/.test(css)
+    && /\{min-height:var\(--ds-cible\)\}/.test(css));
+  check("clicvia-ds (§ 91) : pied signé Clicvia (.ds-pied / .ds-signature) et sélecteur de langue commun (.ds-langues)",
+    /class="ds-signature"/.test(pjs) && /class="ds-langues"/.test(pjs) && /<footer id="pied" class="ds-pied">/.test(acc));
+  const mod = jn(root, "..", "..", "outils communs", "design-system", "clicvia-ds.css");
+  if (ex(mod)) check("clicvia-ds (§ 91) : copie identique au module de projets-ahmed (sinon : python \"outils communs/design-system/synchroniser.py\")",
+    rf(mod).equals(rf(jn(root, "assets/clicvia-ds/clicvia-ds.css")))); }
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);

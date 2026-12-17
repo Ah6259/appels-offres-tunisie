@@ -206,10 +206,10 @@ def lien_autre_langue(page, chemin, L, vers):
     """LANGUES.LIENS (10/12/2026, même solution que Documents) : lien VISIBLE et lisible SANS script vers la même page dans l'autre
     langue (avant, seul le bouton de langue fabriqué par assets/page.js y menait : Bing montrait la page arabe aux recherches
     françaises). Texte dans la langue de la page (§ 73), placé juste avant le pied de page."""
-    if '<footer id="pied">' not in page:
+    if '<footer id="pied"' not in page:
         raise SystemExit(f"ÉCHEC - {chemin or 'accueil'} : <footer id=\"pied\"> attendu (lien vers l'autre langue)")
     hl, txt = ("fr", "هذه الصفحة بالفرنسية") if L == "ar" else ("ar", "Cette page en arabe")
-    return page.replace('<footer id="pied">', f'<p class="autre-langue wrap"><a href="{vers or "./"}" hreflang="{hl}" rel="alternate">{txt}</a></p>\n<footer id="pied">', 1)
+    return page.replace('<footer id="pied"', f'<p class="autre-langue wrap"><a href="{vers or "./"}" hreflang="{hl}" rel="alternate">{txt}</a></p>\n<footer id="pied"', 1)
 
 
 def versions(page, chemin):
@@ -222,7 +222,7 @@ def versions(page, chemin):
     profondeur = chemin.count("/")
     vers_ar = "../" * profondeur + "ar/" + chemin            # bouton de langue : adresse relative de l'autre version
     vers_fr = "../" * (profondeur + 1) + chemin
-    m = re.search(r'<html lang="fr" dir="ltr" translate="no" data-racine="([^"]*)">', page)
+    m = re.search(r'<html lang="fr" dir="ltr" translate="no" data-racine="([^"]*)"(?: class="ds")?>', page)
     if not m:
         raise SystemExit(f"ÉCHEC - {chemin or 'accueil'} : balise <html lang=\"fr\" … data-racine> attendue")
     racine = m.group(1)
@@ -231,11 +231,12 @@ def versions(page, chemin):
     fr = attributs_langue(retirer_langue(page, "ar"), "fr")
     fr = fr.replace('<link rel="canonical"', tete_langues(chemin, "fr") + '\n<link rel="canonical"', 1)
     fr = lien_autre_langue(fr, chemin, "fr", vers_ar)
-    fr = fr.replace(m.group(0), f'<html lang="fr" dir="ltr" translate="no" data-racine="{racine}" data-langue-fixe="fr" data-autre-langue="{vers_ar}">', 1)
+    fr = fr.replace(m.group(0), f'<html lang="fr" dir="ltr" translate="no" data-racine="{racine}" data-langue-fixe="fr" data-autre-langue="{vers_ar}" class="ds">', 1)
 
     ar = attributs_langue(retirer_langue(page, "fr"), "ar")
     ar = _reecrire_liens(ar, chemin)
-    ar = ar.replace(m.group(0), f'<html lang="ar" dir="rtl" translate="no" data-racine="../{racine}" data-site="{racine}" data-langue-fixe="ar" data-autre-langue="{vers_fr}">', 1)
+    ar = ar.replace(m.group(0), f'<html lang="ar" dir="rtl" translate="no" data-racine="../{racine}" data-site="{racine}" data-langue-fixe="ar" data-autre-langue="{vers_fr}" class="ds">', 1)
+    ar = ar.replace('fonts/figtree-latin.woff2" as="font"', 'fonts/noto-kufi-arabic.woff2" as="font"', 1)   # clicvia-ds (§ 91) : police de la page arabe
     url_ar = URL_SITE + "ar/" + chemin
     ar = re.sub(r'<link rel="canonical" href="[^"]*">', lambda x: tete_langues(chemin, "ar") + f'\n<link rel="canonical" href="{url_ar}">', ar, count=1)
     ar = lien_autre_langue(ar, chemin, "ar", vers_fr)

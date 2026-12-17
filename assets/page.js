@@ -35,6 +35,15 @@
   // Nombres et dates isolés dans un texte arabe (U+2066 … U+2069)
   window.iso = t => "⁦" + t + "⁩";
 
+  // sélecteur de langue commun clicvia-ds (§ 91, lot 2 du 17/12/2026) : Fr | ع ; la langue de la page est marquée (aria-current, vrai lien),
+  // l'AUTRE (class="langue") ouvre l'autre adresse (data-autre-langue) ; au téléphone, seule l'autre langue reste visible (44 px)
+  function langues() {
+    const autre = html.dataset.autreLangue || "?lang=" + (html.lang === "ar" ? "fr" : "ar");
+    const lien = (l, court, long) => html.lang === l
+      ? `<a aria-current="true" href="./" hreflang="${l}" lang="${l}" title="${long}">${court}</a>`
+      : `<a class="langue" href="${autre.replace(/"/g, "&quot;")}" hreflang="${l}" lang="${l}" title="${long}">${court}</a>`;
+    return `<nav class="ds-langues" aria-label="${T("Langue", "اللغة")}">${lien("fr", "Fr", "Français")}${lien("ar", "ع", "العربية")}</nav>`;
+  }
   function cadre() {
     const e = document.getElementById("entete");
     if (e) e.innerHTML = `
@@ -47,13 +56,14 @@
         <div class="entete-boutons">
           <a class="entete-pro" href="${site}abonnement/" data-clic="abonnement-entete">${T("Alertes Pro", "تنبيهات Pro")}</a>
           <button class="partager" type="button" aria-label="${T("Partager cette page", "شارك هذه الصفحة")}" title="${T("Partager", "شارك")}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
-          <button class="langue" type="button" aria-label="${T("Lire en arabe", "Lire en français")}" title="${T("العربية", "Français")}">${T("ع", "Fr")}</button>
+          ${langues()}
         </div>
       </div>`;
     const p = document.getElementById("pied");
     const maj = document.body.dataset.majTexte || "";
     if (p) p.innerHTML = `
       <div class="wrap">
+        <a class="ds-signature" href="https://clicvia.com/${T("", "ar/")}" rel="noopener">Clicvia</a>
         <div class="pied-logo"><img src="${racine}assets/logo.svg" alt="" width="24" height="24"> ${T("Alertes appels d'offres Tunisie", "تنبيهات طلبات العروض تونس")}</div>
         <nav>
           <a href="${site || "./"}">${T("Tous les appels d'offres", "كل طلبات العروض")}</a>
@@ -77,7 +87,7 @@
         <p>© 2026 ${T("Alertes appels d'offres Tunisie — tous droits réservés.", "تنبيهات طلبات العروض تونس — جميع الحقوق محفوظة.")}</p>
       </div>`;
     document.querySelectorAll(".langue").forEach(b =>
-      b.addEventListener("click", () => FIXE ? aller(FIXE === "ar" ? "fr" : "ar") : appliquer(html.lang === "ar" ? "fr" : "ar")));
+      b.addEventListener("click", ev => { ev.preventDefault(); FIXE ? aller(FIXE === "ar" ? "fr" : "ar") : appliquer(html.lang === "ar" ? "fr" : "ar"); }));
     // bouton Partager (demande d'Ahmed) : menu de partage du téléphone, sinon WhatsApp avec le lien de la page
     document.querySelectorAll(".partager").forEach(b => b.addEventListener("click", async () => {
       const url = location.href.split("#")[0].replace(/[?&]lang=(fr|ar)/, ""), titre = document.title.split(" | ")[0];
