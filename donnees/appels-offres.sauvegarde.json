@@ -34141,21 +34141,481 @@
    "lu_le": "2026-12-16 02:01",
    "metier": "Alimentation",
    "gouvernorat": "Siliana"
+  },
+  "Tender-105251": {
+   "numero": "Tender-105251",
+   "objet": "Etude d’alimentation en eau potable du complexe Rural EL Farwha dans la délégation de Fernena dans le gouvernorat de Jendouba",
+   "descriptif": "",
+   "acheteur": "Commissariat Régional au Développement Agricole de Jendouba",
+   "type_commande": "Etudes/ Etudes",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "JENDOUBA",
+   "regions_lots": [
+    "JENDOUBA"
+   ],
+   "date_publication": "2026-12-17",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105251",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:33",
+   "metier": "Études / conseil",
+   "gouvernorat": "Jendouba"
+  },
+  "Tender-105250": {
+   "numero": "Tender-105250",
+   "objet": "2027 Fourniture de Bureau",
+   "descriptif": "قسط عـدد1 : ورق طباعة قسط عـدد2 : Toner Sharpقسط عـدد3 : Toner Kyoceraقسط عـدد4 : حبر آلات طباعةقسط عـدد5 : أدوات مكتبية",
+   "acheteur": "Commissariat régional de l'éducation de Medenine",
+   "type_commande": "Biens/ Fournitures de bureau",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "MEDNINE"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-14",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-14",
+   "cautionnement_provisoire_dt": [
+    800,
+    250,
+    250,
+    200,
+    150
+   ],
+   "cautionnement_total_dt": 1650,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "5",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105250",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:33",
+   "metier": "Fournitures de bureau",
+   "gouvernorat": "Médenine"
+  },
+  "Tender-105249": {
+   "numero": "Tender-105249",
+   "objet": "Travaux d’aménagement de la voirie programme 2024",
+   "descriptif": "",
+   "acheteur": "Municipalité de l'Ariana",
+   "type_commande": "Travaux/ Autres travaux",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ARIANA",
+   "regions_lots": [
+    "ARIANA"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-19",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    38000
+   ],
+   "cautionnement_total_dt": 38000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105249",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:33",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Ariana"
+  },
+  "Tender-105248": {
+   "numero": "Tender-105248",
+   "objet": "DEBARQUEMENT ET LE TRANSPORT TERRESTRE DE SUCRE BLANC IMPORTÉ A PARTIR DU PORT DE BIZERTE VERS LES CENTRES et les Sous-traitants DE L’OCT Pour l’année 2027",
+   "descriptif": "",
+   "acheteur": "Office du Commerce de Tunisie",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BIZERTE",
+   "regions_lots": [
+    "BIZERTE"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    35000
+   ],
+   "cautionnement_total_dt": 35000,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105248",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:33",
+   "metier": "Alimentation",
+   "gouvernorat": "Bizerte"
+  },
+  "Tender-105246": {
+   "numero": "Tender-105246",
+   "objet": "Prestation de services d'entretien et de réparation, ainsi qu'acquisition de pièces de rechange, de travaux de carrosserie et de peinture pour les véhicules administratifs relevant des services de la Présidence du Gouvernement.",
+   "descriptif": "Prestation de services d'entretien et de réparation, ainsi qu'acquisition de pièces de rechange, de travaux de carrosserie et de peinture pour les véhicules administratifs relevant des services de la Présidence du Gouvernement.",
+   "acheteur": "Presidence du Gouvernement",
+   "type_commande": "Services/ Services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2026-12-31",
+   "heure_limite": "10:00",
+   "date_ouverture": "2026-12-31",
+   "cautionnement_provisoire_dt": [
+    3000
+   ],
+   "cautionnement_total_dt": 3000,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105246",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:33",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105245": {
+   "numero": "Tender-105245",
+   "objet": "1500 TM de rond lisse laminé marchand soudable",
+   "descriptif": "1500 TM de rond lisse laminé marchand soudable",
+   "acheteur": "Société Tunisinne de Sidérurgie El Fouladh",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BIZERTE",
+   "regions_lots": [
+    "BIZERTE"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2026-12-23",
+   "heure_limite": "09:00",
+   "date_ouverture": "2026-12-23",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105245",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:33",
+   "metier": "Autres",
+   "gouvernorat": "Bizerte"
+  },
+  "Tender-105244": {
+   "numero": "Tender-105244",
+   "objet": "أشغال إصلاح و تقوية المنشآت الفنية بالنقاط الكيلومترية 71+ 920 و 165+200 و214+ 200 و تثبيت المنحدرات بالنقاط الكيلومترية 215+540 و 215+825 على الخط الرابط بين تونس و غار الدماء",
+   "descriptif": "TRAVAUX DE REPARATION ET DE RENFORCEMENT DE TROIS OUVRAGES D’ART DES Pk 71+920, 165+200 ET 214+200 ET LA PROTECTION ET LA STABILISATION DE DEUX TRONÇONS AU PK 215+540 ET AU PK 215+825 DE LA LIGNE TUNIS-ALGER",
+   "acheteur": "Société Nationale des Chemins de Fer Tunisiens",
+   "type_commande": "Travaux/ Autres travaux",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-28",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-28",
+   "cautionnement_provisoire_dt": [
+    17000,
+    3000,
+    8000
+   ],
+   "cautionnement_total_dt": 28000,
+   "specialite": "Routes (R)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "3",
+   "nombre_lots": "3",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105244",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105241": {
+   "numero": "Tender-105241",
+   "objet": "انجاز مشروع بناء مركب ثقافي برادس",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Ben Arous",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEN AROUS",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-22",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-22",
+   "cautionnement_provisoire_dt": [
+    80000
+   ],
+   "cautionnement_total_dt": 80000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "5",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105241",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105240": {
+   "numero": "Tender-105240",
+   "objet": "acquisition de matériels de manutention",
+   "descriptif": "La fourniture de 05 lots de matériels de manutention",
+   "acheteur": "Société Tunisinne de Sidérurgie El Fouladh",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "BIZERTE"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-28",
+   "heure_limite": "11:00",
+   "date_ouverture": "2027-01-28",
+   "cautionnement_provisoire_dt": [
+    7000,
+    2000,
+    1000,
+    5000,
+    12000
+   ],
+   "cautionnement_total_dt": 27000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "5",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105240",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "Autres",
+   "gouvernorat": "Bizerte"
+  },
+  "Tender-105239": {
+   "numero": "Tender-105239",
+   "objet": "acquisition des matériels de propreté",
+   "descriptif": "Lot 1 : Camion à benne tasseuse à plaque de 7 m3 équipé de lève conteneurs universel Lot 2 : CAMIONNETTE PICK-UP POUR ORDURES SANS BENNE Lot 3 : Fourniture ET Montage D’une Benne Basculante DE 3 m3",
+   "acheteur": "Municipalité Dar Chaabane El Fehri",
+   "type_commande": "Biens/ Matériels roulants",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "NABEUL"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-15",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    1700,
+    1600,
+    400
+   ],
+   "cautionnement_total_dt": 3700,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "3",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105239",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "Nabeul"
+  },
+  "Tender-105238": {
+   "numero": "Tender-105238",
+   "objet": "تعيين مراقبي حسلبات بالمستشفى للسنوات 2025/2026/2027",
+   "descriptif": "تعيين مراقبي حسابات للسنوات 2025.2026.2027",
+   "acheteur": "Hôpital Charles Nicolle de Tunis",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-11",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-11",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105238",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "Autres",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-103784": {
+   "numero": "Tender-103784",
+   "objet": "TRAVAUX DE MISE A NIVEAU DES CENTRALES ET DES RESAUX DE DISTRIBUTION DES FLUIDES MEDICAUX A L’HOPITAL REGIONAL DE KERKENNAH",
+   "descriptif": "",
+   "acheteur": "Direction régionale de la santé publique de Sfax",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SFAX",
+   "regions_lots": [
+    "SFAX"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-103784",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Sfax"
+  },
+  "Tender-105237": {
+   "numero": "Tender-105237",
+   "objet": "appel d'offre service restauration au restaurant ecole nationale de la protection civile",
+   "descriptif": "fourniture service restauration a l'ENPC",
+   "acheteur": "Ecole Nationale de la Protection Civile",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2026-12-30",
+   "heure_limite": "10:00",
+   "date_ouverture": "2026-12-30",
+   "cautionnement_provisoire_dt": [
+    10000
+   ],
+   "cautionnement_total_dt": 10000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105237",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "Alimentation",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105236": {
+   "numero": "Tender-105236",
+   "objet": "Projet de renouvellement de l'armoire électrique principale de l'hôpital local d'El Hencha",
+   "descriptif": "",
+   "acheteur": "Direction régionale de la santé publique de Sfax",
+   "type_commande": "Travaux/ Electricité",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SFAX",
+   "regions_lots": [
+    "SFAX"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105236",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "Électricité",
+   "gouvernorat": "Sfax"
+  },
+  "Tender-105235": {
+   "numero": "Tender-105235",
+   "objet": "طلب عروض عدد 02/2026 لاقتناء مواد غذائية عامة لفائدة سجن المنستير لسنة 2027",
+   "descriptif": "طلب عروض عدد 02/2026 لاقتناء مواد غذائية عامة لفائدة سجن المنستير لسنة 2027 قسط الدجاج و البيض و فخذ الديك الرومي لسنة 2027",
+   "acheteur": "Prison civile de Monastir",
+   "type_commande": "Biens/ Nourriture",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MONASTIR",
+   "regions_lots": [
+    "MONASTIR"
+   ],
+   "date_publication": "2026-12-16",
+   "date_limite": "2026-12-31",
+   "heure_limite": "10:00",
+   "date_ouverture": "2026-12-31",
+   "cautionnement_provisoire_dt": [
+    2000
+   ],
+   "cautionnement_total_dt": 2000,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105235",
+   "source": "HAICOP",
+   "lu_le": "2026-12-17 12:34",
+   "metier": "Alimentation",
+   "gouvernorat": "Monastir"
   }
  },
- "mis_a_jour": "2026-12-16 02:01",
+ "mis_a_jour": "2026-12-17 12:34",
  "dernier_passage": {
-  "date": "2026-12-16 02:01",
+  "date": "2026-12-17 12:34",
   "liste_ok": true,
-  "lus": 21,
+  "lus": 15,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-16 02:01",
+ "derniere_lecture_reussie": "2026-12-17 12:34",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-16 02:01",
+  "depuis": "2026-12-17 12:34",
   "raison": ""
  }
 }
