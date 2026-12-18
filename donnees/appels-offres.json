@@ -34601,21 +34601,442 @@
    "lu_le": "2026-12-17 12:34",
    "metier": "Alimentation",
    "gouvernorat": "Monastir"
+  },
+  "Tender-105267": {
+   "numero": "Tender-105267",
+   "objet": "تطوير مركز الصحة الأساسية بنويل-قبلي إلى مركز وسيط",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Kebili",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KEBILI",
+   "regions_lots": [
+    "KEBILI"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-14",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-14",
+   "cautionnement_provisoire_dt": [
+    8000
+   ],
+   "cautionnement_total_dt": 8000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "2",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105267",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Kébili"
+  },
+  "Tender-105266": {
+   "numero": "Tender-105266",
+   "objet": "(بناء نادي أطفال بالمساعيد (قسط وظيفي",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Kebili",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KEBILI",
+   "regions_lots": [
+    "KEBILI"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-14",
+   "heure_limite": "10:30",
+   "date_ouverture": "2027-01-14",
+   "cautionnement_provisoire_dt": [
+    6500
+   ],
+   "cautionnement_total_dt": 6500,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105266",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Kébili"
+  },
+  "Tender-105264": {
+   "numero": "Tender-105264",
+   "objet": "تهيئة مدخل مدينة قبلي القديمة ( قسط وظيفي)",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Kebili",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KEBILI",
+   "regions_lots": [
+    "KEBILI"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:30",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    6500
+   ],
+   "cautionnement_total_dt": 6500,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105264",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Kébili"
+  },
+  "Tender-105263": {
+   "numero": "Tender-105263",
+   "objet": "اعادة بناء مركز الصحة الأساسية صنف 03 بغليسية-دوز",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Kebili",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KEBILI",
+   "regions_lots": [
+    "KEBILI"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-04",
+   "heure_limite": "10:30",
+   "date_ouverture": "2027-01-04",
+   "cautionnement_provisoire_dt": [
+    5000
+   ],
+   "cautionnement_total_dt": 5000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Annulé",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105263",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Kébili"
+  },
+  "Tender-105261": {
+   "numero": "Tender-105261",
+   "objet": "تهيئة المنتزه العائلي ببشلي-ولاية قبلي",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Kebili",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KEBILI",
+   "regions_lots": [
+    "KEBILI"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-06",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-06",
+   "cautionnement_provisoire_dt": [
+    3500
+   ],
+   "cautionnement_total_dt": 3500,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Annulé",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105261",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Kébili"
+  },
+  "Tender-105259": {
+   "numero": "Tender-105259",
+   "objet": "تهيئة وتوسعة المركب الشبابي بباجة",
+   "descriptif": "هندسة مدنية +كهرباء+سوائل",
+   "acheteur": "Gouvernorat de Béja",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEJA",
+   "regions_lots": [
+    "BEJA"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-19",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    18000
+   ],
+   "cautionnement_total_dt": 18000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Fondation spéciale",
+   "niveau_specialite": "3",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105259",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Béja"
+  },
+  "Tender-105258": {
+   "numero": "Tender-105258",
+   "objet": "Réalisation des systèmes de stockage d'énergie par batterie (BSS2) de puissance totale 90MW et capacité totale 180Mwh Région centre",
+   "descriptif": "",
+   "acheteur": "Société Tunisienne d’Electricité et de Gaz",
+   "type_commande": "Travaux/ Autres travaux",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SOUSSE",
+   "regions_lots": [
+    "SOUSSE"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-19",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105258",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Sousse"
+  },
+  "Tender-105257": {
+   "numero": "Tender-105257",
+   "objet": "Acquisition d’une voiture administrative au profit de la Smart Tunisian Technoparks",
+   "descriptif": "",
+   "acheteur": "Smart Tunisia Technoparks",
+   "type_commande": "Biens/ Matériels roulants",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ARIANA",
+   "regions_lots": [
+    "ARIANA"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-18",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-18",
+   "cautionnement_provisoire_dt": [
+    800
+   ],
+   "cautionnement_total_dt": 800,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105257",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "Ariana"
+  },
+  "Tender-105256": {
+   "numero": "Tender-105256",
+   "objet": "Acquisition des voitures",
+   "descriptif": "",
+   "acheteur": "Centre d Etudes et de Recherches de Télécommunication",
+   "type_commande": "Biens/ Matériels roulants",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-19",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    2500,
+    2000
+   ],
+   "cautionnement_total_dt": 4500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105256",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:06",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105255": {
+   "numero": "Tender-105255",
+   "objet": "اشغال بناء مقر الادارة الجهوية للشؤون الدينية",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Siliana",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SILIANA",
+   "regions_lots": [
+    "SILIANA"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-13",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-13",
+   "cautionnement_provisoire_dt": [
+    22000
+   ],
+   "cautionnement_total_dt": 22000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "3",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105255",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:07",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Siliana"
+  },
+  "Tender-105254": {
+   "numero": "Tender-105254",
+   "objet": "أشغال تهيئة دار الشباب بقعفور \"قسط تعشيب الفضاء الرياضي\".",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Siliana",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SILIANA",
+   "regions_lots": [
+    "SILIANA"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-12",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-12",
+   "cautionnement_provisoire_dt": [
+    3000
+   ],
+   "cautionnement_total_dt": 3000,
+   "specialite": "Les voiries et réseaux divers (VRD)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105254",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:07",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Siliana"
+  },
+  "Tender-105253": {
+   "numero": "Tender-105253",
+   "objet": "Appel d'offres : l'exécution de travaux d'élargissement et d'entretien de pare-feu, en 2 lots",
+   "descriptif": "",
+   "acheteur": "Commissariat Régional au Développement Agricole du Kef",
+   "type_commande": "Travaux/ Autres travaux",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "EL KEF"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-19",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    3500,
+    5780
+   ],
+   "cautionnement_total_dt": 9280,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105253",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:07",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Le Kef"
+  },
+  "Tender-105252": {
+   "numero": "Tender-105252",
+   "objet": "Fourniture de 03 boites à vitesse pour autocars \" VOLVO R11R\"",
+   "descriptif": "",
+   "acheteur": "Société Nationale du Transport Inter Urbain",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-19",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    2500
+   ],
+   "cautionnement_total_dt": 2500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105252",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:07",
+   "metier": "Autres",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105242": {
+   "numero": "Tender-105242",
+   "objet": "Machine à laver",
+   "descriptif": "Laveuses Essoreuses et Séchoirs à Linge",
+   "acheteur": "Ministère de la Santé Publique",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-18",
+   "date_limite": "2027-01-19",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    70000,
+    55000
+   ],
+   "cautionnement_total_dt": 125000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105242",
+   "source": "HAICOP",
+   "lu_le": "2026-12-18 12:07",
+   "metier": "Habillement",
+   "gouvernorat": "Tunis"
   }
  },
- "mis_a_jour": "2026-12-17 12:34",
+ "mis_a_jour": "2026-12-18 12:07",
  "dernier_passage": {
-  "date": "2026-12-17 12:34",
+  "date": "2026-12-18 12:07",
   "liste_ok": true,
-  "lus": 15,
+  "lus": 14,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-17 12:34",
+ "derniere_lecture_reussie": "2026-12-18 12:07",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-17 12:34",
+  "depuis": "2026-12-18 12:07",
   "raison": ""
  }
 }
