@@ -578,9 +578,7 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
 :root:not([data-theme="light"]){--bg:var(--ds-fond);--carte:var(--ds-surface);--texte:var(--ds-encre);--doux:var(--ds-doux);--ligne:var(--ds-ligne);--ombre:var(--ds-ombre-1);
   --sur-p:#fff;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sur-p:#0A111A}}
-/* page française / anglaise qui montre des textes ARABES (titres, objets, mots cherchés) : pile « arabe d'abord » du module = l'arabe en
-   Noto Kufi Arabic, le latin en Figtree (la police arabe ne couvre que l'arabe : unicode-range) ; la pile --ds-police seule l'affichait en police système */
-body{font-family:var(--ds-police-ar)}
+/* l'arabe d'une page française est en Noto Kufi par la pile commune --ds-police du module (retouche DS.MODULE du 18/12/2026) */
 html[lang="ar"] body,html[dir="rtl"] body{font-family:var(--ds-police-ar)}
 /* sélecteur de langue commun (.ds-langues du module) : au téléphone, seulement l'autre langue (un bouton de 44 px) */
 .entete .ds-langues{flex:none}
@@ -591,4 +589,3 @@ select,input[type="search"],input[type="text"],input[type="email"],input[type="t
 /* pied commun : signature Clicvia (.ds-signature du module), fond et textes du module */
 footer.ds-pied{background:var(--ds-surface)}
 footer.ds-pied .ds-signature{margin:0 0 8px;min-height:var(--ds-cible)}
-footer.ds-pied p a{display:inline;min-height:0}
