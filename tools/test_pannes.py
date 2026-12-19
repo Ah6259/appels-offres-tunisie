@@ -674,6 +674,22 @@ with copie_site() as s:
     finally:
         D.REPRISE_ESSAIS = _e
     check("enchères, sabotage : sans relecture, la même coupure passagère serait une panne (le test ci-dessus le voit)", code == 1)
+    # 19/12/2026 : la Douane ne montre plus que les ventes récentes (45 lignes au lieu de 355) -> chute DURABLE acceptée après 2 jours
+    def chute(depuis):
+        f = os.path.join(dd, "encheres.json")
+        x = json.load(open(f, encoding="utf-8"))
+        x["lignes_lues"] = 100
+        x["statut_source"] = {"etat": "panne", "depuis": depuis, "raison": "seulement 13 lignes contre 100 avant"}
+        ecrire_json(f, x)
+        _e2, D.REPRISE_ESSAIS = D.REPRISE_ESSAIS, 1
+        try:
+            return lancer_douane(dd, "normal", lignes)
+        finally:
+            D.REPRISE_ESSAIS = _e2
+    code1, d1, _l = chute(dt.datetime.now().strftime("%Y-%m-%d %H:%M"))
+    code2, d2, _l = chute((dt.datetime.now() - dt.timedelta(days=3)).strftime("%Y-%m-%d %H:%M"))
+    check("enchères : chute de 100 à 13 lignes = panne le 1er jour, puis nouvelle taille ACCEPTÉE si elle dure 2 jours (Douane 19/12)",
+          code1 == 1 and code2 == 0 and d2["lignes_lues"] == 13 and d2["statut_source"]["etat"] == "ok")
     D.MINIMUM_LIGNES = MINIMUM_VRAI
     code, d, log = lancer_douane(dd, "normal", lignes)
     check("enchères : 13 lignes seulement (moins de 50 attendues) -> panne « presque rien lu », même sans historique (§ 17)",

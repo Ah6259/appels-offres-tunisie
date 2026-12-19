@@ -41,7 +41,10 @@ def aujourdhui():
     return dt.date.fromisoformat(AUJOURDHUI) if AUJOURDHUI else dt.date.today()
 SEUIL_CHUTE = 0.3
 # Moins de lignes que ça = lecteur cassé, même à la première lecture (352 lignes le 14/10/2026 ; règle commune § 17, 15/10/2026)
-MINIMUM_LIGNES = 50
+MINIMUM_LIGNES = 20
+# 19/12/2026 : la Douane ne montre plus que les ventes récentes (45 lignes au lieu de 355) ; la chute était refusée pour toujours
+# (anciennes ventes gardées, rien de neuf depuis le 31/10). Une chute qui DURE plus de CHUTE_ACCEPTEE_JOURS = nouvelle taille normale.
+CHUTE_ACCEPTEE_JOURS = 2
 # Lecture suspecte : relue jusqu'à 3 fois (2 puis 4 min d'écart, 8 min au plus) avant la panne ; la meilleure lecture est gardée
 # (règle commune § 38, venue du site Concours le 20/10/2026 : une liste coupée une seule fois mettait le robot au rouge à tort).
 REPRISE_ESSAIS = 3
@@ -205,8 +208,16 @@ def main():
     precedent = int(d.get("lignes_lues") or 0)
     print("Ventes aux enchères (Douane tunisienne)…")
     ventes, raison = lire_avec_reprise(precedent)
+    ancien = d.get("statut_source") or {}
+    if raison.startswith("seulement") and len(ventes or []) >= MINIMUM_LIGNES and ancien.get("etat") == "panne":
+        try:
+            duree = dt.datetime.now() - dt.datetime.strptime(ancien.get("depuis", ""), "%Y-%m-%d %H:%M")
+        except ValueError:
+            duree = dt.timedelta(0)
+        if duree >= dt.timedelta(days=CHUTE_ACCEPTEE_JOURS):
+            print(f"  chute durable ({raison}, depuis {ancien['depuis']}) : nouvelle taille de la page acceptée")
+            raison = ""
     if raison:
-        ancien = d.get("statut_source") or {}
         depuis = ancien.get("depuis") if ancien.get("etat") == "panne" else maintenant
         d["statut_source"] = {"etat": "panne", "depuis": depuis, "raison": raison}
         sauver(d)
