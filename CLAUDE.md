@@ -350,4 +350,6 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 ## 19/12/2026 — robot maj rouge (passage 50477070097)
 - Vraie cause : l'étape « Tests » (tools/test_site.mjs ligne 531, carte arabe cherchée par getElementById alors qu'elle n'était plus
   sur la page affichée -> null). La Douane (45 lignes au lieu de 355) n'était PAS la cause (étape en `|| echo`, verte).
-- Réparé : 871c6fac (parId) + c66c3075 (chute durable Douane acceptée après 2 jours, § 51). Tests 278/278 ; maj relancé à la main (50501609812) : VERT.
+- Réparé : 871c6fac (parId) + c66c3075 (chute durable Douane acceptée après 2 jours, § 51). Relance 50501609812 encore ROUGE :
+  même défaut sur la page Ventes aux enchères (test_site.mjs, vente expirée cherchée par getElementById, null hors de la page
+  affichée) et sur l'étiquette J-7 ; réparé avec parId comme les autres. Règle : dans les tests, une carte se cherche par parId.

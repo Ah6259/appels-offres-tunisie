@@ -571,7 +571,7 @@ check(`résumé traduit : rien d'affiché quand l'objet est trop peu reconnu (${
 // ---- 8. Rappels avant la date limite (date du téléphone) -------------------------
 const ref = ouverts.filter(a => a.date_limite).sort((a, b) => a.date_limite.localeCompare(b.date_limite)).pop();
 const etiquette = async (n, lang = "fr") => { const pw = await page("index.html", `lang=${lang}&jour=${plus(ref.date_limite, -n)}`);
-  return [pw, pw.document.getElementById(ref.numero).querySelector(".rappel")]; };
+  return [pw, parId(pw.document, ref.numero).querySelector(".rappel")]; };
 let [pw, r] = await etiquette(7);
 check("étiquette « J-7 » 7 jours avant", !r.hidden && texte(r) === "J-7" && !r.classList.contains("fort"));
 [pw, r] = await etiquette(2);
@@ -629,7 +629,7 @@ check("ventes aux enchères : compteur « ventes aux enchères ouvertes »", /ve
 const premiereE = ench.slice().sort((a, b) => a.date_limite.localeCompare(b.date_limite))[0];
 if (premiereE) {
   w = await page("encheres/index.html", `lang=fr&jour=${plus(premiereE.date_limite, 1)}`);
-  check("ventes aux enchères : une vente expirée (date du visiteur) est masquée", w.document.getElementById(premiereE.id).hidden);
+  check("ventes aux enchères : une vente expirée (date du visiteur) est masquée", parId(w.document, premiereE.id).hidden);
 } else {
   w = await page("encheres/index.html", `lang=fr&jour=${JOUR}`);
   check("ventes aux enchères : aucune vente ouverte, aucune carte visible", visibles(w.document).length === 0);
