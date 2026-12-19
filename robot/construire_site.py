@@ -88,6 +88,33 @@ ARABE = re.compile(r"[؀-ۿ]")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
+
+# § 38.6 (19/12/2026) : une chute qui DURE plus de CHUTE_ACCEPTEE_JOURS jours = nouvelle taille normale (jamais bloqué sur l'ancien
+# total : la Douane d'Appels d'offres est restée 7 semaines sans rien de neuf). Date du début gardée dans <données>.chute.json.
+CHUTE_ACCEPTEE_JOURS = 2
+
+
+def chute_durable(donnees, jour):
+    """True si la chute est vue depuis CHUTE_ACCEPTEE_JOURS jours ou plus (alors acceptée) ; sinon note son début et rend False."""
+    f = donnees.replace(".json", ".chute.json")
+    try:
+        depuis = json.load(open(f, encoding="utf-8"))["depuis"]
+        if (dt.date.fromisoformat(jour) - dt.date.fromisoformat(depuis)).days >= CHUTE_ACCEPTEE_JOURS:
+            os.remove(f)
+            return True
+        return False
+    except (OSError, ValueError, KeyError, TypeError):
+        with open(f, "w", encoding="utf-8", newline="\n") as x:
+            json.dump({"depuis": jour}, x)
+        return False
+
+
+def chute_finie(donnees):
+    try:
+        os.remove(donnees.replace(".json", ".chute.json"))
+    except OSError:
+        pass
+
 def reglage(nom, motif):
     """Adresse lue dans robot/reglages.py ; "" si vide ou mal écrite (le site cache alors le bouton)."""
     v = str(getattr(reglages, nom, "") or "").strip()
@@ -1300,10 +1327,14 @@ def construire(donnees, sortie, jour):
         else:
             print("  ! échec : aucune donnée -> site construit vide, avec avertissement")
             brut, panne, raison, repli = {}, True, "aucune donnée", True
-    elif aos_s and len(aos) < SEUIL_CHUTE * len(aos_s):
+    elif aos_s and len(aos) < SEUIL_CHUTE * len(aos_s) and not chute_durable(donnees, jour):
         print(f"  ! échec : seulement {len(aos)} fiches contre {len(aos_s)} avant -> données suspectes, sauvegarde utilisée")
         brut, aos, panne, raison, repli = brut_s, aos_s, True, "données suspectes", True
     else:
+        if aos_s and len(aos) < SEUIL_CHUTE * len(aos_s):
+            print(f"  chute durable ({len(aos)} fiches contre {len(aos_s)}, depuis plus de {CHUTE_ACCEPTEE_JOURS} jours) : nouvelle taille acceptée")
+        else:
+            chute_finie(donnees)
         tmp = sauvegarde + ".tmp"
         shutil.copyfile(donnees, tmp)
         os.replace(tmp, sauvegarde)

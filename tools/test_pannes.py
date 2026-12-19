@@ -156,6 +156,15 @@ with copie_site() as s:
     code, log = construire(s)
     check("champs vides partout : traité comme une panne, jamais « aucun appel d'offres »", len(cartes(lire(s))) == 12 and bandeau(lire(s)))
 
+    # § 38.6 (19/12/2026) : la même chute qui DURE 2 jours = nouvelle taille acceptée (jamais bloqué sur l'ancien total)
+    ecrire_json(J, donnees(NORMALES[:2]))
+    code, log = construire(s, (dt.date.fromisoformat(JOUR) + dt.timedelta(days=1)).isoformat())
+    lendemain = len(cartes(lire(s)))
+    code, log = construire(s, (dt.date.fromisoformat(JOUR) + dt.timedelta(days=2)).isoformat())
+    check("chute durable : gardée le lendemain (12 cartes), acceptée après 2 jours (2 cartes, sauvegarde remplacée)",
+          lendemain == 12 and len(cartes(lire(s))) == 2 and "nouvelle taille acceptée" in log
+          and not os.path.exists(J.replace(".json", ".chute.json")))
+
 with copie_site() as s:
     J = os.path.join(s, "donnees", "appels-offres.json")
     ecrire_json(J, donnees(NORMALES))
