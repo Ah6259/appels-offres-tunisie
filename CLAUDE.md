@@ -346,3 +346,8 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 - Réparation (générateur) : robot/langues.py (tete_langues + lien_autre_langue, desc_seo 155 sans « … », description arabe coupée proprement), robot/construire_site.py (titre FR <= 60, description <= 155, plan du site avec xhtml:link), robot/rapports.py (titre d'un rapport sans « (n relevés) » s'il dépasse 60 : le mois reste), tools/page_video.py (la page vidéo ne garde ni le lien ni content-language), style .autre-langue. Chaque page FR porte « Cette page en arabe », chaque page AR « هذه الصفحة بالفرنسية »
   (<a href hreflang rel="alternate">, avant le pied de page, 44 px) ; content-language = lang ; titre FR <= 60 (AR <= 70), description 40-155, jamais « … ».
 - Test qui bloque : tools/test_site.mjs (bloc LANGUES.LIENS, sur toutes les pages du disque) — vérifié par sabotage. Contrôle en ligne commun : `outils visibilite/liens_langues.py <site> --pages 4`.
+
+## 19/12/2026 — robot maj rouge (passage 50477070097)
+- Vraie cause : l'étape « Tests » (tools/test_site.mjs ligne 531, carte arabe cherchée par getElementById alors qu'elle n'était plus
+  sur la page affichée -> null). La Douane (45 lignes au lieu de 355) n'était PAS la cause (étape en `|| echo`, verte).
+- Réparé : 871c6fac (parId) + c66c3075 (chute durable Douane acceptée après 2 jours, § 51). Tests 278/278 ; maj relancé à la main (50501609812) : VERT.
