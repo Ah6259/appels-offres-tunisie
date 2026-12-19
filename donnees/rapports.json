@@ -13669,6 +13669,18 @@
      "objet": "تهيئة وتوسعة المركب الشبابي بباجة",
      "procedure": "Appel d’offres ouvert"
     },
+    "Tender-105260": {
+     "acheteur": "Agence Tunisienne de la Formation Professionnelle",
+     "caution": 141445,
+     "date_limite": "2027-01-19",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "Tunis",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105260",
+     "metier": "Études / conseil",
+     "numero": "Tender-105260",
+     "objet": "إقتناء تجهيزات للتكوين في الصيانة الصناعية لفائدة مجموعة من المراكز",
+     "procedure": "Appel d’offres ouvert"
+    },
     "Tender-105261": {
      "acheteur": "Gouvernorat de Kebili",
      "caution": 3500,
@@ -13705,6 +13717,18 @@
      "objet": "تهيئة مدخل مدينة قبلي القديمة ( قسط وظيفي)",
      "procedure": "Appel d’offres ouvert"
     },
+    "Tender-105265": {
+     "acheteur": "Municipalité Kalaat Landalous",
+     "caution": 1880,
+     "date_limite": "2027-01-04",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "Ariana",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105265",
+     "metier": "Électricité",
+     "numero": "Tender-105265",
+     "objet": "Achat de matériel de l'entretien de l'eclairage public",
+     "procedure": "Appel d’offres ouvert"
+    },
     "Tender-105266": {
      "acheteur": "Gouvernorat de Kebili",
      "caution": 6500,
@@ -13728,12 +13752,73 @@
      "numero": "Tender-105267",
      "objet": "تطوير مركز الصحة الأساسية بنويل-قبلي إلى مركز وسيط",
      "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105268": {
+     "acheteur": "Assemblée des Représentants du Peuple",
+     "caution": 2000,
+     "date_limite": "2027-01-12",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "Tunis",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105268",
+     "metier": "BTP / génie civil",
+     "numero": "Tender-105268",
+     "objet": "Travaux de réhabilitation et d'entretien des lustres de l'Assemblée des Représentants du Peuple",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105269": {
+     "acheteur": "Centre de Maternité et de Néonatalogie",
+     "caution": 2550,
+     "date_limite": "2027-01-28",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "National / non précisé",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105269",
+     "metier": "Médical",
+     "numero": "Tender-105269",
+     "objet": "Fourniture de réactifs et consommables de laboratoire \"marché cadre\"",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105270": {
+     "acheteur": "Société Régionale de Transport Gouvernorat de Gabès",
+     "caution": 4000,
+     "date_limite": "2027-01-20",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "Gabès",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105270",
+     "metier": "Autres",
+     "numero": "Tender-105270",
+     "objet": "Acquisition d'un portique de lavage automatique pour bus",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105272": {
+     "acheteur": "Assemblée des Représentants du Peuple",
+     "caution": 1500,
+     "date_limite": "2027-01-11",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "Tunis",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105272",
+     "metier": "Informatique",
+     "numero": "Tender-105272",
+     "objet": "Acquisition et mise en place d’une solution sans fil pour la conférence à distance",
+     "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105273": {
+     "acheteur": "Commissariat régional de l'éducation de Sousse",
+     "caution": 8700,
+     "date_limite": "2027-01-18",
+     "date_publication": "2026-12-18",
+     "gouvernorat": "Sousse",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105273",
+     "metier": "BTP / génie civil",
+     "numero": "Tender-105273",
+     "objet": "Programme de maintenance des établissements éducatifs touchés par les intempéries. tranche 7",
+     "procedure": "Appel d’offres ouvert"
     }
    },
    "chiffres": {
     "acheteurs": {
-     "Agence Tunisienne de la Formation Professionnelle": 6,
+     "Agence Tunisienne de la Formation Professionnelle": 7,
      "Comissariat Régional au Développement Agricole de Beja": 4,
+     "Commissariat régional de l'éducation de Sousse": 4,
      "Gouvernorat de Béja": 4,
      "Gouvernorat de Kebili": 9,
      "Gouvernorat de Siliana": 6,
@@ -13747,9 +13832,9 @@
      "Société Tunisienne d’Electricité et de Gaz": 21,
      "Société Tunisinne de Sidérurgie El Fouladh": 6
     },
-    "appels_offres": 248,
-    "avec_caution": 222,
-    "avec_delai": 248,
+    "appels_offres": 255,
+    "avec_caution": 229,
+    "avec_delai": 255,
     "caution_mediane": 4000,
     "delai_median": 31,
     "derniere_publication": "2026-12-18",
@@ -13759,11 +13844,11 @@
     ],
     "jours_de_publication": 16,
     "par_gouvernorat": {
-     "Ariana": 6,
+     "Ariana": 7,
      "Ben Arous": 11,
      "Bizerte": 14,
      "Béja": 12,
-     "Gabès": 6,
+     "Gabès": 7,
      "Gafsa": 10,
      "Jendouba": 4,
      "Kairouan": 9,
@@ -13775,34 +13860,34 @@
      "Monastir": 6,
      "Médenine": 3,
      "Nabeul": 11,
-     "National / non précisé": 12,
+     "National / non précisé": 13,
      "Plusieurs gouvernorats": 3,
      "Sfax": 10,
      "Sidi Bouzid": 2,
      "Siliana": 9,
-     "Sousse": 14,
+     "Sousse": 15,
      "Tataouine": 2,
      "Tozeur": 1,
-     "Tunis": 77,
+     "Tunis": 80,
      "Zaghouan": 2
     },
     "par_metier": {
      "Alimentation": 13,
      "Assurances": 1,
-     "Autres": 38,
-     "BTP / génie civil": 87,
+     "Autres": 39,
+     "BTP / génie civil": 89,
      "Fournitures de bureau": 6,
      "Habillement": 4,
-     "Informatique": 17,
-     "Médical": 22,
+     "Informatique": 18,
+     "Médical": 23,
      "Nettoyage / gardiennage": 9,
      "Transport / véhicules": 20,
-     "Électricité": 11,
-     "Études / conseil": 20
+     "Électricité": 12,
+     "Études / conseil": 21
     },
     "par_procedure": {
      "Appel d’offres en deux étapes": 1,
-     "Appel d’offres ouvert": 246,
+     "Appel d’offres ouvert": 253,
      "Appel d’offres restreint": 1
     },
     "premiere_publication": "2026-12-01",
@@ -13811,7 +13896,7 @@
    },
    "complet": true,
    "cree_le": "2026-12-02",
-   "derniere_date": "2026-12-18",
+   "derniere_date": "2026-12-19",
    "fige": false,
    "premier_jour": "2026-12-01",
    "ventes": {}
