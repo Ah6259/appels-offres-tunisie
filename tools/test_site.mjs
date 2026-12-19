@@ -528,7 +528,7 @@ check(`recherche : en arabe, « تهيئه » trouve « تهيئة » (${nAm} ca
   nAm >= 3 && visibles(d).every(c => norm(c.textContent).includes(norm("تهيئه"))));
 tape(w, MOT_TRAD);
 check(`recherche : trouve aussi dans le résumé traduit (« ${MOT_TRAD} » -> objet en arabe ${ID_AR})`,
-  visibles(d).some(c => c.id === ID_AR) && !motsFr(d.getElementById(ID_AR).querySelector("h3").textContent).includes(MOT_TRAD));
+  visibles(d).some(c => c.id === ID_AR) && !motsFr(parId(d, ID_AR).querySelector("h3").textContent).includes(MOT_TRAD));
 tape(w, "travaux bizerte");
 check("recherche : plusieurs mots = tous présents", visibles(d).length >= 1 && visibles(d).every(c => /travaux/.test(norm(c.textContent)) && /bizerte|بنزرت/.test(norm(c.textContent))));
 tape(w, "nabeul");
