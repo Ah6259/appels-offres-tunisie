@@ -501,13 +501,15 @@ const refAr = ["Tender-104049", ...OUV.map(a => a.id)].map(id => OUV.find(a => a
 const ID_AR = refAr ? refAr.id : "(aucun)";
 const MOT_TRAD = refAr ? motsFr(RESUMES[ID_AR].texte).find(m => !motsFr(refAr.objet || "").includes(m)) : "zzz";
 const sansResume = ["Tender-104043", ...OUV.map(a => a.id)].find(id => OUV.some(a => a.id === id) && RESUMES[id] === null);
-check(`données : un objet arabe avec résumé français (${ID_AR}, mot « ${MOT_TRAD} ») et un objet sans résumé (${sansResume})`, !!refAr && !!sansResume);
+// 20/12/2026 : test fragile (§ 64, robots-tests-fragiles) : un jour sans objet arabe à résumé français OUVERT, les 3 essais de recherche qui en dépendent sont sautés (et le disent)
+const SAUTE_AR = refAr ? "" : " — SAUTÉ : aucun objet arabe avec résumé français ouvert aujourd'hui";
+check(`données : un objet arabe avec résumé français (${ID_AR}, mot « ${MOT_TRAD} ») et un objet sans résumé (${sansResume})${SAUTE_AR}`, !!sansResume);
 w = await page("index.html", `lang=fr&jour=${JOUR}`);
 d = w.document;
 check("recherche : champ présent sur l'accueil, les pages métier, gouvernorat et enchères",
   !!d.getElementById("f-q") && ["metier/btp-genie-civil/index.html", "gouvernorat/sfax/index.html", "encheres/index.html"].every(c => /id="f-q"/.test(lire(c))));
 tape(w, ID_AR);
-check(`recherche : par numéro « ${ID_AR} » -> 1 carte`, visibles(d).length === 1 && visibles(d)[0].id === ID_AR);
+check(`recherche : par numéro « ${ID_AR} » -> 1 carte${SAUTE_AR}`, !refAr || visibles(d).length === 1 && visibles(d)[0].id === ID_AR);
 tape(w, "ETUDE");
 check(`recherche : insensible aux accents et à la casse (« ETUDE » trouve « Étude », ${visibles(d).length} cartes)`,
   visibles(d).length >= 1 && visibles(d).some(c => /Étude/.test(c.querySelector("h3").textContent)));
@@ -527,8 +529,8 @@ const nAm = visibles(d).length;
 check(`recherche : en arabe, « تهيئه » trouve « تهيئة » (${nAm} cartes, toutes contiennent le mot)`,
   nAm >= 3 && visibles(d).every(c => norm(c.textContent).includes(norm("تهيئه"))));
 tape(w, MOT_TRAD);
-check(`recherche : trouve aussi dans le résumé traduit (« ${MOT_TRAD} » -> objet en arabe ${ID_AR})`,
-  visibles(d).some(c => c.id === ID_AR) && !motsFr(parId(d, ID_AR).querySelector("h3").textContent).includes(MOT_TRAD));
+check(`recherche : trouve aussi dans le résumé traduit (« ${MOT_TRAD} » -> objet en arabe ${ID_AR})${SAUTE_AR}`,
+  !refAr || visibles(d).some(c => c.id === ID_AR) && !motsFr(parId(d, ID_AR).querySelector("h3").textContent).includes(MOT_TRAD));
 tape(w, "travaux bizerte");
 check("recherche : plusieurs mots = tous présents", visibles(d).length >= 1 && visibles(d).every(c => /travaux/.test(norm(c.textContent)) && /bizerte|بنزرت/.test(norm(c.textContent))));
 tape(w, "nabeul");
@@ -539,7 +541,7 @@ check("recherche sans résultat : message « aucun » + compteur 0", visibles(d)
 d.getElementById("effacer").dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
 check("« Tout afficher » vide aussi la recherche", d.getElementById("f-q").value === "" && visibles(d).length === ouverts.length);
 w = await page("index.html", `lang=fr&jour=${JOUR}&q=${ID_AR}`);
-check("recherche dans l'adresse (?q=…)", visibles(w.document).length === 1 && visibles(w.document)[0].id === ID_AR);
+check("recherche dans l'adresse (?q=…)" + SAUTE_AR, !refAr || visibles(w.document).length === 1 && visibles(w.document)[0].id === ID_AR);
 
 // ---- 7. Résumé traduit (glossaire maison) --------------------------------------
 w = await page("index.html", `lang=fr&jour=${JOUR}`);
