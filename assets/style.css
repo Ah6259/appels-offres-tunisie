@@ -589,3 +589,6 @@ select,input[type="search"],input[type="text"],input[type="email"],input[type="t
 /* pied commun : signature Clicvia (.ds-signature du module), fond et textes du module */
 footer.ds-pied{background:var(--ds-surface)}
 footer.ds-pied .ds-signature{margin:0 0 8px;min-height:var(--ds-cible)}
+
+/* § 97 (20/12/2026) : crédit photo en bas de l'accueil, discret */
+main .credit-photo{margin:18px 0 0;font-size:11px;line-height:1.4;color:var(--doux,#667);text-align:start;opacity:1}main .credit-photo a{color:inherit}

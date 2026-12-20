@@ -176,7 +176,7 @@ check("photo du bandeau : mosaïque de vraies photos (téléphone 2 × 2, ordina
   /@media\(min-width:700px\)\{\.hero\.hero-photo\{background-image:linear-gradient\([^;]*url\(photos\/marches-publics-mosaique\.jpg\)/.test(cssPhotos) &&
   photos.every(f => statSync(join(root, "assets/photos", f)).size <= 150000));
 check("photo du bandeau : plus la photo du casque de chantier (pas que le BTP)", !photos.some(f => /chantier-monastir/.test(f)) && !/chantier-monastir/.test(cssPhotos));
-const credit = d.querySelector(".hero .credit-photo");
+const credit = d.querySelector("main .credit-photo");
 const creditAuteurs = ["Habib M'henni", "Touzrimounir", "M. Rais"];
 check("photo du bandeau : crédit de CHAQUE photo affiché (4 auteurs, licences CC, liens source Wikimedia)", !!credit &&
   creditAuteurs.every(a => texte(credit).includes(a)) && (texte(credit).match(/CC BY/g) || []).length === 4 &&
