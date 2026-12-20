@@ -13812,6 +13812,18 @@
      "numero": "Tender-105273",
      "objet": "Programme de maintenance des établissements éducatifs touchés par les intempéries. tranche 7",
      "procedure": "Appel d’offres ouvert"
+    },
+    "Tender-105276": {
+     "acheteur": "Commissariat régional de l'éducation d'Ariana",
+     "caution": 26000,
+     "date_limite": "2027-01-20",
+     "date_publication": "2026-12-19",
+     "gouvernorat": "Ariana",
+     "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105276",
+     "metier": "BTP / génie civil",
+     "numero": "Tender-105276",
+     "objet": "Travaux d'aménagements et d'entretiens aux lycées à l'Ariana",
+     "procedure": "Appel d’offres ouvert"
     }
    },
    "chiffres": {
@@ -13832,19 +13844,19 @@
      "Société Tunisienne d’Electricité et de Gaz": 21,
      "Société Tunisinne de Sidérurgie El Fouladh": 6
     },
-    "appels_offres": 255,
-    "avec_caution": 229,
-    "avec_delai": 255,
+    "appels_offres": 256,
+    "avec_caution": 230,
+    "avec_delai": 256,
     "caution_mediane": 4000,
     "delai_median": 31,
-    "derniere_publication": "2026-12-18",
+    "derniere_publication": "2026-12-19",
     "jour_max": [
      "2026-12-09",
      28
     ],
-    "jours_de_publication": 16,
+    "jours_de_publication": 17,
     "par_gouvernorat": {
-     "Ariana": 7,
+     "Ariana": 8,
      "Ben Arous": 11,
      "Bizerte": 14,
      "Béja": 12,
@@ -13875,7 +13887,7 @@
      "Alimentation": 13,
      "Assurances": 1,
      "Autres": 39,
-     "BTP / génie civil": 89,
+     "BTP / génie civil": 90,
      "Fournitures de bureau": 6,
      "Habillement": 4,
      "Informatique": 18,
@@ -13887,7 +13899,7 @@
     },
     "par_procedure": {
      "Appel d’offres en deux étapes": 1,
-     "Appel d’offres ouvert": 253,
+     "Appel d’offres ouvert": 254,
      "Appel d’offres restreint": 1
     },
     "premiere_publication": "2026-12-01",
@@ -13896,7 +13908,7 @@
    },
    "complet": true,
    "cree_le": "2026-12-02",
-   "derniere_date": "2026-12-19",
+   "derniere_date": "2026-12-20",
    "fige": false,
    "premier_jour": "2026-12-01",
    "ventes": {}

@@ -35288,21 +35288,52 @@
    "lu_le": "2026-12-19 16:31",
    "metier": "BTP / génie civil",
    "gouvernorat": "Tunis"
+  },
+  "Tender-105276": {
+   "numero": "Tender-105276",
+   "objet": "Travaux d'aménagements et d'entretiens aux lycées à l'Ariana",
+   "descriptif": "Travaux d'aménagement et d'extension au lycée cité les journalistes à Raoued",
+   "acheteur": "Commissariat régional de l'éducation d'Ariana",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "ARIANA"
+   ],
+   "date_publication": "2026-12-19",
+   "date_limite": "2027-01-20",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-20",
+   "cautionnement_provisoire_dt": [
+    13000,
+    13000
+   ],
+   "cautionnement_total_dt": 26000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "2",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105276",
+   "source": "HAICOP",
+   "lu_le": "2026-12-20 11:42",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Ariana"
   }
  },
- "mis_a_jour": "2026-12-19 16:31",
+ "mis_a_jour": "2026-12-20 11:42",
  "dernier_passage": {
-  "date": "2026-12-19 16:31",
+  "date": "2026-12-20 11:42",
   "liste_ok": true,
-  "lus": 7,
+  "lus": 1,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-19 16:31",
+ "derniere_lecture_reussie": "2026-12-20 11:42",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-19 16:31",
+  "depuis": "2026-12-20 11:42",
   "raison": ""
  }
 }

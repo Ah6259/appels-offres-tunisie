@@ -14,32 +14,6 @@
    "source": "Douane tunisienne",
    "lu_le": "2026-10-05 01:36"
   },
-  "Vente-46056133d3": {
-   "id": "Vente-46056133d3",
-   "date_publication": "2026-10-06",
-   "bureau": "Bureau frontalier des douanes de Sousse Port",
-   "objet": "Avis de vente aux enchères sous plis fermés N°12/2026 Divers produits, moteurs et pièces détachées d'occasion sont disponibles au port commercial de Sousse et à l'entrepôt de dédouanement SMA de Sousse. .",
-   "date_limite": "2026-10-20",
-   "heure": "17:00",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_sousse-port_12-2026.pdf",
-   "lien_cahier": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_sousse-port_12-2026_cahier.pdf",
-   "gouvernorat": "Sousse",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-06 12:57"
-  },
-  "Vente-947c08f745": {
-   "id": "Vente-947c08f745",
-   "date_publication": "2026-10-05",
-   "bureau": "Bureau frontalier des douanes de Sfax Port",
-   "objet": "Avis de vente aux enchères sous plis fermés N°17/2026 Proposé à la vente localement ou à l'exportation par appel d'offres sous pli cacheté au plus offrant, en un seul versement.",
-   "date_limite": "2026-10-20",
-   "heure": "",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_AV_OP_sfax-port_17-2026.pdf",
-   "lien_cahier": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_AV_OP_sfax-port_17-2026_cahier.pdf",
-   "gouvernorat": "Sfax",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-06 12:57"
-  },
   "Vente-0b0d5564d3": {
    "id": "Vente-0b0d5564d3",
    "date_publication": "2026-10-05",
@@ -206,32 +180,6 @@
    "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_AV_OP_Rades-port_N°12-2026.pdf",
    "lien_cahier": "",
    "gouvernorat": "Ben Arous",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-14 11:04"
-  },
-  "Vente-e9aad7fc83": {
-   "id": "Vente-e9aad7fc83",
-   "date_publication": "2026-10-06",
-   "bureau": "Bureau frontalier des douanes de Sousse port",
-   "objet": "Avis de vente aux enchères sous plis fermés N°12/2026 de diverses marchandises.",
-   "date_limite": "2026-10-20",
-   "heure": "17:00",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_Sousse-port_12-2026.pdf",
-   "lien_cahier": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_Sousse-port_12-2026_cahier.pdf",
-   "gouvernorat": "Sousse",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-14 11:04"
-  },
-  "Vente-33de61feb0": {
-   "id": "Vente-33de61feb0",
-   "date_publication": "2026-10-06",
-   "bureau": "Bureau frontalier des douanes de Sfax port",
-   "objet": "Avis de vente aux enchères sous plis fermés N°17/2026 de diverses marchandises.",
-   "date_limite": "2026-10-20",
-   "heure": "",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_AV_OP_sfax-port_17-2026_v2.pdf",
-   "lien_cahier": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-06_AV_OP_sfax-port_17-2026_cahier.pdf",
-   "gouvernorat": "Sfax",
    "source": "Douane tunisienne",
    "lu_le": "2026-10-14 11:04"
   },
@@ -861,10 +809,10 @@
   }
  },
  "lignes_lues": 45,
- "derniere_lecture_reussie": "2026-12-19 16:31",
+ "derniere_lecture_reussie": "2026-12-20 11:42",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-19 16:31",
+  "depuis": "2026-12-20 11:42",
   "raison": ""
  }
 }
