@@ -551,6 +551,11 @@ html[dir="rtl"] .aide-une{right:auto;left:-7px}
 .motif-ligne small{font-size:11px;font-weight:600;opacity:.85;letter-spacing:-.1px}
 .motif-avec-code .a-taper{padding:1px 6px;white-space:nowrap}
 .paie-vendeur{margin:6px 0 0;font-size:13px;font-weight:700}
+.pass-3-etapes{border:1px solid rgba(127,127,127,.35);border-radius:12px;padding:10px 12px;margin:6px 0 14px;font-size:.95em;line-height:1.45;text-align:start}
+.pass-3-etapes ol{margin:6px 0 0;padding-inline-start:1.3em}
+.pass-3-etapes li{margin:3px 0}
+.pass-3-logos{display:flex;gap:6px;margin-top:4px}
+.pass-3-logos img{width:30px;height:30px;border-radius:6px;display:inline-block;background:#fff}
 /*PAIEMENT-COMMUN-FIN*/
 
 /* DESIGN.1 (§ 77, 05/12/2026 : amélioration de voiture.clicvia.com faite sur tous les sites) :
@@ -592,3 +597,9 @@ footer.ds-pied .ds-signature{margin:0 0 8px;min-height:var(--ds-cible)}
 
 /* § 97 (20/12/2026) : crédit photo en bas de l'accueil, discret */
 main .credit-photo{margin:18px 0 0;font-size:11px;line-height:1.4;color:var(--doux,#667);text-align:start;opacity:1}main .credit-photo a{color:inherit}
+/* 20/12/2026 (Ahmed) : avantages compacts, « Déjà inscrit ? » hors de l'inscription */
+.avantages.compacts{list-style:none;padding:0;margin:8px 0 10px}
+.avantages.compacts li{margin:3px 0;line-height:1.45}
+.lien-inscrits{margin:0 0 6px;font-size:13.5px;text-align:end}
+.lien-inscrits a{color:inherit;opacity:.85}
+.paiement-inscrits .paiement-deja{margin:0}

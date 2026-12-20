@@ -1142,31 +1142,23 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
                          for nom, slug, ar in GOUVERNORATS if slug not in ("plusieurs", "national")))
     accepte = L('J\'accepte les <a href="conditions/">conditions de l\'abonnement</a>.', 'أوافق على <a href="conditions/">شروط الاشتراك</a>.')
     hero = f"""{fil("../", "Alertes Pro", "تنبيهات Pro")}
+    <p class="lien-inscrits"><a href="#paiement-ouvrir">🔑 {L("Déjà inscrit ? Payer avec votre code", "مسجّل من قبل؟ ادفع برمزك")}</a></p>
     <h1>{L("Alertes Pro sur Telegram", "تنبيهات Pro على تيليغرام")}</h1>
     <p class="intro">{L("Chaque matin, seulement les nouveaux appels d'offres de VOS métiers et de VOS gouvernorats, directement sur votre téléphone. La consultation du site reste gratuite.",
                         "كل صباح، طلبات العروض الجديدة في اختصاصاتك وولاياتك فقط، مباشرة على هاتفك. تصفح الموقع يبقى مجانيًا.")}</p>"""
     contenu = f"""<section class="offre-pro" id="offre">
-  <p class="ruban">{L("Pas de renouvellement automatique", "لا تجديد آلي")}</p>
   <h2>{L("Abonnement Alertes Pro", "اشتراك تنبيهات Pro")}</h2>
   <p class="prix" id="abo-prix">{prix_abo()}</p>
-  <ul class="avantages masque-si-paiement">
-    <li>{L("Un message chaque matin sur <b>Telegram</b> : seulement les nouveaux appels d'offres de vos métiers et de vos gouvernorats", "رسالة كل صباح على <b>تيليغرام</b>: طلبات العروض الجديدة في اختصاصاتك وولاياتك فقط")}</li>
-    <li>{L("Plusieurs métiers et gouvernorats au choix, ou toute la Tunisie", "عدة اختصاصات وولايات حسب اختيارك، أو كل الولايات")}</li>
-    <li>{L("Pour chaque annonce : date limite et lien vers la fiche officielle HAICOP", "لكل إعلان: آخر أجل ورابط البطاقة الرسمية")}</li>
-    <li>{L("Jamais deux fois le même appel d'offres", "لا يُرسل نفس طلب العروض مرتين")}</li>
-    <li>{L(f"Pas de renouvellement automatique : rappel {rj} jours avant la fin, puis l'alerte s'arrête simplement", f"لا تجديد آلي: تذكير قبل النهاية بـ{ISO(rj)} أيام، ثم يتوقف التنبيه ببساطة")}</li>
-    <li><strong>{L("Sans engagement au-delà d'un an", "دون التزام بعد السنة")}</strong></li>
+  <!-- 20/12/2026 (Ahmed) : avantages COMPACTS (4 lignes courtes), plus de « Pas de renouvellement automatique » ni de petite ligne de paiement ;
+       « Déjà inscrit ? » sorti de l'offre (petit lien en haut + bloc replié après l'inscription) -->
+  <ul class="avantages compacts masque-si-paiement" id="inclus">
+    <li>📩 {L("Chaque matin sur Telegram : les nouveaux appels d'offres pour vous", "كل صباح على تيليغرام: طلبات العروض الجديدة التي تهمّك")}</li>
+    <li>🎯 {L("Vos métiers et gouvernorats, ou toute la Tunisie", "اختصاصاتك وولاياتك، أو كل الولايات")}</li>
+    <li>🔗 {L("Date limite et lien officiel HAICOP", "آخر أجل والرابط الرسمي")}</li>
+    <li>✅ {L("Jamais deux fois le même, sans engagement au-delà d'un an", "لا تكرار، دون التزام بعد السنة")}</li>
   </ul>
-  <p class="petit masque-si-paiement">{L("Paiement après l'inscription, par D17, izi, Flouci ou Wafacash, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
-                      "الدفع بعد التسجيل، عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك الشخصي: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
   {exemples_alertes(vis, jour)}
   <a class="btn-pro" href="#inscription">{L("Je m'inscris", "أسجّل")}</a>
-  <details class="paiement paiement-deja" id="paiement"><summary class="lien-paiement">{L("Déjà inscrit ? Payer avec votre code", "مسجّل من قبل؟ ادفع برمزك")}</summary>
-    {liste_paiements()}
-    {lien_preuve()}
-    <p class="petit">{L("Payez avec pour motif votre code personnel (donné à l’inscription), puis envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
-                        "ادفع مع ذكر رمزك الشخصي (يُعطى عند التسجيل) كسبب للدفع، ثم أرسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
-  </details>
 </section>
 <section class="carte abo" id="inscription" aria-labelledby="abo-titre">
   <h2 id="abo-titre">{L("Inscription", "التسجيل")}</h2>
@@ -1205,7 +1197,6 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
     <input type="text" name="_gotcha" class="abo-piege" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button type="submit" class="btn-pro">{PC("boutonCommande")}</button>
     <p id="abo-status" role="status" aria-live="polite"></p>
-    <p class="petit">{PC("donneesForm")}</p>
   </form>
   <div class="apres-abo" id="apres-abo" hidden>
     <h3>{L("Dernière étape : payez, puis ouvrez Telegram", "الخطوة الأخيرة: ادفع ثم افتح تيليغرام")}</h3>
@@ -1226,8 +1217,16 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
     </ol>
     {bouton_essai_tg(adr['robot'])}
     <p class="petit">{L("Pas Telegram ? Il s'installe en une minute (Google Play, App Store), puis revenez toucher le bouton. En attendant, tous les appels d'offres restent consultables gratuitement sur ce site.", "ليس لديك تيليغرام؟ يُثبَّت في دقيقة (Google Play، App Store)، ثم عد والمس الزر. في الأثناء، كل طلبات العروض متاحة مجانًا في هذا الموقع.")}</p>
-    <p class="petit">{L(f"Une facture vous est adressée. Pas de renouvellement automatique : nous vous prévenons {rj} jours avant la fin.", f"تُرسل إليك فاتورة. لا تجديد آلي: نعلمك قبل النهاية بـ{ISO(rj)} أيام.")}</p>
+    <p class="petit">{L("Une facture vous est adressée.", "تُرسل إليك فاتورة.")}</p>
   </div>
+</section>
+<section class="carte paiement-inscrits">
+  <details class="paiement paiement-deja" id="paiement"><summary class="lien-paiement" id="paiement-lien">{L("Déjà inscrit ? Payer avec votre code", "مسجّل من قبل؟ ادفع برمزك")}</summary>
+    <div id="paiement-ouvrir">{liste_paiements()}</div>
+    {lien_preuve()}
+    <p class="petit">{L("Payez avec pour motif votre code personnel (donné à l’inscription), puis envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
+                        "ادفع مع ذكر رمزك الشخصي (يُعطى عند التسجيل) كسبب للدفع، ثم أرسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
+  </details>
 </section>
 <section class="carte comment-pass" id="comment-pass">
   <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "كيف يعمل؟")}</h2><span class="comment-n">{L("4 étapes", "⁦4⁩ خطوات")}</span></summary>

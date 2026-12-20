@@ -721,8 +721,9 @@ w = await page("abonnement/index.html", "lang=fr");
 d = w.document;
 const mainA = texte(d.querySelector("main"));
 check("abonnement : prix 25 DT / mois ou 199 DT / an affiché tout de suite", /25 DT \/ mois/.test(texte(d.getElementById("abo-prix"))) && /199 DT \/ an/.test(texte(d.getElementById("abo-prix"))));
-check("abonnement : alertes dès réception du paiement, sans engagement au-delà d'un an, pas de renouvellement automatique, rappel 3 jours avant",
-  /dès réception du paiement/.test(mainA) && /Sans engagement au-delà d'un an/.test(mainA) && /Pas de renouvellement automatique/.test(mainA) && /rappel 3 jours avant la fin/.test(mainA));
+// 20/12/2026 (Ahmed) : « Pas de renouvellement automatique » retiré de la page d'inscription (gardé dans les conditions et « À propos »)
+check("abonnement : alertes dès réception du paiement, sans engagement au-delà d'un an, plus de « Pas de renouvellement automatique » ni de ruban sur la page d'inscription",
+  /dès réception du paiement/.test(mainA) && /sans engagement au-delà d'un an/i.test(mainA) && !/Pas de renouvellement automatique/.test(mainA) && !d.querySelector(".ruban"));
 check("abonnement : plus de bloc « la consultation du site reste gratuite » (Ahmed, 16/12/2026)", !/consultation du site reste gratuite/.test(mainA));
 const det = d.getElementById("paiement");
 const paie = texte(det);
@@ -825,10 +826,10 @@ await envoyerAbo();
 // § 87 (14/12/2026) : choix PLIÉS, facultatifs (rien coché = tous) : plus d'erreur « métier », l'étape suivante (conditions) répond
 check("§ 87 : sans métier coché -> pas d'erreur « métier » (= tous), rien n'est envoyé tant que les conditions manquent", envois.length === 0 && d.getElementById("abo-status").className === "err"
   && !/métier/.test(texte(d.getElementById("abo-status"))) && /conditions/.test(texte(d.getElementById("abo-status"))));
-check("§ 87 : nom, téléphone, e-mail = 3 premières cases (entreprise ensuite) ; métiers et gouvernorats dans un <details> FERMÉ ; bouton « Recevoir mon code — rien à payer maintenant »",
+check("§ 87 : nom, téléphone, e-mail = 3 premières cases (entreprise ensuite) ; métiers et gouvernorats dans un <details> FERMÉ ; bouton « Je m'inscris, puis je paie »",
   [...fa.querySelectorAll("input:not([type=hidden]):not([type=checkbox]):not([type=radio]), select, textarea")].slice(0, 4).map(x => x.name).join() === "nom,telephone,email,entreprise"
   && fa.querySelector("details#abo-choix-pli #abo-metiers") && fa.querySelector("details#abo-choix-pli #abo-gouv") && !fa.querySelector("details#abo-choix-pli").open
-  && texte(fa.querySelector("button[type=submit]")).trim() === "Recevoir mon code — rien à payer maintenant");
+  && texte(fa.querySelector("button[type=submit]")).trim() === "Je m'inscris, puis je paie");
 cocher(fa.querySelector('[name="metiers"][value="informatique"]')); cocher(fa.querySelector('[name="metiers"][value="btp-genie-civil"]'));
 await envoyerAbo();
 check("abonnement : conditions non acceptées -> rien n'est envoyé", envois.length === 0 && /conditions/.test(texte(d.getElementById("abo-status"))));
@@ -1304,9 +1305,13 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
 for (const f of ["abonnement/index.html", "ar/abonnement/index.html"]) {
   if (!existsSync(join(root, f))) continue;
   const offre = (lire(f).match(/<section class="offre-pro" id="offre">([\s\S]*?)<\/section>/) || [])[1] || "";
-  const iBtn = offre.indexOf('class="btn-pro" href="#inscription"'), iPaie = offre.indexOf('id="paiement"');
-  check(`${f} : frein 6 — un seul gros bouton dans l'offre (« Je m'inscris ») AVANT le lien de paiement des inscrits, plus de bouton « Paiement » au-dessus`,
-    iBtn > 0 && iPaie > iBtn && (offre.match(/class="btn-pro"/g) || []).length === 1 && /<summary class="lien-paiement">/.test(offre) && !/<summary class="btn-clair">/.test(offre));
+  // 20/12/2026 (Ahmed) : « Déjà inscrit ? Payer avec votre code » SORTI de l'offre et de l'inscription : petit lien en haut + bloc replié après l'inscription
+  const page = lire(f), iIns = page.indexOf('id="inscription"'), iPaie = page.indexOf('id="paiement"');
+  check(`${f} : frein 6 — un seul gros bouton dans l'offre (« Je m'inscris »), « Déjà inscrit ? » hors de l'offre et après l'inscription, petit lien en haut, avantages compacts`,
+    offre.indexOf('class="btn-pro" href="#inscription"') > 0 && (offre.match(/class="btn-pro"/g) || []).length === 1 && !/id="paiement"/.test(offre) && !/<summary class="btn-clair">/.test(offre)
+    && iPaie > iIns && iIns > 0 && /<summary class="lien-paiement"/.test(page) && /class="lien-inscrits"><a href="#paiement-ouvrir">/.test(page)
+    && /id="paiement-ouvrir"/.test(page) && !/data-pc="donneesForm"/.test(page) && !/class="ruban"/.test(page)
+    && ((offre.match(/<ul class="avantages compacts[\s\S]*?<\/ul>/) || [""])[0].match(/<li>/g) || []).length <= 4);
 }
 {
   const css = lire("assets/style.css");
