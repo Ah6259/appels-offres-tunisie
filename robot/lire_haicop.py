@@ -238,7 +238,7 @@ def normaliser(texte):
 
 METIERS = [
     ("Électricité", ["electricit", "electrique", "eclairage", "groupe electrogene", "climatisation", "hta", "isolateur", "transformateur", "cable electrique",
-                     "كهرباء", "كهربائي", "انارة", "تنوير", "مولد", "تكييف", "مكيف"]),
+                     "كهرباء", "كهربائي", "انارة", "تنوير", "مولد", "تكييف", "مكيف", "photovoltaique", "solaire", "شمسي", "electogene"]),
     ("Informatique", ["informatique", "logiciel", "ordinateur", "serveur", "imprimante", "reseau informatique",
                       "numerique", "اعلامي", "حاسوب", "حواسيب", "برمجي", "طابعات", "منظومه معلوماتي",
                       "رقمي", "معدات اعلاميه",
