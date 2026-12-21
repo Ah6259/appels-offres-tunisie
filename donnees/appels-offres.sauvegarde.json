@@ -2189,7 +2189,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104062",
    "source": "HAICOP",
    "lu_le": "2026-10-06 12:57",
-   "metier": "Autres",
+   "metier": "Électricité",
    "gouvernorat": "Tunis"
   },
   "Tender-104061": {
@@ -12874,7 +12874,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104456",
    "source": "HAICOP",
    "lu_le": "2026-10-27 11:23",
-   "metier": "Autres",
+   "metier": "Électricité",
    "gouvernorat": "Ben Arous"
   },
   "Tender-104452": {
@@ -14190,7 +14190,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104514",
    "source": "HAICOP",
    "lu_le": "2026-10-29 12:25",
-   "metier": "Autres",
+   "metier": "Électricité",
    "gouvernorat": "Tunis"
   },
   "Tender-104139": {
@@ -18942,7 +18942,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104665",
    "source": "HAICOP",
    "lu_le": "2026-11-10 14:25",
-   "metier": "Autres",
+   "metier": "Électricité",
    "gouvernorat": "Kasserine"
   },
   "Tender-104663": {
@@ -35319,21 +35319,201 @@
    "lu_le": "2026-12-20 11:42",
    "metier": "BTP / génie civil",
    "gouvernorat": "Ariana"
+  },
+  "Tender-105284": {
+   "numero": "Tender-105284",
+   "objet": "désignation d'un avocat ou une société d'avocat",
+   "descriptif": "",
+   "acheteur": "Hopital Régional Ibn El Jazzar de Kairouan",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KAIROUAN",
+   "regions_lots": [
+    "KAIROUAN"
+   ],
+   "date_publication": "2026-12-21",
+   "date_limite": "2027-01-22",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-22",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105284",
+   "source": "HAICOP",
+   "lu_le": "2026-12-21 13:50",
+   "metier": "Études / conseil",
+   "gouvernorat": "Kairouan"
+  },
+  "Tender-105283": {
+   "numero": "Tender-105283",
+   "objet": "تزويد المستشفى الجهوي الحسين بوزيان بقفصة بمعدات طبية لفائدة قسم تصفية الدم وقسم الجراحة العامة خلال سنة 2027",
+   "descriptif": "تزويد المستشفى الجهوي الحسين بوزيان بقفصة بمعدات طبية لفائدة قسم تصفية الدم وقسم الجراحة العامة خلال سنة 2027",
+   "acheteur": "Hopital Régional Houcine Bouzeiene de Gafsa",
+   "type_commande": "Biens/ Matériel Médical",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "GAFSA",
+   "regions_lots": [
+    "GAFSA"
+   ],
+   "date_publication": "2026-12-21",
+   "date_limite": "2027-01-18",
+   "heure_limite": "10:08",
+   "date_ouverture": "2027-01-18",
+   "cautionnement_provisoire_dt": [
+    1000
+   ],
+   "cautionnement_total_dt": 1000,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105283",
+   "source": "HAICOP",
+   "lu_le": "2026-12-21 13:50",
+   "metier": "Médical",
+   "gouvernorat": "Gafsa"
+  },
+  "Tender-105282": {
+   "numero": "Tender-105282",
+   "objet": "إقتناء أكياس قابلة للتحلل و أغطية بلاستيكية و مظلات لإنتاج الشتلات بالمنابت الغابية",
+   "descriptif": "إقتناء أكياس قابلة للتحلل و أغطية بلاستيكية و مظلات لإنتاج الشتلات بالمنابت الغابية",
+   "acheteur": "Commissariat Régional au Développement Agricole de Gafsa",
+   "type_commande": "Biens/ Fournitures agricoles",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "GAFSA",
+   "regions_lots": [
+    "GAFSA"
+   ],
+   "date_publication": "2026-12-21",
+   "date_limite": "2027-01-04",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-04",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105282",
+   "source": "HAICOP",
+   "lu_le": "2026-12-21 13:50",
+   "metier": "Autres",
+   "gouvernorat": "Gafsa"
+  },
+  "Tender-105271": {
+   "numero": "Tender-105271",
+   "objet": "la nomination d’un cabinet de commissaire aux comptes pour les années 2025-2026-2027",
+   "descriptif": "",
+   "acheteur": "Hôpital Mongi Slim à la Marsa",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-21",
+   "date_limite": "2026-12-22",
+   "heure_limite": "10:29",
+   "date_ouverture": "2027-01-19",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105271",
+   "source": "HAICOP",
+   "lu_le": "2026-12-21 13:50",
+   "metier": "Autres",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105279": {
+   "numero": "Tender-105279",
+   "objet": "أشغال هدم و إعادة بناء اسيجة بمعتمدية الجم و ملولش وبومرداس بولاية المهدية",
+   "descriptif": "",
+   "acheteur": "Commissariat Régionale de l'Education de Mahdia",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [],
+   "date_publication": "2026-12-21",
+   "date_limite": "2027-01-21",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-21",
+   "cautionnement_provisoire_dt": [
+    3000,
+    3000,
+    3000
+   ],
+   "cautionnement_total_dt": 9000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "3",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105279",
+   "source": "HAICOP",
+   "lu_le": "2026-12-21 13:50",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Mahdia"
+  },
+  "Tender-105278": {
+   "numero": "Tender-105278",
+   "objet": "Exécution des travaux d'arrêt technique de visite normale du M/V ELYSSA",
+   "descriptif": "Exécution des travaux d'arrêt technique de visite normale du M/V ELYSSA",
+   "acheteur": "Compagnie Tunisienne de Navigation",
+   "type_commande": "Services/ Maintenance",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-21",
+   "date_limite": "2027-01-21",
+   "heure_limite": "09:30",
+   "date_ouverture": "2027-01-21",
+   "cautionnement_provisoire_dt": [
+    90000
+   ],
+   "cautionnement_total_dt": 90000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105278",
+   "source": "HAICOP",
+   "lu_le": "2026-12-21 13:50",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Tunis"
   }
  },
- "mis_a_jour": "2026-12-20 11:42",
+ "mis_a_jour": "2026-12-21 13:50",
  "dernier_passage": {
-  "date": "2026-12-20 11:42",
+  "date": "2026-12-21 13:50",
   "liste_ok": true,
-  "lus": 1,
+  "lus": 6,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-20 11:42",
+ "derniere_lecture_reussie": "2026-12-21 13:50",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-20 11:42",
+  "depuis": "2026-12-21 13:50",
   "raison": ""
  }
 }
