@@ -669,6 +669,7 @@ DESC_AR = {}      # description arabe propre à une page (chemin -> texte), lue 
 def tete_ds(racine, v, police="figtree-latin"):
     return (f'<!-- clicvia-ds (§ 91) : design system commun de tous les sites Clicvia, police hébergée dans le site -->\n'
             f'<link rel="preload" href="{racine}assets/clicvia-ds/fonts/{police}.woff2" as="font" type="font/woff2" crossorigin>\n'
+            f'<script defer src="{racine}assets/clicvia-ds/theme.js?v={v}"></script>'   # § 100 : chargé en différé, donc placé avant
             f'<link rel="stylesheet" href="{racine}assets/clicvia-ds/clicvia-ds.css?v={v}">')
 
 

@@ -429,7 +429,7 @@ try {
   const ld = JSON.parse(lire("index.html").match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   check("accueil : FAQ JSON-LD valide", ld["@type"] === "FAQPage" && ld.mainEntity.length >= 3);
 } catch (e) { check("accueil : FAQ JSON-LD valide", false); }
-check("accueil : seulement 7 balises <script> dont GoatCounter, son.js, avis.js et 2 données Google (aucun script venu des données)", (lire("index.html").match(/<script/g) || []).length === 7);
+check("accueil : seulement 8 balises <script> dont GoatCounter, son.js, avis.js, theme.js (§ 100) et 2 données Google (aucun script venu des données)", (lire("index.html").match(/<script/g) || []).length === 8);
 // 21/11/2026 (Google + IA) : données Google du site avec son éditeur Clicvia (signal de confiance)
 try {
   const lds = [...lire("index.html").matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
