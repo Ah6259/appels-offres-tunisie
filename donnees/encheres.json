@@ -14,32 +14,6 @@
    "source": "Douane tunisienne",
    "lu_le": "2026-10-05 01:36"
   },
-  "Vente-ea5ad6db42": {
-   "id": "Vente-ea5ad6db42",
-   "date_publication": "2026-10-08",
-   "bureau": "Bureau frontalier des douanes de Sfax port",
-   "objet": "Avis de vente aux enchères sous plis fermés N°18/2026 de diverses marchandises.",
-   "date_limite": "2026-10-23",
-   "heure": "",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-08_AV_OP_sfax-port_18-2026.pdf",
-   "lien_cahier": "",
-   "gouvernorat": "Sfax",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-09 10:47"
-  },
-  "Vente-a64b8a33e1": {
-   "id": "Vente-a64b8a33e1",
-   "date_publication": "2026-10-09",
-   "bureau": "Bureau frontalier des douanes de Sakiet Sidi Youssef",
-   "objet": "Avis de vente aux enchères sous plis fermés N°05/2026 de diverses marchandises.",
-   "date_limite": "2026-10-23",
-   "heure": "13:00",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-09_AV_OP_SSY_N°05-2026.pdf",
-   "lien_cahier": "",
-   "gouvernorat": "Le Kef",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-09 12:47"
-  },
   "Vente-0531e42f78": {
    "id": "Vente-0531e42f78",
    "date_publication": "2026-10-09",
@@ -717,11 +691,11 @@
    "lu_le": "2026-12-22 13:35"
   }
  },
- "lignes_lues": 46,
- "derniere_lecture_reussie": "2026-12-22 13:35",
+ "lignes_lues": 47,
+ "derniere_lecture_reussie": "2026-12-23 13:09",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-22 13:35",
+  "depuis": "2026-12-23 13:09",
   "raison": ""
  }
 }
