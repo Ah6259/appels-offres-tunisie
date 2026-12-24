@@ -1046,7 +1046,7 @@ def encadre_abo(texte_fr, texte_ar, adresse, clic, racine="../../"):
     prix = L(f"Alertes Pro sur Telegram\u00a0: {ABO['prix_mois']}\u00a0DT\u00a0/\u00a0mois ou {ABO['prix_an']}\u00a0DT\u00a0/\u00a0an.",
              f"تنبيهات Pro على تيليغرام: {ISO(ABO['prix_mois'])}\u00a0دينار\u00a0/\u00a0شهر أو {ISO(ABO['prix_an'])}\u00a0دينار\u00a0/\u00a0سنة.")
     return (f'<!--encadre-abo--><section class="carte encadre-abo" id="encadre-abo">'
-            f'<p class="encadre-texte">🔔 {L(texte_fr, texte_ar)}</p>'
+            f'<p class="encadre-texte"><span class="cloche-vibre" aria-hidden="true">🔔</span> {L(texte_fr, texte_ar)}</p>'
             f'<a class="btn-pro" id="encadre-btn" href="{racine}{E(adresse)}" data-clic="{clic}">{L("Recevoir ces alertes", "تلقَّ هذه التنبيهات")}</a>'
             f'<p class="encadre-prix">{prix}</p></section><!--/encadre-abo-->')
 

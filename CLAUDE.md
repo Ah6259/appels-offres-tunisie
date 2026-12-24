@@ -353,3 +353,4 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 - Réparé : 871c6fac (parId) + c66c3075 (chute durable Douane acceptée après 2 jours, § 51). Relance 50501609812 encore ROUGE :
   même défaut sur la page Ventes aux enchères (test_site.mjs, vente expirée cherchée par getElementById, null hors de la page
   affichée) et sur l'étiquette J-7 ; réparé avec parId comme les autres. Règle : dans les tests, une carte se cherche par parId.
+- **24/12/2026 — cloche d'alerte (§ 19, Ahmed : « la cloche de l'alerte doit bouger, dans tous les sites »)** : la cloche secoue EN CONTINU (`cloche-secoue`, 2,6 s, sans fin ; immobile seulement avec « réduire les animations ») ; test qui bloque dans tools/test_site.mjs.
