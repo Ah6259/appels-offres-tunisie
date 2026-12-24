@@ -36767,21 +36767,544 @@
    "lu_le": "2026-12-23 13:09",
    "metier": "Médical",
    "gouvernorat": "Tunis"
+  },
+  "Tender-105346": {
+   "numero": "Tender-105346",
+   "objet": "اقتناء مستلزمات طبية لفائدة قسم القلب بمستشفى الحبيب بورقيبة بمدنين",
+   "descriptif": "",
+   "acheteur": "Hôpital Régional Habib Bourguiba de Medenine",
+   "type_commande": "Biens/ Produits pharmaceutiques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "MEDNINE"
+   ],
+   "date_publication": "2026-12-24",
+   "date_limite": "2027-01-25",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-25",
+   "cautionnement_provisoire_dt": [
+    1000,
+    500
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105346",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "Médical",
+   "gouvernorat": "Médenine"
+  },
+  "Tender-105310": {
+   "numero": "Tender-105310",
+   "objet": "Fourniture d'un moteur 500 KW- 690V pour aspiration des fumées des fours électriques de l'aciérie",
+   "descriptif": "Fourniture d'un moteur 500 KW- 690V",
+   "acheteur": "Société Tunisinne de Sidérurgie El Fouladh",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BIZERTE",
+   "regions_lots": [
+    "BIZERTE"
+   ],
+   "date_publication": "2026-12-24",
+   "date_limite": "2027-02-04",
+   "heure_limite": "11:00",
+   "date_ouverture": "2027-02-04",
+   "cautionnement_provisoire_dt": [
+    2000
+   ],
+   "cautionnement_total_dt": 2000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105310",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "Électricité",
+   "gouvernorat": "Bizerte"
+  },
+  "Tender-105344": {
+   "numero": "Tender-105344",
+   "objet": "طلب عروض خاص بتزويد المركز بالمواد الغذائية العامة لسنة 2027",
+   "descriptif": "",
+   "acheteur": "CENTRE NATIONAL DE FORMATION ET DE PERFECTIONNEMENT",
+   "type_commande": "Biens/ Nourriture",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-24",
+   "date_limite": "2027-01-22",
+   "heure_limite": "12:00",
+   "date_ouverture": "2027-01-22",
+   "cautionnement_provisoire_dt": [
+    700,
+    320,
+    320,
+    250,
+    300,
+    80
+   ],
+   "cautionnement_total_dt": 1970,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "6",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105344",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "Alimentation",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105345": {
+   "numero": "Tender-105345",
+   "objet": "صيانة فساقي عمومية بمعتمديتي بني خداش و سيدي مخلوف",
+   "descriptif": "",
+   "acheteur": "Commissariat Régional au Développement Agricole de Medenine",
+   "type_commande": "Travaux/ Ascenseur",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MEDNINE",
+   "regions_lots": [
+    "MEDNINE"
+   ],
+   "date_publication": "2026-12-24",
+   "date_limite": "2027-01-08",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-08",
+   "cautionnement_provisoire_dt": [
+    2000
+   ],
+   "cautionnement_total_dt": 2000,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105345",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Médenine"
+  },
+  "Tender-105343": {
+   "numero": "Tender-105343",
+   "objet": "acquisition MINI CHARGEUSE",
+   "descriptif": "",
+   "acheteur": "Municipalité Zarmdin",
+   "type_commande": "Biens/ Equipements hydromécaniques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MONASTIR",
+   "regions_lots": [
+    "MONASTIR"
+   ],
+   "date_publication": "2026-12-24",
+   "date_limite": "2027-01-12",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-12",
+   "cautionnement_provisoire_dt": [
+    1200
+   ],
+   "cautionnement_total_dt": 1200,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105343",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "Monastir"
+  },
+  "Tender-105342": {
+   "numero": "Tender-105342",
+   "objet": "Acquisition de 03 voitures et 02 camions",
+   "descriptif": "Acquisition de 05 véhicules (02 voitures de service + une voiture utilitaire +02 camionnettes)",
+   "acheteur": "Société Régionale de Transport Gouvernorat de Bizerte",
+   "type_commande": "Biens/ Matériels roulants",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "BIZERTE"
+   ],
+   "date_publication": "2026-12-24",
+   "date_limite": "2027-01-26",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-26",
+   "cautionnement_provisoire_dt": [
+    1700,
+    1500,
+    3000
+   ],
+   "cautionnement_total_dt": 6200,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "3",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105342",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "Bizerte"
+  },
+  "Tender-105341": {
+   "numero": "Tender-105341",
+   "objet": "Entretien des differents batiments administratifs – PROGRAMME 2026.",
+   "descriptif": "TRAVAUX D'ENTRETIEN",
+   "acheteur": "municipalité jerba houmt souk",
+   "type_commande": "Travaux/ Fondation Spéciale",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MEDNINE",
+   "regions_lots": [
+    "MEDNINE"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-27",
+   "heure_limite": "11:00",
+   "date_ouverture": "2027-01-27",
+   "cautionnement_provisoire_dt": [
+    4000
+   ],
+   "cautionnement_total_dt": 4000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Peinture et vitrerie",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105341",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105340": {
+   "numero": "Tender-105340",
+   "objet": "Travaux d’aménagement des carrefours dans la Commune de Djerba Houmt Souk –programme 2025",
+   "descriptif": "اعلان طلب عروض للمرة الثالثة",
+   "acheteur": "municipalité jerba houmt souk",
+   "type_commande": "Travaux/ Travaux de Rehabilitation",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MEDNINE",
+   "regions_lots": [
+    "MEDNINE"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-27",
+   "heure_limite": "11:00",
+   "date_ouverture": "2027-01-27",
+   "cautionnement_provisoire_dt": [
+    2200
+   ],
+   "cautionnement_total_dt": 2200,
+   "specialite": "Les voiries et réseaux divers (VRD)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105340",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105338": {
+   "numero": "Tender-105338",
+   "objet": "Travaux de réhabilitation des périmètres irrigués Maidher Nord, Zguidène et Soughass",
+   "descriptif": "Travaux de réhabilitation des périmètres irrigués Maidher Nord, Soughass et Zguidène (Pose de conduites et travaux de génie civil)",
+   "acheteur": "Commissariat Regional au Developpement Agricole de Zaghouan",
+   "type_commande": "Travaux/ Travaux de Rehabilitation",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-26",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-26",
+   "cautionnement_provisoire_dt": [
+    7000,
+    7000,
+    5000
+   ],
+   "cautionnement_total_dt": 19000,
+   "specialite": "Les voiries et réseaux divers (VRD)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "2",
+   "nombre_lots": "3",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105338",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Zaghouan"
+  },
+  "Tender-105337": {
+   "numero": "Tender-105337",
+   "objet": "Matériel informatique",
+   "descriptif": "",
+   "acheteur": "Centre de Traumatologie et des Grands Brûlés de Ben Arous",
+   "type_commande": "Biens/ Matériels informatiques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-27",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-27",
+   "cautionnement_provisoire_dt": [
+    500,
+    50
+   ],
+   "cautionnement_total_dt": 550,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105337",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:17",
+   "metier": "Informatique",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105339": {
+   "numero": "Tender-105339",
+   "objet": "إقتناء تجهيزات رقمية",
+   "descriptif": "ACQUISITION DES ÉQUIPEMENTS AUDIOVISUEL POUR SALLE DE RÉUNION",
+   "acheteur": "Office National de la Protection Civile",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-02-05",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-02-05",
+   "cautionnement_provisoire_dt": [
+    1000,
+    5000
+   ],
+   "cautionnement_total_dt": 6000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105339",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "Informatique",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105336": {
+   "numero": "Tender-105336",
+   "objet": "Choix d'une agence de communication pour élaborer et mettre en œuvre une stratégie de communication globale",
+   "descriptif": "",
+   "acheteur": "Agence de Promotion de l’Industrie et de l'Innovation",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-22",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-22",
+   "cautionnement_provisoire_dt": [
+    1500
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105336",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "Autres",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105335": {
+   "numero": "Tender-105335",
+   "objet": "réalisation des travaux d'entretien de réhabilitation et d'extension du réseau d'assainissement des uséés de la commune de jbel oust",
+   "descriptif": "projet de realisation des travaux d'entretien de rehabilitation et d'extention du reseau d'assainissement des eaux usees a la commune de Jbel Oust",
+   "acheteur": "Municipalité Jebel Elwost",
+   "type_commande": "Travaux/ Fondation Spéciale",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ZAGOUANE",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-26",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-26",
+   "cautionnement_provisoire_dt": [
+    3000000
+   ],
+   "cautionnement_total_dt": 3000000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105335",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105334": {
+   "numero": "Tender-105334",
+   "objet": "التزود بخضر وغلال",
+   "descriptif": "",
+   "acheteur": "Institut National de Nutrition et des Technologies Alimentaires",
+   "type_commande": "Biens/ Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-15",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-15",
+   "cautionnement_provisoire_dt": [
+    700
+   ],
+   "cautionnement_total_dt": 700,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105334",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "Alimentation",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105330": {
+   "numero": "Tender-105330",
+   "objet": "l’acquisition d’une tractopelle au titre de l’année 2026 au profit de la sotumag",
+   "descriptif": "Acquisition d'une tractopelle",
+   "acheteur": "Société Tunisienne des Marchés de Gros",
+   "type_commande": "Biens/ Matériaux de chantier",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEN AROUS",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-02-12",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-02-12",
+   "cautionnement_provisoire_dt": [
+    2000
+   ],
+   "cautionnement_total_dt": 2000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105330",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "Transport / véhicules",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105332": {
+   "numero": "Tender-105332",
+   "objet": "PROJET DE REAMENEGEMENT ET D'EXTENTION DU PALAIS MUNICIPAL",
+   "descriptif": "PROJET DE REAMENEGEMENT ET D'EXTENTIONDU PALAIS MUNICIPAL",
+   "acheteur": "Municipalité Jebel Elwost",
+   "type_commande": "Travaux/ Fondation Spéciale",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ZAGOUANE",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-25",
+   "heure_limite": "10:10",
+   "date_ouverture": "2027-01-25",
+   "cautionnement_provisoire_dt": [
+    8000000
+   ],
+   "cautionnement_total_dt": 8000000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "1",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105332",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105331": {
+   "numero": "Tender-105331",
+   "objet": "Sélectionner un bureau d'études ou un cabinet d'expertise comptable pour lui confier les missions suivantes: 1. Inventaire physique, numérotation et rapprochement 2. Assainissement des comptes et rapprochements",
+   "descriptif": "",
+   "acheteur": "Société Nationale du Transport Inter Urbain",
+   "type_commande": "Services/ Services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-23",
+   "date_limite": "2027-01-25",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-25",
+   "cautionnement_provisoire_dt": [
+    800,
+    700
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105331",
+   "source": "HAICOP",
+   "lu_le": "2026-12-24 13:18",
+   "metier": "Études / conseil",
+   "gouvernorat": "Tunis"
   }
  },
- "mis_a_jour": "2026-12-23 13:09",
+ "mis_a_jour": "2026-12-24 13:18",
  "dernier_passage": {
-  "date": "2026-12-23 13:09",
+  "date": "2026-12-24 13:18",
   "liste_ok": true,
-  "lus": 13,
+  "lus": 17,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-23 13:09",
+ "derniere_lecture_reussie": "2026-12-24 13:18",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-23 13:09",
+  "depuis": "2026-12-24 13:18",
   "raison": ""
  }
 }
