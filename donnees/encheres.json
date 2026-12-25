@@ -663,13 +663,52 @@
    "gouvernorat": "Sousse",
    "source": "Douane tunisienne",
    "lu_le": "2026-12-22 13:35"
+  },
+  "Vente-afedd44b6b": {
+   "id": "Vente-afedd44b6b",
+   "date_publication": "",
+   "bureau": "Bureau régional des douanes de Gabes",
+   "objet": "Avis de vente par soumissions fermées n° 17 / 2026 au plus offrant pour 02 lots contenant des marchandises diverses et des véhicules aptes à la circulation",
+   "date_limite": "2027-01-08",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-24_AV_OP_BR_GABES_N°17-2026-1.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Gabès",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-25 13:03"
+  },
+  "Vente-a2cf63e399": {
+   "id": "Vente-a2cf63e399",
+   "date_publication": "",
+   "bureau": "Bureau régional des douanes de Gafsa",
+   "objet": "Avis de vente par soumissions fermées n° 09 / 2026 portant sur une quantité de marchandises diverses.",
+   "date_limite": "2027-01-07",
+   "heure": "17:00",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-24_AV_OP_BR_GAFSA_N°09-2026-1.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Gafsa",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-25 13:03"
+  },
+  "Vente-8a73bc30e9": {
+   "id": "Vente-8a73bc30e9",
+   "date_publication": "",
+   "bureau": "Bureau frontalier de Rades",
+   "objet": "Avis de vente par soumissions fermées n° 19/2026, le Receveur des Douanes au bureau frontalier des opérations commerciales de Radès Port informe le public et les personnes habilitées à participer que seize (16) lots sont mis en vente par soumissions fermées.",
+   "date_limite": "2027-01-06",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-23_AV_OP_BF_RADES_N°19-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Ben Arous",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-25 13:03"
   }
  },
- "lignes_lues": 47,
- "derniere_lecture_reussie": "2026-12-24 13:18",
+ "lignes_lues": 49,
+ "derniere_lecture_reussie": "2026-12-25 13:03",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-24 13:18",
+  "depuis": "2026-12-25 13:03",
   "raison": ""
  }
 }
