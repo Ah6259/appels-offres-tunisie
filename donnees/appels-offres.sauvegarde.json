@@ -37765,21 +37765,241 @@
    "lu_le": "2026-12-25 13:03",
    "metier": "Nettoyage / gardiennage",
    "gouvernorat": "Jendouba"
+  },
+  "Tender-105372": {
+   "numero": "Tender-105372",
+   "objet": "التزود بمستلزمات اعلامية",
+   "descriptif": "",
+   "acheteur": "Institut National de Nutrition et des Technologies Alimentaires",
+   "type_commande": "Biens/ Consommables informatiques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [],
+   "date_publication": "2026-12-26",
+   "date_limite": "2027-01-21",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-21",
+   "cautionnement_provisoire_dt": [
+    200,
+    10
+   ],
+   "cautionnement_total_dt": 210,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105372",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:33",
+   "metier": "Informatique",
+   "gouvernorat": "National / non précisé"
+  },
+  "Tender-105371": {
+   "numero": "Tender-105371",
+   "objet": "Acquisition des photocopieures au profit des écoles primaires ét préparatoires et lycées",
+   "descriptif": "Acquisition des photocopieures au profit des écoles primaires ét préparatoires et lycées",
+   "acheteur": "Ministère de l’éducation",
+   "type_commande": "Biens/ Matériels de reprographie",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "SOUSSE",
+    "TATAOUINE",
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-25",
+   "date_limite": "2027-01-29",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-29",
+   "cautionnement_provisoire_dt": [
+    77000,
+    48000,
+    38500,
+    1500,
+    750,
+    4000,
+    649,
+    1000
+   ],
+   "cautionnement_total_dt": 171399,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "8",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105371",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:33",
+   "metier": "Autres",
+   "gouvernorat": "Plusieurs gouvernorats"
+  },
+  "Tender-105370": {
+   "numero": "Tender-105370",
+   "objet": "Aménagement et extension de l 'abattoir municipal d’el jem et de la station de prétraitement des rejets hydriques",
+   "descriptif": "",
+   "acheteur": "Municipalité El Djem",
+   "type_commande": "Travaux/ Génie Civil",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MAHDIA",
+   "regions_lots": [
+    "MAHDIA"
+   ],
+   "date_publication": "2026-12-25",
+   "date_limite": "2027-02-09",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-02-09",
+   "cautionnement_provisoire_dt": [
+    25000
+   ],
+   "cautionnement_total_dt": 25000,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "3",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105370",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Mahdia"
+  },
+  "Tender-105369": {
+   "numero": "Tender-105369",
+   "objet": "AO 106/2026 TRAVAUX DE REHABILITATION DU QUARTIER DRAA BEN JOUDER A FAHS GOUVERNORAT DE ZAGHOUAN",
+   "descriptif": "",
+   "acheteur": "Agence de Réhabilitation et de Rénovation Urbaine",
+   "type_commande": "Travaux/ VRD",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ZAGOUANE",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-25",
+   "date_limite": "2027-01-27",
+   "heure_limite": "12:00",
+   "date_ouverture": "2027-01-27",
+   "cautionnement_provisoire_dt": [
+    17000
+   ],
+   "cautionnement_total_dt": 17000,
+   "specialite": "Routes (R)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "2",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105369",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Zaghouan"
+  },
+  "Tender-105368": {
+   "numero": "Tender-105368",
+   "objet": "AO 105 /2026 TRAVAUX D’ECLAIRAGE PUBLIC AUX QUARTIERS AUX QUARTIERS JNEN ROUMEN ET BOUHAYRA, RELEVANT DE LA COMMUNE DE KESRA, 09 AVRIL, RELEVANT DE LA COMMUNE DE SIDI BOUROUIS, ET ABOU EL KASSEM CHEBBI, RELEVANT DE LA COMMUNE DE BARGOU, GOUVERNORAT DE SILIANAEN DEUX LOTS",
+   "descriptif": "",
+   "acheteur": "Agence de Réhabilitation et de Rénovation Urbaine",
+   "type_commande": "Travaux/ Electricité",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "SILIANA"
+   ],
+   "date_publication": "2026-12-25",
+   "date_limite": "2027-01-27",
+   "heure_limite": "12:00",
+   "date_ouverture": "2027-01-27",
+   "cautionnement_provisoire_dt": [
+    850,
+    450
+   ],
+   "cautionnement_total_dt": 1300,
+   "specialite": "Routes (R)",
+   "categorie": "Eclairage public",
+   "niveau_specialite": "4",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105368",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:34",
+   "metier": "Électricité",
+   "gouvernorat": "Siliana"
+  },
+  "Tender-105367": {
+   "numero": "Tender-105367",
+   "objet": "Projet d'entretien de l'école préparatoire Avenue de l'Indépendance à Zaghouan 3ème tranche",
+   "descriptif": "",
+   "acheteur": "Commissariat régional de l'éducation de Zaghouan",
+   "type_commande": "Travaux/ Travaux de Rehabilitation",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "ZAGOUANE",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-25",
+   "date_limite": "2027-01-22",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-22",
+   "cautionnement_provisoire_dt": [
+    12000
+   ],
+   "cautionnement_total_dt": 12000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105367",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Zaghouan"
+  },
+  "Tender-105366": {
+   "numero": "Tender-105366",
+   "objet": "Programme d'entretien des écoles primaires du gouvernorat de Zaghouan",
+   "descriptif": "",
+   "acheteur": "Commissariat régional de l'éducation de Zaghouan",
+   "type_commande": "Travaux/ Travaux de Rehabilitation",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "ZAGOUANE"
+   ],
+   "date_publication": "2026-12-25",
+   "date_limite": "2027-01-06",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-06",
+   "cautionnement_provisoire_dt": [
+    15000,
+    16500
+   ],
+   "cautionnement_total_dt": 31500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105366",
+   "source": "HAICOP",
+   "lu_le": "2026-12-26 12:34",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Zaghouan"
   }
  },
- "mis_a_jour": "2026-12-25 13:03",
+ "mis_a_jour": "2026-12-26 12:34",
  "dernier_passage": {
-  "date": "2026-12-25 13:03",
+  "date": "2026-12-26 12:34",
   "liste_ok": true,
-  "lus": 15,
+  "lus": 7,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-25 13:03",
+ "derniere_lecture_reussie": "2026-12-26 12:34",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-25 13:03",
+  "depuis": "2026-12-26 12:34",
   "raison": ""
  }
 }
