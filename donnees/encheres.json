@@ -14,19 +14,6 @@
    "source": "Douane tunisienne",
    "lu_le": "2026-10-14 11:04"
   },
-  "Vente-36d2bc5d33": {
-   "id": "Vente-36d2bc5d33",
-   "date_publication": "2026-10-13",
-   "bureau": "Bureau frontalier des douanes de Tozeur",
-   "objet": "Avis de vente aux enchères sous plis fermés N°10/2026 de diverses marchandises.",
-   "date_limite": "2026-10-28",
-   "heure": "",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-13_AV_OP_Touzer_N°10-2026.pdf",
-   "lien_cahier": "",
-   "gouvernorat": "Tozeur",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-14 11:04"
-  },
   "Vente-c9f0e3b33d": {
    "id": "Vente-c9f0e3b33d",
    "date_publication": "2026-10-16",
@@ -676,13 +663,39 @@
    "gouvernorat": "Ben Arous",
    "source": "Douane tunisienne",
    "lu_le": "2026-12-25 13:03"
+  },
+  "Vente-0913843dd1": {
+   "id": "Vente-0913843dd1",
+   "date_publication": "",
+   "bureau": "Bureau régional des douanes de Monastir",
+   "objet": "Avis de vente sous pli fermé n° 2026/21 au plus offrant portant sur un lot de vêtements confectionnés, répartis en trois (03) lots et entreposés au dépôt de saisie douanier situé route de Khniss à Monastir.",
+   "date_limite": "2027-01-12",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-28_AV_OP_BR_MONASTIR_N°21-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Monastir",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-28 15:03"
+  },
+  "Vente-959e711d92": {
+   "id": "Vente-959e711d92",
+   "date_publication": "",
+   "bureau": "Bureau régional des douanes de Monastir",
+   "objet": "Avis de vente sous pli fermé n° 2026/20 au plus offrant portant sur un lot de matériels et d’articles ménagers entreposés au dépôt de saisie douanier, situé route de Khniss à Monastir.",
+   "date_limite": "2027-01-12",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-28_AV_OP_BR_MONASTIR_N°20-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Monastir",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-28 15:03"
   }
  },
- "lignes_lues": 49,
- "derniere_lecture_reussie": "2026-12-27 12:41",
+ "lignes_lues": 51,
+ "derniere_lecture_reussie": "2026-12-28 15:03",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-27 12:41",
+  "depuis": "2026-12-28 15:03",
   "raison": ""
  }
 }

@@ -9732,7 +9732,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104346",
    "source": "HAICOP",
    "lu_le": "2026-10-21 11:01",
-   "metier": "Autres",
+   "metier": "Alimentation",
    "gouvernorat": "Sfax"
   },
   "Tender-104345": {
@@ -12001,7 +12001,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104437",
    "source": "HAICOP",
    "lu_le": "2026-10-26 11:56",
-   "metier": "Autres",
+   "metier": "Alimentation",
    "gouvernorat": "Ben Arous"
   },
   "Tender-104438": {
@@ -21193,7 +21193,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104752",
    "source": "HAICOP",
    "lu_le": "2026-11-13 13:58",
-   "metier": "Autres",
+   "metier": "Alimentation",
    "gouvernorat": "Sfax"
   },
   "Tender-104751": {
@@ -31485,7 +31485,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105147",
    "source": "HAICOP",
    "lu_le": "2026-12-09 19:47",
-   "metier": "Autres",
+   "metier": "Alimentation",
    "gouvernorat": "Tunis"
   },
   "Tender-105144": {
@@ -33373,7 +33373,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105205",
    "source": "HAICOP",
    "lu_le": "2026-12-14 23:15",
-   "metier": "Autres",
+   "metier": "Alimentation",
    "gouvernorat": "Sousse"
   },
   "Tender-105204": {
@@ -35649,7 +35649,7 @@
    "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105311",
    "source": "HAICOP",
    "lu_le": "2026-12-22 13:32",
-   "metier": "Autres",
+   "metier": "Alimentation",
    "gouvernorat": "Tunis"
   },
   "Tender-105305": {
@@ -37985,21 +37985,428 @@
    "lu_le": "2026-12-26 12:34",
    "metier": "BTP / génie civil",
    "gouvernorat": "Zaghouan"
+  },
+  "Tender-105392": {
+   "numero": "Tender-105392",
+   "objet": "اختيار عدد 02 محامين مباشرين أو شركة مهنية للمحاماة، من بين المرسّمين بجدول المحامين لسنوات 2027-2028-2029، لنيابة ولاية تونس والقيام بجميع الإجراءات القانونية في حقها والدفاع عنها لدى المحاكم وسائر الهيئات القضائية والتحكيمية والتعديلية وفق ما تقتضيه الأحكام التشريعية الجاري بها العمل.",
+   "descriptif": "",
+   "acheteur": "Gouvernorat de Tunis",
+   "type_commande": "Services/ Services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "TUNIS",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-28",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-28",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105392",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Études / conseil",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105391": {
+   "numero": "Tender-105391",
+   "objet": "Acquisition de voiture de commandement, des voitures électriques, des voitures de service et des voitures d’intervention",
+   "descriptif": "",
+   "acheteur": "Office National de la Protection Civile",
+   "type_commande": "Biens/ Autres Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-02-11",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-02-11",
+   "cautionnement_provisoire_dt": [
+    3500,
+    1100,
+    2800,
+    3600
+   ],
+   "cautionnement_total_dt": 11000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "4",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105391",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Électricité",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105390": {
+   "numero": "Tender-105390",
+   "objet": "Acquisition d'azurant optique",
+   "descriptif": "",
+   "acheteur": "Société Nationale de la Cellulose et du Papier Alfa",
+   "type_commande": "Biens/ Fournitures",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "KASSERINE",
+   "regions_lots": [
+    "KASSERINE"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-28",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-28",
+   "cautionnement_provisoire_dt": [
+    9500
+   ],
+   "cautionnement_total_dt": 9500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105390",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Autres",
+   "gouvernorat": "Kasserine"
+  },
+  "Tender-105384": {
+   "numero": "Tender-105384",
+   "objet": "Acquisition des Tenues de Travail par bons d’achat",
+   "descriptif": "",
+   "acheteur": "Caisse Nationale de la Sécurité Sociale",
+   "type_commande": "Biens/ Habillement",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "TUNIS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-02-02",
+   "heure_limite": "12:00",
+   "date_ouverture": "2027-02-02",
+   "cautionnement_provisoire_dt": [
+    6150,
+    6400,
+    3400,
+    4200,
+    2300,
+    2100
+   ],
+   "cautionnement_total_dt": 24550,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "6",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105384",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Habillement",
+   "gouvernorat": "Tunis"
+  },
+  "Tender-105379": {
+   "numero": "Tender-105379",
+   "objet": "FOURNITURE, INSTALLATION ET MISE EN SERVICE D’ÉQUIPEMENTS MÉDICAUX POUR LE SERVICE CHIRURGIE CARDIO VASCULAIRE",
+   "descriptif": "",
+   "acheteur": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+   "type_commande": "Biens/ Matériel Médical",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "ARIANA"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-20",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-01-20",
+   "cautionnement_provisoire_dt": [
+    260,
+    50,
+    40,
+    260,
+    15,
+    70,
+    20
+   ],
+   "cautionnement_total_dt": 715,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "7",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105379",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Médical",
+   "gouvernorat": "Ariana"
+  },
+  "Tender-105382": {
+   "numero": "Tender-105382",
+   "objet": "Curage et entretien de reseaux des eaux pluviale",
+   "descriptif": "",
+   "acheteur": "Municipalité Fouchana",
+   "type_commande": "Travaux/ Ouvrages hydrauliques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEN AROUS",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-28",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-28",
+   "cautionnement_provisoire_dt": [
+    1500
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105382",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105381": {
+   "numero": "Tender-105381",
+   "objet": "TRAVAUX DE REAMENAGEMENT ET ELARGISSEMENT DE LA BRIGADE DE PROTECTION CIVILE DE GAAFOUR.",
+   "descriptif": "",
+   "acheteur": "Office National de la Protection Civile",
+   "type_commande": "Travaux/ Ascenseur",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "SILIANA",
+   "regions_lots": [
+    "SILIANA"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-02-02",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-02-02",
+   "cautionnement_provisoire_dt": [
+    9997
+   ],
+   "cautionnement_total_dt": 9997,
+   "specialite": "Bâtiments (B)",
+   "categorie": "Entreprise générale",
+   "niveau_specialite": "2",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105381",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "BTP / génie civil",
+   "gouvernorat": "Siliana"
+  },
+  "Tender-105380": {
+   "numero": "Tender-105380",
+   "objet": "ACQUISITION D'UNE NIVELEUSE",
+   "descriptif": "",
+   "acheteur": "Municipalité Fouchana",
+   "type_commande": "Biens/ Matériels roulants",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEN AROUS",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-02-01",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-02-01",
+   "cautionnement_provisoire_dt": [
+    4000
+   ],
+   "cautionnement_total_dt": 4000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105380",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Autres",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105378": {
+   "numero": "Tender-105378",
+   "objet": "رفع المياه المستعملة و تأمين عمليات تسريح المجاري لسنة 2027",
+   "descriptif": "",
+   "acheteur": "PRISON OUDHNA",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEN AROUS",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-28",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-28",
+   "cautionnement_provisoire_dt": [
+    1500
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105378",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:02",
+   "metier": "Assurances",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105363": {
+   "numero": "Tender-105363",
+   "objet": "تزويد سجن أوذنة بالمواد الغذائية لسنة 2027",
+   "descriptif": "تزويد سجن أوذنة بالمواد الغذائية لسنة 2027",
+   "acheteur": "PRISON OUDHNA",
+   "type_commande": "Biens/ Nourriture",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-11",
+   "heure_limite": "11:00",
+   "date_ouverture": "2027-01-11",
+   "cautionnement_provisoire_dt": [
+    1000,
+    500
+   ],
+   "cautionnement_total_dt": 1500,
+   "specialite": "Autres",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "2",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105363",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:03",
+   "metier": "Alimentation",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105375": {
+   "numero": "Tender-105375",
+   "objet": "اقتناء مستلزمات طبية لفائدة مختلف الأقسام الاستشفائية بالمستشفى الجامعي فرحات حشاد سوسة تبعا لفصول غير مثمرة وفصول جديدة بآجال مختصرة",
+   "descriptif": "",
+   "acheteur": "Hôpital Universitaire Farhat Hached Sousse",
+   "type_commande": "Biens/ Produits pharmaceutiques",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "",
+   "regions_lots": [
+    "SOUSSE"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-09",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-09",
+   "cautionnement_provisoire_dt": [
+    1300,
+    1800,
+    600
+   ],
+   "cautionnement_total_dt": 3700,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "3",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105375",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:03",
+   "metier": "Médical",
+   "gouvernorat": "Sousse"
+  },
+  "Tender-105374": {
+   "numero": "Tender-105374",
+   "objet": "Expertise chaudière TV 3 de Rades A/B",
+   "descriptif": "",
+   "acheteur": "Société Tunisienne d’Electricité et de Gaz",
+   "type_commande": "Services/ Autres services",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "BEN AROUS",
+   "regions_lots": [
+    "BEN AROUS"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-02-24",
+   "heure_limite": "09:00",
+   "date_ouverture": "2027-02-24",
+   "cautionnement_provisoire_dt": [
+    0
+   ],
+   "cautionnement_total_dt": 0,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105374",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:03",
+   "metier": "Autres",
+   "gouvernorat": "Ben Arous"
+  },
+  "Tender-105373": {
+   "numero": "Tender-105373",
+   "objet": "خدمات العناية بالمناطق الخضراء بالمنطقة السياحية من مفترق أغير الى مفترق تومانة مرورا بالمنطقة السياحية4",
+   "descriptif": "",
+   "acheteur": "Municipalité Jerba Midoune",
+   "type_commande": "Services/ Nettoyage",
+   "procedure": "Appel d’offres ouvert",
+   "region_execution": "MEDNINE",
+   "regions_lots": [
+    "MEDNINE"
+   ],
+   "date_publication": "2026-12-28",
+   "date_limite": "2027-01-25",
+   "heure_limite": "10:00",
+   "date_ouverture": "2027-01-25",
+   "cautionnement_provisoire_dt": [
+    1000
+   ],
+   "cautionnement_total_dt": 1000,
+   "specialite": "",
+   "categorie": "",
+   "niveau_specialite": "",
+   "nombre_lots": "1",
+   "etat": "Publié",
+   "lien": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105373",
+   "source": "HAICOP",
+   "lu_le": "2026-12-28 15:03",
+   "metier": "Nettoyage / gardiennage",
+   "gouvernorat": "National / non précisé"
   }
  },
- "mis_a_jour": "2026-12-27 12:41",
+ "mis_a_jour": "2026-12-28 15:03",
  "dernier_passage": {
-  "date": "2026-12-27 12:41",
+  "date": "2026-12-28 15:03",
   "liste_ok": true,
-  "lus": 0,
+  "lus": 13,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
  },
- "derniere_lecture_reussie": "2026-12-27 12:41",
+ "derniere_lecture_reussie": "2026-12-28 15:03",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-27 12:41",
+  "depuis": "2026-12-28 15:03",
   "raison": ""
  }
 }
