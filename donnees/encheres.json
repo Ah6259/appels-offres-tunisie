@@ -1,19 +1,6 @@
 {
  "source": "Douane tunisienne - https://www.douane.gov.tn/ventes-aux-encheres-publiques/",
  "ventes": {
-  "Vente-e217e57d8f": {
-   "id": "Vente-e217e57d8f",
-   "date_publication": "2026-10-13",
-   "bureau": "Bureau régional des douanes de Monastir",
-   "objet": "Avis de vente aux enchères sous plis fermés N°13/2026 de plusieurs véhicules.",
-   "date_limite": "2026-10-29",
-   "heure": "12:00",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-13_AV_OP_Monastir_N°13-2026.pdf",
-   "lien_cahier": "",
-   "gouvernorat": "Monastir",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-14 11:04"
-  },
   "Vente-c9f0e3b33d": {
    "id": "Vente-c9f0e3b33d",
    "date_publication": "2026-10-16",
@@ -689,13 +676,39 @@
    "gouvernorat": "Monastir",
    "source": "Douane tunisienne",
    "lu_le": "2026-12-28 15:03"
+  },
+  "Vente-480af461a9": {
+   "id": "Vente-480af461a9",
+   "date_publication": "",
+   "bureau": "Bureau frontalier des douanes de Hydra",
+   "objet": "Avis de vente par soumissions fermées n° 08 / 2026 – Haïdra (Troisième parution / Troisième appel) Deux (02) lots d'une quantité de viandes : Lot n° 01 : viandes de 12 têtes d'ovins (brebis) Lot n° 02 : viandes de 03 têtes d'ovins (agneaux / béliers) L'abattage sera effectué à l'abattoir municipal de Kasserine, et la vente portera sur la viande + le foie.",
+   "date_limite": "2027-01-04",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-29_AV_OP_BR_HYDRA_N°08-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "National / non précisé",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-29 14:28"
+  },
+  "Vente-d0cdaf74f5": {
+   "id": "Vente-d0cdaf74f5",
+   "date_publication": "",
+   "bureau": "Bureau régional des douanes de Tozeur",
+   "objet": "Avis de vente par soumissions fermées n° 17/2026 Cession d'un lot de viandes issues de 03 têtes de camélidés (abattage à l'abattoir municipal de Tozeur), vendues en viande et foie.",
+   "date_limite": "2027-01-07",
+   "heure": "13:00",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-29_AV_OP_BR_TOZEUR_N°17-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Tozeur",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-29 14:28"
   }
  },
- "lignes_lues": 51,
- "derniere_lecture_reussie": "2026-12-28 15:03",
+ "lignes_lues": 53,
+ "derniere_lecture_reussie": "2026-12-29 14:28",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-28 15:03",
+  "depuis": "2026-12-29 14:28",
   "raison": ""
  }
 }
