@@ -1,3 +1,4 @@
+# COPIE du module commun « outils communs/moteur-alertes/ » (projets-ahmed) : NE PAS MODIFIER ICI (synchroniser.py).
 """Image d'aperçu de CHAQUE rapport du mois (18/10/2026, Ahmed : « quand je partage l'article sur Facebook, l'image est celle
 du site ; je veux partager l'ARTICLE »). Modèle repris d'Immobilier Tunisie (robot/apercus.py).
 1200 × 630, JPEG : titre de l'article, mois, chiffre clé (tiré des chiffres de la page, jamais inventé), nom et adresse du site.
@@ -7,10 +8,9 @@ import os
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.dirname(ICI)
-NOM_SITE, DOMAINE = "Alertes appels d’offres Tunisie", "appels-offres.clicvia.com"
+# Nom, adresse et couleurs du site : robot/reglages_moteur.py (propre à chaque site ; module commun du 30/12/2026)
+from reglages_moteur import NOM_SITE, DOMAINE, PRINCIPALE, ENCRE, FOND, DOUX, LIGNE   # noqa: E402
 ICONE = os.path.join(RACINE, "assets", "icons", "icon-192.png")
-# couleurs du site (assets/style.css)
-PRINCIPALE, ENCRE, FOND, DOUX, LIGNE = (36, 71, 107), (15, 30, 46), (243, 246, 249), (90, 104, 120), (224, 230, 237)   # --bleu #24476B, --texte, --bg, --doux, --ligne
 
 
 def disponible():

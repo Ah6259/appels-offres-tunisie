@@ -1,3 +1,4 @@
+// COPIE du module commun « outils communs/moteur-alertes/ » (projets-ahmed) : NE PAS MODIFIER ICI (synchroniser.py).
 // CE.FORMULAIRES (10/12/2026, oui d'Ahmed) — test QUI BLOQUE, dans un VRAI Chrome au format téléphone (390 × 844, comme telephone.mjs) :
 //  - frein 2 : le bouton « Envoyer » du formulaire d'alertes arrive à au plus MAX_ECRANS écrans sous le début de l'inscription
 //    (mesuré le 10/12/2026 : 2,06 écrans avant les petites cases, voir LIMITES) ; rien ne dépasse sur le côté ;
