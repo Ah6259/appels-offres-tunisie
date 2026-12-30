@@ -753,6 +753,7 @@ def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", 
 <link rel="stylesheet" href="{racine}assets/style.css?v={v}">
 {STYLE_ICONES}
 {jsonld}<script src="{racine}assets/page.js?v={v}"></script>
+<script src="{racine}assets/moteur-commun.js?v={v}"></script>
 <script src="{racine}assets/son.js?v={v}"></script>
 <script src="{racine}assets/app.js?v={v}"></script>
 <script src="{racine}assets/avis.js?v={v}"></script>
@@ -1305,7 +1306,7 @@ def pages_abonnement(adr, v, etat, vis=(), jour=""):
 # ------------------------------------------------------------ construction
 def version_assets(sortie):
     h = hashlib.sha1()
-    for f in ("clicvia-ds/clicvia-ds.css", "style.css", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"):
+    for f in ("clicvia-ds/clicvia-ds.css", "style.css", "page.js", "moteur-commun.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"):
         p = os.path.join(sortie, "assets", f)
         if os.path.exists(p):
             with open(p, "rb") as fh:

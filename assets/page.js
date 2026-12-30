@@ -174,31 +174,16 @@
   });
 })();
 
-/* Clics vers la page d'achat (25/11/2026, décision d'Ahmed) : tout lien data-clic="<nom>" (bouton doré de l'en-tête, lien du pied de page,
-   bouton de l'accueil, encadrés des pages métier et gouvernorat, page « Comment fonctionne le site ? ») est compté dans GoatCounter comme
-   un ÉVÉNEMENT « /appels-offres-tunisie/clic/<nom> » (préfixe du site dans le compteur commun). Rien si GoatCounter est absent ou bloqué ;
-   le lien s'ouvre toujours normalement. Fichier externe : aucun script en ligne (CSP). */
-(function () {
-  var TITRES = { "abonnement-entete": "Clic vers les Alertes Pro (bouton de l'en-tête)", "abonnement-pied": "Clic vers les Alertes Pro (pied de page)",
+/* Réglages du fichier commun assets/moteur-commun.js (module « moteur d'alertes », 30/12/2026) : installation sur le téléphone,
+   clics vers la page d'achat (§ 71.2 : événements « /appels-offres-tunisie/clic/<nom> »), liens vers nos autres sites (§ 90),
+   listes courtes (§ 108). Ici seulement le préfixe GoatCounter du site et le titre de chaque clic. */
+window.MOTEUR_ALERTES = {
+  prefixe: "/appels-offres-tunisie",
+  titres: { "abonnement-entete": "Clic vers les Alertes Pro (bouton de l'en-tête)", "abonnement-pied": "Clic vers les Alertes Pro (pied de page)",
     "abonnement-accueil": "Clic vers les Alertes Pro (bouton de l'accueil)", "abonnement-metier": "Clic vers les Alertes Pro (page d'un métier)",
-    "abonnement-gouvernorat": "Clic vers les Alertes Pro (page d'un gouvernorat)", "abonnement-a-propos": "Clic vers les Alertes Pro (Comment fonctionne le site ?)" };
-  document.addEventListener("click", function (e) {
-    var a = e.target && e.target.closest && e.target.closest("a[data-clic]");
-    if (!a) return;
-    var nom = (a.getAttribute("data-clic") || "").replace(/[^a-z-]/g, "");
-    if (!nom) return;
-    try { if (window.goatcounter && typeof window.goatcounter.count === "function")
-      window.goatcounter.count({ path: "/appels-offres-tunisie/clic/" + nom, title: TITRES[nom] || "Clic " + nom, event: true }); } catch (x) {}
-  });
-})();
-
-/* Installation sur le téléphone : service worker PRUDENT (sw.js : réseau d'abord pour les pages et les données).
-   Seulement en https (jamais en file: pendant les tests locaux). */
-if ("serviceWorker" in navigator && location.protocol === "https:") {
-  window.addEventListener("load", () => {
-    try { navigator.serviceWorker.register(BASE_SITE + "sw.js", { scope: BASE_SITE }).catch(() => {}); } catch (e) { /* rien : le site marche sans */ }
-  });
-}
+    "abonnement-gouvernorat": "Clic vers les Alertes Pro (page d'un gouvernorat)", "abonnement-a-propos": "Clic vers les Alertes Pro (Comment fonctionne le site ?)",
+    "abonnement-guide": "Clic vers les Alertes Pro (page Comment répondre à un appel d'offres)" }
+};
 
 /* >>> vidéo de présentation : page video/ partagée par le bouton « Partager » (outil vidéos d'Ahmed) */
 /* Adresse du site (11 octobre 2026) : appels-offres.clicvia.com (racine « / ») ; l'ancienne adresse ah6259.github.io/appels-offres-tunisie/ redirige

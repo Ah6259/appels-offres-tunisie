@@ -334,7 +334,7 @@ const tuilesSansLien = doc => [...doc.body.querySelectorAll("*")].filter(el => {
 const sitemap = lire("sitemap.xml");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 check("sitemap : au moins 43 pages (accueil, 10 métiers, 26 gouvernorats, à propos, publier, enchères, abonnement, conditions, page vidéo)", urls.length >= 43 && urls.includes(URL_SITE + "video/"));
-const v = createHash("sha1").update(Buffer.concat(["clicvia-ds/clicvia-ds.css", "style.css", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"].map(f => Buffer.from(readFileSync(join(root, "assets", f), "latin1").replace(/\r\n/g, "\n"), "latin1")))).digest("hex").slice(0, 8);
+const v = createHash("sha1").update(Buffer.concat(["clicvia-ds/clicvia-ds.css", "style.css", "page.js", "moteur-commun.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"].map(f => Buffer.from(readFileSync(join(root, "assets", f), "latin1").replace(/\r\n/g, "\n"), "latin1")))).digest("hex").slice(0, 8);
 let okSeo = true, okSrc = true, okV = true, okH1 = true, okFichiers = true, okCopy = true, okTrad = true, okTuiles = true;
 for (const u of urls) {
   const chemin = u.replace(URL_SITE, "") + "index.html";
@@ -436,7 +436,7 @@ try {
   const ld = JSON.parse(lire("index.html").match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   check("accueil : FAQ JSON-LD valide", ld["@type"] === "FAQPage" && ld.mainEntity.length >= 3);
 } catch (e) { check("accueil : FAQ JSON-LD valide", false); }
-check("accueil : seulement 8 balises <script> dont GoatCounter, son.js, avis.js, theme.js (§ 100) et 2 données Google (aucun script venu des données)", (lire("index.html").match(/<script/g) || []).length === 8);
+check("accueil : seulement 9 balises <script> dont GoatCounter, moteur-commun.js, son.js, avis.js, theme.js (§ 100) et 2 données Google (aucun script venu des données)", (lire("index.html").match(/<script/g) || []).length === 9);
 // 21/11/2026 (Google + IA) : données Google du site avec son éditeur Clicvia (signal de confiance)
 try {
   const lds = [...lire("index.html").matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
@@ -675,7 +675,7 @@ for (const u of urls) {
 }
 check("toutes les pages : meta noai, referrer, CSP stricte (scripts du site seulement, formulaires Google permis), liens externes noopener", okMeta);
 check("toutes les pages : statistiques GoatCounter (sans cookies) chargées, CSP compatible (script gc.zgo.at, envoi vers le compteur)", okGc);
-const pj = lire("assets/page.js"), css = lire("assets/style.css").replace(/\s+/g, "");
+const pj = (lire("assets/page.js") + lire("assets/moteur-commun.js")), css = lire("assets/style.css").replace(/\s+/g, "");
 check("anti-copie : script commun chargé (clic droit/glisser sur images, source ajoutée au texte copié, anti-iframe)",
   /contextmenu/.test(pj) && /dragstart/.test(pj) && /clipboardData\.setData/.test(pj) && /Source : /.test(pj) && /window\.top !== window\.self/.test(pj));
 check("anti-copie : cartes non sélectionnables, mais numéros, liens, contacts et champs le restent",
@@ -711,7 +711,7 @@ for (const [chemin, lien] of [["index.html", "abonnement/"], ["metier/informatiq
   check(`en-tête de ${chemin} : bouton doré « Alertes Pro » vers abonnement/ (FR + AR)`, !!b && b.getAttribute("href") === lien &&
     texte(b) === "Alertes Pro" && !!ba && texte(ba) === "تنبيهات Pro" && b.href === URL_SITE + "abonnement/");
 }
-check("pied de page : lien « Alertes Pro (abonnement) »", /entete-pro/.test(lire("assets/page.js")) && /\$\{site\}abonnement\/" data-clic="abonnement-pied">\$\{T\("Alertes Pro \(abonnement\)"/.test(lire("assets/page.js")));
+check("pied de page : lien « Alertes Pro (abonnement) »", /entete-pro/.test((lire("assets/page.js") + lire("assets/moteur-commun.js"))) && /\$\{site\}abonnement\/" data-clic="abonnement-pied">\$\{T\("Alertes Pro \(abonnement\)"/.test((lire("assets/page.js") + lire("assets/moteur-commun.js"))));
 w = await page("index.html", `lang=fr&jour=${JOUR}`);
 d = w.document;
 const gros = d.querySelector(".hero #btn-pro-accueil");
@@ -882,7 +882,7 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
   const abo = lire("abonnement/index.html"), aboAr = lire("ar/abonnement/index.html");
   const revenir = (html, url, valeur) => { const dd = new JSDOM(html, { runScripts: "outside-only", url, pretendToBeVisual: true });
     if (valeur) dd.window.localStorage.setItem("pass-commande", valeur); dd.window.fetch = () => Promise.resolve({ ok: true });
-    dd.window.eval(lire("assets/page.js")); dd.window.eval(PASS_JS); dd.window.document.dispatchEvent(new dd.window.Event("DOMContentLoaded")); return dd.window; };
+    dd.window.eval((lire("assets/page.js") + lire("assets/moteur-commun.js"))); dd.window.eval(PASS_JS); dd.window.document.dispatchEvent(new dd.window.Event("DOMContentLoaded")); return dd.window; };
   { const w2 = revenir(abo, URL_SITE + "abonnement/", memo), d2 = w2.document, at = d2.getElementById("abo-attente");
     check("retour sur la page (FR) : bandeau « Votre commande en attente : code … — 1 mois » + 3 étapes du paiement (motif = code) + WhatsApp avec le code + « Ouvrir Telegram » (même lien), formulaire caché",
       !at.hidden && d2.getElementById("abo-form").hidden && /Votre commande en attente :/.test(texte(at)) && at.querySelector("[data-code]").textContent === codeA
@@ -1084,7 +1084,7 @@ if (fichiersAbo.length || avecChat.length) console.log("   à retirer : " + [...
   check("bouton doré de l'accueil (FR + ar/) et « Voir les Alertes Pro » d'a-propos/ : clics marqués (abonnement-accueil, abonnement-a-propos)",
     ["index.html", "ar/index.html"].every(f => /id="btn-pro-accueil" href="(\.\.\/)?abonnement\/" data-clic="abonnement-accueil"/.test(lire(f)))
     && /href="\.\.\/abonnement\/" data-clic="abonnement-a-propos"/.test(lire("a-propos/index.html")));
-  const PAGE_JS = lire("assets/page.js");
+  const PAGE_JS = (lire("assets/page.js") + lire("assets/moteur-commun.js"));
   check("page.js : bouton doré de l'en-tête et lien du pied vers abonnement/ marqués (abonnement-entete, abonnement-pied)",
     /class="entete-pro" href="\$\{site\}abonnement\/" data-clic="abonnement-entete"/.test(PAGE_JS) && /href="\$\{site\}abonnement\/" data-clic="abonnement-pied"/.test(PAGE_JS));
   // aucun script en ligne ni onclick= ajouté (CSP)
@@ -1148,7 +1148,7 @@ if (fichiersAbo.length || avecChat.length) console.log("   à retirer : " + [...
 
 // 25/10/2026 (RÈGLE d'Ahmed : « la page Comment fonctionne le site doit être mise à jour chaque fois qu'on modifie le site », règle commune § 44) :
 // chaque fonction visible du site (repère dans les pages ou le code) doit être expliquée dans a-propos/ ; nouvelle fonction = une ligne ici + la page
-{ const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + lire("assets/page.js");
+{ const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + (lire("assets/page.js") + lire("assets/moteur-commun.js"));
   const FONCTIONS = [
     ["liste courte (5 par page, 30/12/2026)", /id="par-choix"/.test(acc2), /Liste courte<\/b>/],
     ["page « Comment répondre à un appel d'offres » (30/12/2026)", existsSync(join(root, "comment-repondre/index.html")) && /comment-repondre\//.test(acc2), /Comment répondre à un appel d'offres<\/b>/],
@@ -1168,7 +1168,7 @@ if (fichiersAbo.length || avecChat.length) console.log("   à retirer : " + [...
     ["rapports du mois", existsSync(join(root, "rapports/index.html")), /Rapports du mois<\/b>/],
     ["Alertes Pro payantes (Telegram)", existsSync(join(root, "abonnement/index.html")), /Payant : Alertes Pro sur Telegram/],
     ["encadré vers les Alertes Pro (pages métier et gouvernorat, choix déjà cochés)", /id="encadre-abo"/.test(lire("metier/informatique/index.html") + lire("gouvernorat/sfax/index.html")), /« Recevez les prochains chaque matin sur Telegram »<\/b>[\s\S]*déjà cochés/],
-    ["clics vers les Alertes Pro comptés (GoatCounter, sans savoir qui)", /\/clic\//.test(lire("assets/page.js")), /clics sur les boutons qui mènent aux Alertes Pro/],
+    ["clics vers les Alertes Pro comptés (GoatCounter, sans savoir qui)", /\/clic\//.test((lire("assets/page.js") + lire("assets/moteur-commun.js"))), /clics sur les boutons qui mènent aux Alertes Pro/],
     ["paiement avec le code personnel, sans renouvellement automatique", /abo-code/.test(lire("abonnement/index.html") + PASS_JS), /code personnel[\s\S]*Pas de renouvellement automatique/],
     ["commande en attente gardée par le téléphone (code, paiement, WhatsApp, Telegram)", /pass-commande/.test(PASS_JS) && /id="abo-attente"/.test(lire("abonnement/index.html")), /Commande en attente<\/b>[\s\S]*numéro de commande[\s\S]*60.jours[\s\S]*Nouvelle commande/],
     ["bouton Partager", /class="partager"/.test(js), /Partager<\/b>/],
@@ -1185,7 +1185,7 @@ if (fichiersAbo.length || avecChat.length) console.log("   à retirer : " + [...
     manque.length === 0);
   check("page « Comment fonctionne le site ? » : titre h1, lien dans le pied de page (page.js) et sur l'accueil, dans le plan du site",
     /<h1><span data-l="fr">Comment fonctionne le site \?<\/span><\/h1>/.test(apx) && /<h1><span data-l="ar">كيف يعمل الموقع؟<\/span><\/h1>/.test(lire("ar/a-propos/index.html"))
-    && /a-propos\/">\$\{T\("Comment fonctionne le site \?"/.test(lire("assets/page.js")) && /<a href="a-propos\/"><span data-l="fr">Comment fonctionne le site \?/.test(acc2)
+    && /a-propos\/">\$\{T\("Comment fonctionne le site \?"/.test((lire("assets/page.js") + lire("assets/moteur-commun.js"))) && /<a href="a-propos\/"><span data-l="fr">Comment fonctionne le site \?/.test(acc2)
     && lire("sitemap.xml").includes("https://appels-offres.clicvia.com/a-propos/")); }
 
 // ---- Robot : il enregistre TOUS les dossiers de pages qu'il fabrique (11/11/2026 : « ar » oublié depuis le 08/11,
@@ -1211,7 +1211,7 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   const sans = pages.filter(p => { const h = lire(p); const pied = (h.match(/<footer id="pied"[^>]*>[\s\S]*?<\/footer>/) || [""])[0];
     const l = /<html[^>]*lang="ar"/.test(h) ? "ar" : "fr"; return !LIENS[l].every(u => pied.includes(`href="${u}"`)); });
   check(`pied de page : liens Confidentialité + Conditions d'utilisation sur les ${pages.length} pages` + (sans.length ? " — manquent : " + sans.slice(0, 5).join(", ") : ""), pages.length > 50 && !sans.length);
-  const js = lire("assets/page.js");
+  const js = (lire("assets/page.js") + lire("assets/moteur-commun.js"));
   check("pied de page (page.js) : liens Confidentialité + Conditions d'utilisation, FR et AR",
     js.includes('T("https://clicvia.com/confidentialite/", "https://clicvia.com/ar/confidentialite/")') && js.includes('T("https://clicvia.com/conditions/", "https://clicvia.com/ar/conditions/")')
     && js.includes('T("Confidentialité", "الخصوصية")') && js.includes(`T("Conditions d'utilisation", "شروط الاستعمال")`));
