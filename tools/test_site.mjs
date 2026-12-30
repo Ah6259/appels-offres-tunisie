@@ -319,7 +319,7 @@ check("français par défaut avec ?lang=fr", w.document.documentElement.lang ===
 // Tuiles « icône + petit texte » qui ont l'air de boutons mais ne mènent nulle part (supprimées le 06/10/2026, demande d'Ahmed)
 const tuilesSansLien = doc => [...doc.body.querySelectorAll("*")].filter(el => {
   if (/^(a|button|label|summary|svg|h[1-6]|b|strong|em|small|i|option|select|input|textarea|form|header|footer|nav|main|figure|img|section|article)$/i.test(el.tagName)) return false;
-  if (el.closest("a,button,label,summary,header,footer,nav,form,svg,[hidden],template")) return false;
+  if (el.closest("a,button,label,summary,header,footer,nav,form,svg,h1,[hidden],template")) return false; // h1 : logos du titre (§ 104, 30/12/2026)
   const f = el.firstElementChild;
   if (!f || f.tagName.toLowerCase() !== "svg" || el.querySelector("a,button,input,select,textarea")) return false;
   const t = el.textContent.replace(/\s+/g, " ").trim();
@@ -342,6 +342,7 @@ for (const u of urls) {
   // une adresse par langue (08/11/2026) : page française = H1 français seul ; sa page ar/ = H1 arabe seul
   const estAr = chemin.startsWith("ar/");
   if (!(estAr ? /<h1><span data-l="ar">[^<]+(?:<br>[^<]+)?<\/span><\/h1>/.test(h) && !/data-l="fr"/.test(h) : /<h1><span data-l="fr">[^<]+(?:<br>[^<]+)?<\/span><\/h1>/.test(h) && !/data-l="ar"/.test(h))
+      && !(/<h1 class="titre-alerte">/.test(h) && !(estAr ? /data-l="fr"/ : /data-l="ar"/).test(h)) // titre 2 lignes avec logos (§ 104)
       && !(chemin === "video/index.html" && /<h1 data-vfr="[^"]+" data-var="[^"]+">/.test(h))) { okH1 = false; console.log("   h1 une langue : " + chemin); }
   if (!/HAICOP/.test(h) || !/marchespublics\.gov\.tn/.test(h)) okSrc = false;
   if (!/©/.test(h)) okCopy = false;
@@ -920,7 +921,7 @@ check("abonnement : après l'envoi -> inscription IMMÉDIATE : code de 6 caract�
 check("inscription immédiate : plus d'« activation sous 24 heures » ; listes triées du formulaire = cases",
   !/24 heures/.test(lire("abonnement/index.html")) && JSON.stringify([...fa.querySelectorAll('[name="metiers"]')].map(x => x.value).sort()) === JSON.stringify(fa.getAttribute("data-metiers").split(",")));
 w = await page("abonnement/index.html", "lang=ar");
-check("abonnement en arabe : titre, prix en دينار, lien « مسجّل من قبل؟ ادفع برمزك » (frein 6, 10/12/2026)", /تنبيهات Pro/.test(texte(w.document.querySelector("h1"))) &&
+check("abonnement en arabe : titre, prix en دينار, lien « مسجّل من قبل؟ ادفع برمزك » (frein 6, 10/12/2026)", /تنبيه طلبات العروض/.test(texte(w.document.querySelector("h1"))) &&
   /دينار/.test(texte(w.document.getElementById("abo-prix"))) && texte(w.document.querySelector('#paiement summary [data-l="ar"]')) === "مسجّل من قبل؟ ادفع برمزك");
 w = await page("abonnement/conditions/index.html", "lang=fr");
 // 25/11/2026 (A.17) : le JSON envoyé par la page est ACCEPTÉ par le vrai verifier() du Worker « email-clients » (worker.js + sites.json
