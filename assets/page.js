@@ -71,6 +71,7 @@
           <a href="${site}#gouvernorats">${T("Par gouvernorat", "حسب الولاية")}</a>
           <a href="${site}encheres/">${T("Ventes aux enchères", "البيوعات بالمزاد")}</a>
           <a href="${site}rapports/">${T("Rapports du mois", "تقارير الشهر")}</a>
+          <a href="${site}comment-repondre/">${T("Comment répondre à un appel d'offres", "كيف تشارك في طلب عروض")}</a>
           <a href="${site}publier/">${T("Publier un appel d'offres", "نشر طلب عروض")}</a>
           <a href="${site}abonnement/" data-clic="abonnement-pied">${T("Alertes Pro (abonnement)", "تنبيهات Pro (اشتراك)")}</a>
           <a href="${site}a-propos/">${T("Comment fonctionne le site ?", "كيف يعمل الموقع؟")}</a>

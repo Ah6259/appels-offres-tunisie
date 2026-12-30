@@ -1,8 +1,8 @@
 {
  "_version": 2,
  "a-propos/index.html": {
-  "empreinte": "930d07a63dc73de1",
-  "date": "2026-12-21"
+  "empreinte": "deda47767bdd5fbc",
+  "date": "2026-12-30"
  },
  "abonnement/conditions/index.html": {
   "empreinte": "c3091df99d06d3ce",
@@ -13,8 +13,8 @@
   "date": "2026-12-30"
  },
  "ar/a-propos/index.html": {
-  "empreinte": "bd62604746001935",
-  "date": "2026-12-21"
+  "empreinte": "368921b7ec804a68",
+  "date": "2026-12-30"
  },
  "ar/abonnement/conditions/index.html": {
   "empreinte": "5a5f91ba871caab1",
@@ -22,6 +22,10 @@
  },
  "ar/abonnement/index.html": {
   "empreinte": "abf2ecae500f7d71",
+  "date": "2026-12-30"
+ },
+ "ar/comment-repondre/index.html": {
+  "empreinte": "ad230c188dd3ec67",
   "date": "2026-12-30"
  },
  "ar/encheres/index.html": {
@@ -133,7 +137,7 @@
   "date": "2026-12-30"
  },
  "ar/index.html": {
-  "empreinte": "ee2faa41fe647168",
+  "empreinte": "7d23be7df50552a3",
   "date": "2026-12-30"
  },
  "ar/metier/alimentation/index.html": {
@@ -484,6 +488,10 @@
   "empreinte": "93e08a8d647970a1",
   "date": "2026-12-30"
  },
+ "comment-repondre/index.html": {
+  "empreinte": "0a78a7e8f2f8a810",
+  "date": "2026-12-30"
+ },
  "encheres/index.html": {
   "empreinte": "39f37cfecd08fb80",
   "date": "2026-12-30"
@@ -593,7 +601,7 @@
   "date": "2026-12-30"
  },
  "index.html": {
-  "empreinte": "dce80024556efc7a",
+  "empreinte": "8b800e50bfb848ba",
   "date": "2026-12-30"
  },
  "metier/alimentation/index.html": {

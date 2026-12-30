@@ -1450,7 +1450,7 @@ def construire(donnees, sortie, jour):
     <li>تفتح <b>البطاقة الرسمية</b> للتفاصيل، ويُسحب كراس الشروط من منظومة <b>{ISO("TUNEPS")}</b>.</li>
   </ol>
   <p class="avert">{L("Ce site n'est pas officiel. Vérifiez toujours la fiche officielle avant de répondre : seule elle fait foi.", "هذا الموقع ليس رسميًا. تثبّت دائمًا من البطاقة الرسمية قبل المشاركة: هي وحدها المرجع.")} </p>
-  <p class="lien-comment"><a href="a-propos/">{L("Comment fonctionne le site ?", "كيف يعمل الموقع؟")}</a></p>
+  <p class="lien-comment"><a href="comment-repondre/">{L("Comment répondre à un appel d'offres ?", "كيف تشارك في طلب عروض؟")}</a> · <a href="a-propos/">{L("Comment fonctionne le site ?", "كيف يعمل الموقع؟")}</a></p>
   </details>
 </section>"""
     contenu += "\n" + AVIS
@@ -1507,6 +1507,8 @@ def construire(donnees, sortie, jour):
     def li(fr, ar):
         return f"<li>{L(fr, ar)}</li>"
     fonctions = "".join(li(fr, ar) for fr, ar in [
+        ("<b>Comment répondre à un appel d'offres</b> : une page en 6 étapes (certificat électronique, inscription sur TUNEPS, cahier des charges, caution provisoire, envoi de l'offre, résultats), d'après les textes officiels.",
+         "<b>كيف تشارك في طلب عروض</b>: صفحة من ⁦6⁩ مراحل (الشهادة الإلكترونية، التسجيل في " + ISO("TUNEPS") + "، كراس الشروط، الضمان الوقتي، إرسال العرض، النتائج)، حسب النصوص الرسمية."),
         ("<b>Résumé du jour</b> en haut de l'accueil : appels d'offres ouverts, nouveaux et qui se terminent bientôt.",
          "<b>ملخص اليوم</b> في أعلى الصفحة الرئيسية: طلبات العروض المفتوحة، الجديدة والتي تنتهي قريبًا."),
         ("<b>Carte de la Tunisie</b> : une bulle par gouvernorat avec le nombre d'appels d'offres ; touchez une bulle pour voir les siens.",
@@ -1641,6 +1643,71 @@ def construire(donnees, sortie, jour):
     titre = "Comment fonctionne le site ? | Alertes appels d'offres Tunisie"
     desc = "Comment fonctionne Alertes appels d'offres Tunisie : d'où viennent les annonces (portail officiel de la HAICOP, Douane), comment s'en servir, chaque fonction, gratuit et payant, vos données."
     pages.append(("a-propos/", page("a-propos/", "../", titre, desc, hero, contenu, v, etat)))
+
+    # ---- comment répondre à un appel d'offres (30/12/2026, demande d'Ahmed : « comme le guide d'inscription du site des concours »)
+    # Faits lus le 30/12/2026 : kit officiel TUNEPS (kit.tuneps.tn), décret n° 2014-1039, guide général des marchés publics (2015).
+    # Ce qui n'est pas écrit dans ces textes est marqué « à vérifier » : jamais deviné.
+    AV = L("à vérifier", "يُرجى التثبّت")
+    def etape(n, titre_fr, titre_ar, fr, ar):
+        return (f'<section class="carte guide-etape" id="etape-{n}"><h2>{L(f"{n}. {titre_fr}", f"{ISO(n)}. {titre_ar}")}</h2>'
+                f'<ul data-l="fr">{fr}</ul><ul data-l="ar">{ar}</ul></section>')
+    hero = f"""{fil("../", "Comment répondre", "كيفية المشاركة")}
+    <h1>{L("Comment répondre à un appel d'offres public en Tunisie", "كيفية المشاركة في طلب عروض عمومي في تونس")}</h1>"""
+    contenu = "\n".join([
+      etape(1, "Avant tout : RNE et certificat électronique", "قبل كل شيء: السجل الوطني والشهادة الإلكترونية",
+        "<li>Votre entreprise doit être inscrite au <b>Registre national des entreprises (RNE)</b> et avoir son numéro d'affiliation CNSS.</li>"
+        "<li>Commandez un <b>certificat de signature électronique ID-Trust</b> sur le site de TunTrust (ecert.tuntrust.tn) : compte, formulaire, pièces jointes, paiement en ligne, code PIN reçu par e-mail, retrait du certificat au bureau de poste choisi.</li>"
+        "<li>Sans ce certificat, impossible de s'inscrire, de se connecter ni d'envoyer une offre sur TUNEPS.</li>",
+        f"<li>يجب أن تكون مؤسستك مسجّلة في <b>السجل الوطني للمؤسسات</b> ولها رقم انخراط في الصندوق الوطني للضمان الاجتماعي.</li>"
+        f"<li>اطلب <b>شهادة إمضاء إلكتروني {ISO('ID-Trust')}</b> من موقع {ISO('TunTrust')} ({ISO('ecert.tuntrust.tn')}): حساب، استمارة، وثائق، دفع عبر الإنترنت، رمز {ISO('PIN')} بالبريد الإلكتروني، ثم تسلّم الشهادة من مكتب البريد الذي تختاره.</li>"
+        f"<li>دون هذه الشهادة لا يمكن التسجيل ولا الدخول ولا إرسال عرض على منظومة {ISO('TUNEPS')}.</li>"),
+      etape(2, "S'inscrire sur TUNEPS", "التسجيل في منظومة TUNEPS".replace("TUNEPS", ISO("TUNEPS")),
+        "<li>Sur tuneps.tn, menu <b>« Inscription des fournisseurs »</b> : remplissez la demande (identifiant unique, CNSS, premier responsable, agréments, e-mail professionnel), cochez « J'accepte », puis <b>signez la demande avec votre certificat</b> (l'enregistrer seulement ne l'envoie pas).</li>"
+        "<li>Envoyez ensuite les pièces à l'unité TUNEPS : fiche de demande signée et cachetée, copie récente du RNE, CIN du premier responsable, procuration légalisée si le certificat est à une autre personne, CIN du détenteur du certificat, agréments. Par e-mail (fournisseur.tuneps@pm.gov.tn), par la poste ou sur place, à Tunis.</li>"
+        "<li>Demande <b>« Approuvée »</b> : enregistrez votre certificat dans TUNEPS. « Refusée » : corrigez selon le motif. Le délai de validation n'est pas indiqué : <b>inscrivez-vous bien avant la date limite</b>.</li>"
+        "<li>Groupement d'entreprises : <b>chaque membre</b> doit être inscrit sur TUNEPS et avoir son certificat.</li>",
+        f"<li>في موقع {ISO('tuneps.tn')}، القائمة <b>«تسجيل المزوّدين»</b>: املأ الطلب (المعرّف الوحيد، الضمان الاجتماعي، المسؤول الأول، الرخص، البريد المهني)، ثم <b>أمضِ الطلب بشهادتك</b> (الحفظ وحده لا يرسله).</li>"
+        f"<li>أرسل بعدها الوثائق إلى وحدة {ISO('TUNEPS')}: بطاقة الطلب ممضاة ومختومة، نسخة حديثة من السجل الوطني، بطاقة تعريف المسؤول الأول، توكيل معرّف بالإمضاء إن كانت الشهادة لشخص آخر، بطاقة تعريف صاحب الشهادة، الرخص. بالبريد الإلكتروني ({ISO('fournisseur.tuneps@pm.gov.tn')}) أو بالبريد أو مباشرة بتونس.</li>"
+        f"<li>إذا كان الطلب <b>«مقبولًا»</b>: سجّل شهادتك في المنظومة. «مرفوض»: صحّح حسب السبب. مدة القبول غير مذكورة: <b>سجّل قبل آخر أجل بوقت كافٍ</b>.</li>"
+        f"<li>تجمّع مؤسسات: <b>كل عضو</b> يجب أن يكون مسجّلًا وله شهادته.</li>"),
+      etape(3, "Trouver l'appel d'offres et lire la fiche officielle", "إيجاد طلب العروض وقراءة البطاقة الرسمية",
+        "<li>Cherchez par métier et par gouvernorat sur ce site, puis ouvrez la <b>fiche officielle</b> : objet, date limite, caution, conditions.</li>"
+        "<li>Le <b>cahier des charges</b> se retire selon les indications de la fiche officielle (en général sur TUNEPS). Lisez-le en entier : c'est lui qui fixe les pièces à fournir.</li>"
+        "<li>Une question ? TUNEPS permet de demander des éclaircissements à l'acheteur.</li>",
+        "<li>ابحث حسب الاختصاص والولاية في هذا الموقع، ثم افتح <b>البطاقة الرسمية</b>: الموضوع، آخر أجل، الضمان، الشروط.</li>"
+        f"<li>يُسحب <b>كراس الشروط</b> حسب ما تذكره البطاقة الرسمية (عادة من منظومة {ISO('TUNEPS')}). اقرأه كاملًا: هو الذي يحدّد الوثائق المطلوبة.</li>"
+        f"<li>عندك سؤال؟ تسمح المنظومة بطلب توضيحات من المشتري.</li>"),
+      etape(4, "La caution provisoire", "الضمان الوقتي",
+        "<li>C'est une garantie bancaire qui montre le sérieux de votre offre. Son <b>montant et sa durée de validité sont fixés par le cahier des charges</b> (le guide général des marchés publics parle de 0,5 % à 1,5 % du montant estimé du marché).</li>"
+        "<li>Si votre banque est adhérente à TUNEPS, la caution peut être faite en ligne ; sinon, suivez ce que dit le cahier des charges (envoi papier). Une caution absente à l'ouverture des offres = <b>offre rejetée</b>.</li>"
+        f"<li>Elle est rendue aux entreprises non retenues ; le titulaire la récupère après la caution définitive. Cas de dispense (bureaux d'études…) : {AV} dans le cahier des charges.</li>",
+        "<li>هو ضمان بنكي يثبت جدية عرضك. <b>مبلغه ومدة صلوحيته يحدّدهما كراس الشروط</b> (الدليل العام للصفقات العمومية يذكر من ⁦0,5⁩ إلى ⁦1,5⁩ بالمائة من المبلغ التقديري للصفقة).</li>"
+        f"<li>إذا كان بنكك منخرطًا في منظومة {ISO('TUNEPS')} يمكن إعداد الضمان عبر الإنترنت؛ وإلا اتّبع ما يذكره كراس الشروط (إرسال ورقي). غياب الضمان عند فتح العروض = <b>رفض العرض</b>.</li>"
+        f"<li>يُرجَع إلى المشاركين غير المقبولين؛ ويسترجعه صاحب الصفقة بعد تقديم الضمان النهائي. حالات الإعفاء (مكاتب الدراسات…): {L('à vérifier', 'يُرجى التثبّت')} في كراس الشروط.</li>".replace(L('à vérifier', 'يُرجى التثبّت'), "يُرجى التثبّت")),
+      etape(5, "Préparer et envoyer l'offre sur TUNEPS", "إعداد العرض وإرساله عبر TUNEPS".replace("TUNEPS", ISO("TUNEPS")),
+        "<li>Préparez tout AVANT : pièces administratives, <b>offre technique</b>, <b>offre financière</b> (le système calcule le total, le rabais et le montant après rabais), date de validité de l'offre.</li>"
+        "<li>Joignez les pièces, cochez « J'accepte » (déclaration sur l'honneur) puis <b>« Envoyer »</b>. Attention : l'offre <b>n'est pas enregistrée avant l'envoi</b> et elle <b>ne s'envoie qu'une seule fois</b>.</li>"
+        "<li>L'offre est cryptée à l'envoi et ne sera ouverte qu'au moment prévu pour l'ouverture des offres. Un e-mail confirme l'envoi. N'attendez pas la dernière heure : après la date limite, l'offre est rejetée.</li>",
+        "<li>أعدّ كل شيء مسبقًا: الوثائق الإدارية، <b>العرض الفني</b>، <b>العرض المالي</b> (تحسب المنظومة المجموع والتخفيض والمبلغ بعده)، تاريخ صلوحية العرض.</li>"
+        "<li>أضف الوثائق، اختر «أوافق» (تصريح على الشرف) ثم <b>«إرسال»</b>. انتبه: العرض <b>لا يُحفظ قبل الإرسال</b> و<b>يُرسل مرة واحدة فقط</b>.</li>"
+        "<li>يُشفَّر العرض عند الإرسال ولا يُفتح إلا في الموعد المحدّد لفتح العروض. تصلك رسالة تأكيد بالبريد الإلكتروني. لا تنتظر الساعة الأخيرة: بعد آخر أجل يُرفض العرض.</li>"),
+      etape(6, "Après l'envoi : résultats et réclamation", "بعد الإرسال: النتائج والاعتراض",
+        "<li>Après l'ouverture des offres, les résultats se consultent dans l'onglet <b>« Résultats »</b> de TUNEPS.</li>"
+        f"<li>Vous contestez ? Une réclamation peut être déposée au <b>COSEM</b> (comité de suivi et d'enquête des marchés publics) par le système TUNEPS. Délais et conditions : {AV} dans le décret n° 2014-1039.</li>",
+        f"<li>بعد فتح العروض تُطّلع على النتائج في خانة <b>«النتائج»</b> بمنظومة {ISO('TUNEPS')}.</li>"
+        f"<li>تعترض؟ يمكن تقديم شكوى إلى <b>لجنة متابعة الصفقات العمومية والتحقيق فيها</b> عبر المنظومة. الآجال والشروط: يُرجى التثبّت في الأمر عدد ⁦2014-1039⁩.</li>"),
+      f"""<section class="carte" id="sources"><h2>{L("Sources officielles", "المصادر الرسمية")}</h2>
+  <ul><li><a href="https://kit.tuneps.tn/" rel="noopener" target="_blank">{L("Kit officiel d'utilisation de TUNEPS (fournisseurs)", "دليل استعمال منظومة TUNEPS (المزوّدون)".replace("TUNEPS", ISO("TUNEPS")))}</a></li>
+  <li><a href="https://www.tuntrust.tn/" rel="noopener" target="_blank">{L("TunTrust : certificat de signature électronique", "الوكالة الوطنية للمصادقة الإلكترونية: شهادة الإمضاء")}</a></li>
+  <li><a href="https://www.marchespublics.gov.tn/" rel="noopener" target="_blank">{L("HAICOP : portail officiel des marchés publics", "الهيئة العليا للطلب العمومي: البوابة الرسمية")}</a></li>
+  <li>{L("Décret n° 2014-1039 du 13 mars 2014 portant réglementation des marchés publics ; guide général des marchés publics (2015).", "الأمر عدد ⁦2014-1039⁩ المؤرخ في ⁦13⁩ مارس ⁦2014⁩ المتعلق بتنظيم الصفقات العمومية؛ الدليل العام للصفقات العمومية (⁦2015⁩).")}</li></ul>
+  <p class="avert">{L("Ce guide est un résumé indicatif, lu sur les textes officiels le 30/12/2026. Seuls la fiche officielle et le cahier des charges font foi.", "هذا الدليل ملخص للإرشاد، قُرئ من النصوص الرسمية يوم ⁦30/12/2026⁩. البطاقة الرسمية وكراس الشروط هما المرجع الوحيد.")}</p></section>
+<p class="guide-pro">{L("Pour ne rater aucun appel d'offres de votre métier :", "حتى لا يفوتك أي طلب عروض في اختصاصك:")} <a class="btn-pro" href="../abonnement/#inscription" data-clic="abonnement-guide">{L("Alertes Pro chaque matin sur Telegram", "تنبيهات Pro كل صباح على تيليغرام")}</a></p>""",
+    ])
+    titre = "Répondre à un appel d'offres public en Tunisie (TUNEPS)"
+    desc = ("Les étapes pour répondre à un appel d'offres public en Tunisie : certificat TunTrust, inscription TUNEPS, caution provisoire, envoi de l'offre, résultats.")
+    DESC_AR["comment-repondre/"] = "مراحل المشاركة في طلب عروض عمومي في تونس: الشهادة الإلكترونية، التسجيل في " + ISO("TUNEPS") + "، كراس الشروط، الضمان الوقتي، إرسال العرض، النتائج."
+    pages.append(("comment-repondre/", page("comment-repondre/", "../", titre, desc, hero, contenu, v, etat)))
 
     # ---- publier un appel d'offres (entreprises privées, gratuit)
     hero = f"""{fil("../", "Publier un appel d'offres", "نشر طلب عروض")}

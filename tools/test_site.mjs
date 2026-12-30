@@ -1144,6 +1144,7 @@ if (fichiersAbo.length || avecChat.length) console.log("   à retirer : " + [...
 // chaque fonction visible du site (repère dans les pages ou le code) doit être expliquée dans a-propos/ ; nouvelle fonction = une ligne ici + la page
 { const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + lire("assets/page.js");
   const FONCTIONS = [
+    ["page « Comment répondre à un appel d'offres » (30/12/2026)", existsSync(join(root, "comment-repondre/index.html")) && /comment-repondre\//.test(acc2), /Comment répondre à un appel d'offres<\/b>/],
     ["e-mail de confirmation automatique (A.17, 25/11/2026)", EMAIL_AUTO_OK, /E-mail de confirmation/],
     ["résumé du jour (ouverts, nouveaux, bientôt)", /id="r-nouveaux"/.test(acc2), /Résumé du jour/],
     ["carte de la Tunisie", /class="carte-tn"/.test(acc2), /Carte de la Tunisie/],
