@@ -568,12 +568,14 @@ def liste_html(aos, racine, jour, vide_fr, vide_ar, unite=None, cartes_html=None
 {cartes}
 </div>
 <button type="button" class="plus" id="plus" hidden>Afficher plus</button>
+<p class="par-choix" id="par-choix" hidden><span>{L("Afficher par page :", "العدد في الصفحة:")}</span><button type="button" data-par="5" aria-pressed="true">5</button><button type="button" data-par="10" aria-pressed="false">10</button><button type="button" data-par="20" aria-pressed="false">20</button></p>
 <p class="carte vide" id="vide"{' hidden' if aos else ''}>{L(vide_fr, vide_ar)}</p>"""
     return h2 + f"""<p class="compte" id="compte" aria-live="polite"><span>{n} appel{'s' if n > 1 else ''} d'offres ouvert{'s' if n > 1 else ''}</span></p>
 <div class="liste" id="liste"{attrs}>
 {cartes}
 </div>
 <button type="button" class="plus" id="plus" hidden>Afficher plus</button>
+<p class="par-choix" id="par-choix" hidden><span>{L("Afficher par page :", "العدد في الصفحة:")}</span><button type="button" data-par="5" aria-pressed="true">5</button><button type="button" data-par="10" aria-pressed="false">10</button><button type="button" data-par="20" aria-pressed="false">20</button></p>
 <p class="carte vide" id="vide"{' hidden' if aos else ''}>{L(vide_fr, vide_ar)}</p>"""
 
 
@@ -1507,6 +1509,8 @@ def construire(donnees, sortie, jour):
     def li(fr, ar):
         return f"<li>{L(fr, ar)}</li>"
     fonctions = "".join(li(fr, ar) for fr, ar in [
+        ("<b>Liste courte</b> : 5 appels d'offres au départ, choix 5, 10 ou 20 par page et « Afficher plus » pour la suite, pour arriver vite aux métiers et aux gouvernorats.",
+         "<b>قائمة قصيرة</b>: ⁦5⁩ طلبات عروض في البداية، اختيار ⁦5⁩ أو ⁦10⁩ أو ⁦20⁩ في الصفحة و«عرض المزيد» للبقية، للوصول بسرعة إلى الاختصاصات والولايات."),
         ("<b>Comment répondre à un appel d'offres</b> : une page en 6 étapes (certificat électronique, inscription sur TUNEPS, cahier des charges, caution provisoire, envoi de l'offre, résultats), d'après les textes officiels.",
          "<b>كيف تشارك في طلب عروض</b>: صفحة من ⁦6⁩ مراحل (الشهادة الإلكترونية، التسجيل في " + ISO("TUNEPS") + "، كراس الشروط، الضمان الوقتي، إرسال العرض، النتائج)، حسب النصوص الرسمية."),
         ("<b>Résumé du jour</b> en haut de l'accueil : appels d'offres ouverts, nouveaux et qui se terminent bientôt.",

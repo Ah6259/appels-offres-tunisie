@@ -156,12 +156,18 @@ let w = await page("index.html", `lang=fr&jour=${JOUR}`);
 let d = w.document;
 let cartes = visibles(d);
 check(`accueil : ${ouverts.length} cartes retenues`, cartes.length === ouverts.length);
-check("accueil : 15 cartes affichées d'abord, les suivantes cachées", affichees(d).length === Math.min(15, ouverts.length) &&
+check("accueil : 5 cartes affichées d'abord (liste courte, 30/12/2026), les suivantes cachées", affichees(d).length === Math.min(5, ouverts.length) &&
   affichees(d).every((c, k) => c === cartes[k]));
-if (ouverts.length > 15) {
-  check("bouton « Afficher plus » avec le nombre restant", !d.getElementById("plus").hidden && texte(d.getElementById("plus")).includes(String(ouverts.length - 15)));
+if (ouverts.length > 20) {
+  check("bouton « Afficher plus » avec le nombre restant", !d.getElementById("plus").hidden && texte(d.getElementById("plus")).includes(String(ouverts.length - 5)));
+  check("choix « Afficher par page : 5 · 10 · 20 » visible", !d.getElementById("par-choix").hidden && d.querySelectorAll("#par-choix [data-par]").length === 3);
   d.getElementById("plus").dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
-  check("« Afficher plus » montre 15 cartes de plus", affichees(d).length === Math.min(30, ouverts.length));
+  check("« Afficher plus » montre 5 cartes de plus", affichees(d).length === 10);
+  d.querySelector('#par-choix [data-par="20"]').dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+  check("choix « 20 » : 20 cartes, et « Afficher plus » en ajoute 20", affichees(d).length === 20
+    && (d.getElementById("plus").dispatchEvent(new w.MouseEvent("click", { bubbles: true })), affichees(d).length === Math.min(40, ouverts.length)));
+  d.querySelector('#par-choix [data-par="5"]').dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+  check("choix « 5 » : retour à 5 cartes", affichees(d).length === 5);
 }
 // Images : icône du métier sur chaque carte, sprite, carte de la Tunisie, illustration
 check("images : icône du métier sur chaque carte (symbole existant)", cartes.every(c => {
@@ -555,7 +561,7 @@ check("résumé traduit : glossaire « مشروع تهيئة مركز رعاية
   JSON.parse(execFileSync(process.env.PYTHON || (process.platform === "win32" ? "python" : "python3"), ["-c", "import json,sys; sys.path.insert(0, sys.argv[1]); import glossaire; print(json.dumps(glossaire.resumer(sys.argv[2])))",
     join(root, "robot"), "مشروع تهيئة مركز رعاية المسنين بقرمبالية"], { encoding: "utf8" }))?.texte === "Aménagement — centre pour personnes âgées — Grombalia");
 // chaque carte affichée a exactement le résumé calculé par le glossaire (ou aucun)
-const cartesTrad = [...d.querySelectorAll("#liste .ao[id^='Tender-']")];
+const cartesTrad = toutesCartes(d).filter(c => c.id.startsWith("Tender-"));   // 30/12 : 5 cartes seulement dans la page (liste courte), les autres hors page
 check(`résumé traduit : chaque carte ouverte = résumé du glossaire (ou rien) (${cartesTrad.length} cartes)`, cartesTrad.length >= 10 && cartesTrad.every(c => {
   const r = RESUMES[c.id], t = c.querySelector(".trad .trad-t");
   return r === undefined || (r === null ? !t : !!t && texte(t) === "≈ " + r.texte);
@@ -1144,6 +1150,7 @@ if (fichiersAbo.length || avecChat.length) console.log("   à retirer : " + [...
 // chaque fonction visible du site (repère dans les pages ou le code) doit être expliquée dans a-propos/ ; nouvelle fonction = une ligne ici + la page
 { const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + lire("assets/page.js");
   const FONCTIONS = [
+    ["liste courte (5 par page, 30/12/2026)", /id="par-choix"/.test(acc2), /Liste courte<\/b>/],
     ["page « Comment répondre à un appel d'offres » (30/12/2026)", existsSync(join(root, "comment-repondre/index.html")) && /comment-repondre\//.test(acc2), /Comment répondre à un appel d'offres<\/b>/],
     ["e-mail de confirmation automatique (A.17, 25/11/2026)", EMAIL_AUTO_OK, /E-mail de confirmation/],
     ["résumé du jour (ouverts, nouveaux, bientôt)", /id="r-nouveaux"/.test(acc2), /Résumé du jour/],

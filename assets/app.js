@@ -24,7 +24,9 @@
   const SON = window.sonRecherche;
   const cherche = (c, mots, tape) => !mots.length || (texteCarte(c), mots.every(x => c._q.includes(x)) || (!!SON && SON.trouve(c._s, tape)));
 
-  const PAR_PAGE = 15;          // cartes montrées d'abord (téléphone) ; « Afficher plus » pour la suite
+  // 30/12/2026 (Ahmed, règle commune des moteurs d'alertes) : 5 cartes au départ, le visiteur choisit 5, 10 ou 20 par page (#par-choix) ;
+  // « Afficher plus » ajoute ce nombre.
+  let PAR_PAGE = 5;
   const RAPPEL = 7;             // étiquette « J-N » jusqu'à 7 jours avant la date limite
   let pret = false, cartes = [], prives = [], liste = null, montrees = PAR_PAGE, cible = "";
   // 19/11/2026 (accueil léger, CV.3) : une longue liste n'a dans la page que ses premières annonces ; le reste (data-reste, liste.json
@@ -141,6 +143,11 @@
       const reste = visibles - Math.min(visibles, montrees);
       plus.hidden = reste <= 0;
       plus.textContent = T(`Afficher plus (${reste} autre${reste > 1 ? "s" : ""})`, `عرض المزيد (${iso(reste)})`);
+    }
+    const pc = document.getElementById("par-choix");
+    if (pc) {
+      pc.hidden = visibles <= 5;
+      pc.querySelectorAll("button[data-par]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.par === PAR_PAGE)));
     }
     // Entreprises privées : mêmes filtres, pas de pagination
     let nPrives = 0;
@@ -274,6 +281,8 @@
       }
       const plus = document.getElementById("plus");
       if (plus) plus.addEventListener("click", () => { montrees += PAR_PAGE; charger().then(appliquer); appliquer(); });
+      document.querySelectorAll("#par-choix button[data-par]").forEach(b => b.addEventListener("click", () => {
+        PAR_PAGE = +b.dataset.par; montrees = PAR_PAGE; charger().then(appliquer); appliquer(); }));
       document.addEventListener("click", e => {
         if (e.target.id !== "effacer") return;
         ["f-metier", "f-gouv", "f-q"].forEach(id => { const s = document.getElementById(id); if (s) s.value = ""; });
