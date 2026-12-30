@@ -702,13 +702,26 @@
    "gouvernorat": "Tozeur",
    "source": "Douane tunisienne",
    "lu_le": "2026-12-29 14:28"
+  },
+  "Vente-14cff620b5": {
+   "id": "Vente-14cff620b5",
+   "date_publication": "",
+   "bureau": "Bureau régional des douanes de Monastir",
+   "objet": "AVIS DE VENTE PAR ENVELOPPES FERMÉES N° 22/2026 (Deuxième appel d'offres / Deuxième fois) Il est porté à la connaissance du public, et plus particulièrement des sociétés, grandes et moyennes surfaces, espaces commerciaux dûment autorisés à la vente de boissons spiritueuses et alcoolisées, hôtels et débits de boissons (bars), qu'il est procédé, pour la deuxième fois, à la vente par voie d'enveloppes fermées d'une quantité de boissons spiritueuses diverse",
+   "date_limite": "2027-01-15",
+   "heure": "12:00",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-29_AV_OP_BR_MONASTIR_N°22-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Monastir",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-30 13:44"
   }
  },
- "lignes_lues": 53,
- "derniere_lecture_reussie": "2026-12-29 14:28",
+ "lignes_lues": 54,
+ "derniere_lecture_reussie": "2026-12-30 13:44",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-29 14:28",
+  "depuis": "2026-12-30 13:44",
   "raison": ""
  }
 }
