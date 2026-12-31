@@ -1,56 +1,65 @@
 # Appels d'offres publics — Tunisie
 
-Publiés entre le 28/12/2026 et le 30/12/2026 · 79 appels d'offres encore ouverts · mis à jour le 30/12/2026 à 13:44
+Publiés entre le 29/12/2026 et le 31/12/2026 · 92 appels d'offres encore ouverts · mis à jour le 31/12/2026 à 14:01
 
 _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fiche officielle fait foi. Cahier des charges à retirer sur TUNEPS._
 
-## Alimentation (2)
+## Alimentation (3)
 
-### Ben Arous
+### Monastir
 
-- **تزويد سجن أوذنة بالمواد الغذائية لسنة 2027** — PRISON OUDHNA · Biens/ Nourriture · date limite **11/01/2027 11:00** · caution 1 500 DT · [Tender-105363](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105363) (source : HAICOP)
+- **acquisition denrées alimentaires (poisson) pour l'annéé 2027 N°02/2026** — Cité universitaire 5 septembre Moknine · Biens/ Autres Fournitures · date limite **15/01/2027 12:00** · caution 180 DT · [Tender-105495](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105495) (source : HAICOP)
 
 ### Sfax
 
 - **صفقة التغذية الخاصة بمركبات الطفولة صفاقس 2027 للمرة الثانية** — COMMISSARIAT REGIONAL DES AFFAIRES DE LA FEMME ET DE LA FAMILLE DE SFAX · Biens/ Nourriture · date limite **28/01/2027 09:00** · caution 1 817 DT · [Tender-105450](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105450) (source : HAICOP)
 
+### Tunis
+
+- **Acquisition des tickets restaurants et des tickets services au profit du personnel de la TRAPSA** — Compagnie des Tranports par Pipe Lines au Sahara · Services/ Services · date limite **05/02/2027 10:00** · caution 13 000 DT · [Tender-105508](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105508) (source : HAICOP)
+
 ## Assurances (1)
 
-### Ben Arous
+### Béja
 
-- **رفع المياه المستعملة و تأمين عمليات تسريح المجاري لسنة 2027** — PRISON OUDHNA · Services/ Autres services · date limite **28/01/2027 10:00** · caution 1 500 DT · [Tender-105378](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105378) (source : HAICOP)
+- **CONTRAT DES ASSURANCES 2026-2027-2028** — Société Régionale de Transport Gouvernorat de Béjà · Services/ Services · date limite **31/12/2026 13:05** · caution 10 000 DT · [Tender-103331](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-103331) (source : HAICOP)
 
-## BTP / génie civil (30)
+## BTP / génie civil (33)
 
 ### Ariana
 
 - **Travaux de rénovation des équipements de climatisation centrale à la S2T** — Smart Tunisia Technoparks · Travaux/ Climatisation · date limite **29/01/2027 10:00** · caution 2 000 DT · [Tender-105408](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105408) (source : HAICOP)
 - **Travaux d'extensions aux écoles primaires, collèges et lycées à l'Ariana** — Commissariat régional de l'éducation d'Ariana · Travaux/ Génie Civil · date limite **01/02/2027 09:30** · caution 10 000 DT · [Tender-105436](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105436) (source : HAICOP)
+- **Travaux d'aménagements et d'entretiens aux lycées à l'Ariana** — Commissariat régional de l'éducation d'Ariana · Travaux/ Génie Civil · date limite **02/02/2027 09:30** · caution 19 000 DT · [Tender-105484](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105484) (source : HAICOP)
 
 ### Ben Arous
 
-- **Curage et entretien de reseaux des eaux pluviale** — Municipalité Fouchana · Travaux/ Ouvrages hydrauliques · date limite **28/01/2027 10:00** · caution 1 500 DT · [Tender-105382](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105382) (source : HAICOP)
+- **Fourniture et mise en place de clôtures grillagées** — Société d'Exploitation du Canal et Adduction des Eaux du Nord · Travaux/ Génie Civil · date limite **03/02/2027 10:00** · caution 8 000 DT · [Tender-105487](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105487) (source : HAICOP)
 - **Aménagement au sein de l’administration de la SOTUMAG : L’entrée principale de l’administration, la réception, la direction générale, les blocs sanitaires existants et les…** — Société Tunisienne des Marchés de Gros · Travaux/ Génie Civil · date limite **16/02/2027 10:00** · caution 2 000 DT · [Tender-105437](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105437) (source : HAICOP)
 - **« Travaux d’aménagement de la salle serveur au siège de la SO.TU.MA.G »** — Société Tunisienne des Marchés de Gros · Travaux/ Ascenseur · date limite **18/02/2027 10:00** · caution 3 000 DT · [Tender-105438](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105438) (source : HAICOP)
 
 ### Bizerte
 
-- **ا Travaux de réhabilitation du quartier d’Elhidhab olia Lot N2 dans la délégation d’Utique.** — Gouvernorat de Bizerte · Travaux/ Ascenseur · date limite **25/01/2027 10:00** · caution 13 000 DT · [Tender-105396](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105396) (source : HAICOP)
-- **Parachèvement des travaux de réhabilitation du Marche Central de la Ville de Menzel Bourguiba** — Gouvernorat de Bizerte · Travaux/ Ascenseur · date limite **26/01/2027 09:30** · caution 10 000 DT · [Tender-105398](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105398) (source : HAICOP)
+- **aménagement et entretien de l'ecole primaire SOHNOUN 02 -menzel bourguiba** — Commissariat régional de l'éducation de Bizerte · Travaux/ Génie Civil · date limite **28/01/2027 10:00** · caution 21 000 DT · [Tender-105476](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105476) (source : HAICOP)
 - **Remplacement de 08 poutres de roulements** — Société Tunisinne de Sidérurgie El Fouladh · Travaux/ Autres travaux · date limite **03/02/2027 11:00** · caution 12 000 DT · [Tender-105419](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105419) (source : HAICOP)
 
 ### Gabès
 
+- **AO 107 /2026 Travaux de réhabilitation de quartier Sidi Boulbeba-Commune Gabes-Gouvernorat de GABES** — Agence de Réhabilitation et de Rénovation Urbaine · Travaux/ VRD · date limite **28/01/2027 12:00** · caution 20 000 DT · [Tender-105499](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105499) (source : HAICOP)
 - **تهيئة و صيانة المؤسسات التربوية** — Commissariat régional de l'éducation de Gabes · Travaux/ Génie Civil · date limite **28/01/2027 09:00** · caution 13 500 DT · [Tender-105427](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105427) (source : HAICOP)
 
 ### Gafsa
 
 - **Travaux d'entretien de l'Ecole Préparatoire El Manzah – Gafsa** — Commissariat régional de l'éducation de Gafsa · Travaux/ Travaux de Rehabilitation · date limite **29/01/2027 09:30** · caution 12 000 DT · [Tender-105440](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105440) (source : HAICOP)
-- **TRAVAUX DE CONSTRUCTION DE LA BRIGADE DE LA PROTECTION CIVILE A MOULARES-GAFSA** — Office National de la Protection Civile · Travaux/ Ascenseur · date limite **12/02/2027 09:00** · caution 150 000 DT · [Tender-105394](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105394) (source : HAICOP)
+- **Travaux d'entretien au Lycée cité des jeunes - Gafsa** — Commissariat régional de l'éducation de Gafsa · Travaux/ Génie Civil · date limite **04/02/2027 09:30** · caution 20 000 DT · [Tender-105477](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105477) (source : HAICOP)
 
 ### Jendouba
 
 - **Réalisation des travaux du réseau extérieur d’assainissement des eaux usées de la ZI Jendouba Ertiaah** — Agence Foncière Industrielle · Travaux/ Autres travaux · date limite **08/02/2027 09:00** · caution 70 000 DT · [Tender-105432](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105432) (source : HAICOP)
+
+### Kairouan
+
+- **AO 109/2026 TRAVAUX DE REHABILITATION DU QUARTIER EL BATEN DÉLÉGATION DE KAIROUAN NORD GOUVERNORAT DE KAIROUAN** — Agence de Réhabilitation et de Rénovation Urbaine · Travaux/ VRD · date limite **04/02/2027 12:00** · caution 16 000 DT · [Tender-105505](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105505) (source : HAICOP)
 
 ### Kasserine
 
@@ -68,10 +77,6 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 
 - **Réfection électrique des deux unités de cathétérisme cardiaque au CHU FATTOUMA BOURGUIBA DE MONASTIR** — Hôpital Fattouma Bourguiba de Monastir · Travaux/ Autres travaux · date limite **29/01/2027 10:00** · caution 6 000 DT · [Tender-105423](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105423) (source : HAICOP)
 
-### Médenine
-
-- **تعهد هياكل الماء الصالح للشرب بكل من واد الطعام ووجه اللغاء وشعبة فاضل** — Commissariat Régional au Développement Agricole de Medenine · Travaux/ Autres travaux · date limite **20/01/2027 10:00** · caution 2 000 DT · [Tender-105402](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105402) (source : HAICOP)
-
 ### Nabeul
 
 - **برنامج تعصير الطرقات** — Municipalité de Kélibia · Travaux/ Revêtement routier · date limite **29/01/2027 11:00** · caution 30 000 DT · [Tender-105447](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105447) (source : HAICOP)
@@ -79,22 +84,20 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 
 ### Plusieurs gouvernorats
 
-- **Refonte et aménagement des LAN de l’ONPF pour l'année 2026** — Office National de la Propriété Foncière · Services/ Autres services · date limite **29/01/2027 10:00** · caution 800 DT · [Tender-105403](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105403) (source : HAICOP)
 - **peinture des bâtiments de la caisse** — Caisse Nationale de la Sécurité Sociale · Travaux/ Autres travaux · date limite **09/02/2027 10:00** · caution 9 998 DT · [Tender-105458](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105458) (source : HAICOP)
 
 ### Sfax
 
+- **AO 108 /2026 Travaux de réhabilitation du quartier Al KHALIJ dans la commune de Sfax** — Agence de Réhabilitation et de Rénovation Urbaine · Travaux/ VRD · date limite **28/01/2027 12:00** · caution 24 000 DT · [Tender-105500](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105500) (source : HAICOP)
 - **Travaux d'Aménagement de la deuxième tranche et équipements de la station de refoulement de la Zone Industrielle MAHRES dans le gouvernorat de SFAX (5ème fois)** — Agence Foncière Industrielle · Travaux/ Autres travaux · date limite **01/02/2027 09:00** · caution 70 000 DT · [Tender-105412](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105412) (source : HAICOP)
-
-### Siliana
-
-- **TRAVAUX DE REAMENAGEMENT ET ELARGISSEMENT DE LA BRIGADE DE PROTECTION CIVILE DE GAAFOUR.** — Office National de la Protection Civile · Travaux/ Ascenseur · date limite **02/02/2027 09:00** · caution 9 997 DT · [Tender-105381](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105381) (source : HAICOP)
-- **TRAVAUX DE REAMENAGEMENT ET ELARGISSEMENT DE LA BRIGADE DE PROTECTION CIVILE DE GAAFOUR.** — Office National de la Protection Civile · Travaux/ Ascenseur · date limite **09/02/2027 09:00** · caution 10 000 DT · [Tender-105401](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105401) (source : HAICOP)
+- **TRAVAUX D’ETANCHEIFICATION DU BASSIN DE DEBALLASTAGE N°02 DE LA TRAPSA (PHASE 2)** — Compagnie des Tranports par Pipe Lines au Sahara · Travaux/ Ascenseur · date limite **09/02/2027 10:00** · caution 6 000 DT · [Tender-105509](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105509) (source : HAICOP)
+- **أشغال تهيئة بالمركز القطاعي للجلود و الأحذية بصفاقس** — Agence Tunisienne de la Formation Professionnelle · Travaux/ Génie Civil · date limite **26/02/2027 10:00** · caution 3 500 000 DT · [Tender-105513](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105513) (source : HAICOP)
 
 ### Sousse
 
+- **programme extension des écoles primaires année 2026-tranche 3** — Commissariat régional de l'éducation de Sousse · Travaux/ Génie Civil · date limite **31/01/2027 10:00** · caution 4 700 DT · [Tender-105501](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105501) (source : HAICOP)
+- **اشغال تهيئة القسط الثاني من دار الثقافة بالقلعة الصغرى** — Gouvernorat de Sousse · Travaux/ Génie Civil · date limite **01/02/2027 10:00** · caution 12 000 DT · [Tender-105485](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105485) (source : HAICOP)
 - **Appel d'offre à procedures simplifiée N°1 /2026 : Travaux d'aménagement et d'entretien au siége de la recette des finances Sahloul Sousse** — Trésorerie Régionale des Finances Sousse 2 · Travaux/ Génie Civil · date limite **01/02/2027 10:00** · caution 2 000 DT · [Tender-105414](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105414) (source : HAICOP)
-- **TRAVAUX DE REAMENAGEMENT DE LA DIRECTION REGIONALE DE PROTECTION CIVILE SOUSSE )1 ER TRANCHE LE BLOC ADMINISTRATIF)** — Office National de la Protection Civile · Travaux/ Ascenseur · date limite **09/02/2027 09:00** · caution 30 000 DT · [Tender-105393](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105393) (source : HAICOP)
 
 ### Tunis
 
@@ -105,18 +108,27 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 
 - **Projet de création d'une école primaire à El Fahs** — Commissariat régional de l'éducation de Zaghouan · Travaux/ Génie Civil · date limite **26/01/2027 10:00** · caution 12 000 DT · [Tender-105421](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105421) (source : HAICOP)
 - **Projet d'extension des établissements d'enseignement du gouvernorat de Zaghouan pour l'année 2026** — Commissariat régional de l'éducation de Zaghouan · Travaux/ Génie Civil · date limite **27/01/2027 10:00** · caution 4 500 DT · [Tender-105452](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105452) (source : HAICOP)
+- **Projet d'entretien du lycée et du dortoir du lycée El Ghazali à Nadhour** — Commissariat régional de l'éducation de Zaghouan · Travaux/ Travaux de Rehabilitation · date limite **29/01/2027 10:00** · caution 12 000 DT · [Tender-105496](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105496) (source : HAICOP)
 
-## Électricité (2)
+## Électricité (4)
 
 ### Bizerte
 
 - **Fourniture d'éléments refroidis pour fours électriques** — Société Tunisinne de Sidérurgie El Fouladh · Biens/ Autres Fournitures · date limite **02/02/2027 11:00** · caution 7 400 DT · [Tender-105418](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105418) (source : HAICOP)
 
+### Le Kef
+
+- **ravaux de raccordement des périmètres irrigués au réseau électrique triphasé dans les délégations de Kalaat Senan et El Ksour** — Commissariat Régional au Développement Agricole du Kef · Travaux/ Electricité · date limite **03/02/2027 09:00** · caution 20 000 DT · [Tender-105504](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105504) (source : HAICOP)
+
+### Plusieurs gouvernorats
+
+- **طلب عروض عدد110/2026أشغال تنوير عمومي بحيي سيدي بولبابة بقابس و كتانة بكتانة من ولاية قابس 02 أقساط** — Agence de Réhabilitation et de Rénovation Urbaine · Travaux/ Electricité · date limite **04/02/2027 12:00** · caution 2 899 DT · [Tender-105506](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105506) (source : HAICOP)
+
 ### Tunis
 
-- **Acquisition de voiture de commandement, des voitures électriques, des voitures de service et des voitures d’intervention** — Office National de la Protection Civile · Biens/ Autres Fournitures · date limite **11/02/2027 09:00** · caution 11 000 DT · [Tender-105391](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105391) (source : HAICOP)
+- **Acquisition d'équipements de formation en auto-mécanique, tollerie et peinture pour CFA OUERDANINE** — Agence Tunisienne de la Formation Professionnelle · ? · date limite **09/02/2027 10:00** · caution 20 000 DT · [Tender-105475](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105475) (source : HAICOP)
 
-## Études / conseil (12)
+## Études / conseil (14)
 
 ### Ariana
 
@@ -149,18 +161,25 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 ### Tunis
 
 - **Appel à candidatures pour le choix de concepteurs pour le projet de construction d’une bibliothèque parlementaire à l’Assemblée des Représentants du Peuple** — Assemblée des Représentants du Peuple · Etudes/ Etude et maîtrise d'œuvre en ingénierie et architecture · date limite **20/01/2027 10:00** · [Tender-105416](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105416) (source : HAICOP)
+- **APPEL D'OFFRES 03-2026 BIS la sélection d'avocat ou de cabinet d'avocats professionnel pour représenter la TIA devant les tribunaux pour les années 2027-2028-2029** — INSTANCE TUNISIENNE DE L'INVESTISSEMENT · Services/ Autres services · date limite **25/01/2027 10:00** · [Tender-105482](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105482) (source : HAICOP)
 - **إقتناء تجهيزات للتكوين في الطلاء و معالجة الأسطح بمركز الإمتياز في مهن صناعة الطيران بالمغيرة** — Agence Tunisienne de la Formation Professionnelle · Biens/ Matériel · date limite **25/01/2027 10:00** · caution 2 000 DT · [Tender-105431](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105431) (source : HAICOP)
+- **اقتناء معدات تكوين في البناء المعدني لفائدة مركز التكوين والتدريب المهني بجبنيانة** — Agence Tunisienne de la Formation Professionnelle · Biens/ Matériel · date limite **26/01/2027 10:00** · caution 700 DT · [Tender-105510](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105510) (source : HAICOP)
 - **Réalisation du plan de formation au profit des cadres et agents de l'agence pour l'année 2026** — Agence de Promotion de l’Industrie et de l'Innovation · Etudes/ Formation · date limite **28/01/2027 10:00** · caution 956 DT · [Tender-105411](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105411) (source : HAICOP)
-- **اختيار عدد 02 محامين مباشرين أو شركة مهنية للمحاماة، من بين المرسّمين بجدول المحامين لسنوات 2027-2028-2029، لنيابة ولاية تونس والقيام بجميع الإجراءات القانونية في حقها والدفاع…** — Gouvernorat de Tunis · Services/ Services · date limite **28/01/2027 10:00** · [Tender-105392](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105392) (source : HAICOP)
 - **Étude de faisabilité pour la mise en place d’un système intégré de production et de valorisation de la luzerne dans les régions du Centre et du Sud.** — OFFICE NATIONAL DES FOURRAGES · Etudes/ Consultation et assistance juridique · date limite **02/02/2027 10:00** · [Tender-105460](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105460) (source : HAICOP)
+- **Plan de continuité des activités PCA** — Centre National de l'Informatique · Etudes/ Etudes de Conseils en Informatique · date limite **04/02/2027 10:00** · caution 1 200 DT · [Tender-105481](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105481) (source : HAICOP)
 
-## Habillement (1)
+## Fournitures de bureau (3)
+
+### National / non précisé
+
+- **إقتناء آثاث** — Ministère des affaires de la femme et de la famille · Biens/ Autres types de matériels · date limite **01/02/2027 10:00** · caution 1 196 DT · [Tender-105455](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105455) (source : HAICOP)
 
 ### Tunis
 
-- **Acquisition des Tenues de Travail par bons d’achat** — Caisse Nationale de la Sécurité Sociale · Biens/ Habillement · date limite **02/02/2027 12:00** · caution 24 550 DT · [Tender-105384](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105384) (source : HAICOP)
+- **اقتناء أثاث لفائدة جامعة تونس والمؤسسات الراجعة لها بالنظر** — Université de Tunis · Biens/ Autres Fournitures · date limite **31/12/2026 13:00** · caution 2 730 DT · [Tender-104698](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104698) (source : HAICOP)
+- **Papier de gainage** — Régie Nationale des Tabacs et des Allumettes · Biens/ Autres Fournitures · date limite **10/02/2027 10:00** · caution 11 000 DT · [Tender-105498](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105498) (source : HAICOP)
 
-## Informatique (3)
+## Informatique (6)
 
 ### Ariana
 
@@ -172,17 +191,12 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 
 ### Tunis
 
+- **maintenance matériel informatique** — Ministère de la justice · Services/ Maintenance · date limite **19/01/2027 10:00** · caution 630 DT · [Tender-105478](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105478) (source : HAICOP)
 - **Acquisition d'équipements réseaux** — Centre Informatique du Ministère des Finances. · Biens/ Matériels informatiques · date limite **27/01/2027 10:00** · caution 17 000 DT · [Tender-105439](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105439) (source : HAICOP)
+- **Maintenance de la plateforme FSI** — Centre National de l'Informatique · Services/ Maintenance · date limite **03/02/2027 10:00** · caution 4 000 DT · [Tender-105483](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105483) (source : HAICOP)
+- **اقتناء معدات إعلامية** — Agence Tunisienne de la Formation Professionnelle · Etudes/ Formation · date limite **10/02/2027 10:00** · caution 92 000 DT · [Tender-105511](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105511) (source : HAICOP)
 
-## Médical (11)
-
-### Ariana
-
-- **FOURNITURE, INSTALLATION ET MISE EN SERVICE D’ÉQUIPEMENTS MÉDICAUX POUR LE SERVICE CHIRURGIE CARDIO VASCULAIRE** — Hôpital Abderrahmane Mami de Pneumophistiologie · Biens/ Matériel Médical · date limite **20/01/2027 09:00** · caution 715 DT · [Tender-105379](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105379) (source : HAICOP)
-
-### Gafsa
-
-- **تزويد المستشفى الجهوي بقفصة افلام و مستلزمات قسم المخبر خلال سنة 2027** — Hopital Régional Houcine Bouzeiene de Gafsa · Biens/ Autres Fournitures · date limite **27/01/2027 10:00** · [Tender-105399](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105399) (source : HAICOP)
+## Médical (6)
 
 ### Médenine
 
@@ -192,12 +206,6 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 
 - **اقتناء تجهيزات طبية** — Office National de la Famille et de la Population · Biens/ Matériel Médical · date limite **29/01/2027 10:00** · caution 13 700 DT · [Tender-105453](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105453) (source : HAICOP)
 - **اقتناء مستلزمات طبية لفائدة قسم جراحة القلب والشرايين** — Hôpital Abderrahmane Mami de Pneumophistiologie · Biens/ Matériel Médical · date limite **01/02/2027 09:00** · caution 10 290 DT · [Tender-105434](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105434) (source : HAICOP)
-- **Acquisition matériel et mobilier médical** — Hopital Régional de Msaken · Biens/ Matériel Médical · date limite **01/02/2027 11:00** · caution 3 000 DT · [Tender-105405](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105405) (source : HAICOP)
-
-### Sousse
-
-- **اقتناء مستلزمات طبية لفائدة مختلف الأقسام الاستشفائية بالمستشفى الجامعي فرحات حشاد سوسة تبعا لفصول غير مثمرة وفصول جديدة بآجال مختصرة** — Hôpital Universitaire Farhat Hached Sousse · Biens/ Produits pharmaceutiques · date limite **09/01/2027 10:00** · caution 3 700 DT · [Tender-105375](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105375) (source : HAICOP)
-- **Acquisition dispositifs médicaux pour hémodialyse** — Hopital Régional de Msaken · Biens/ Autres Fournitures · date limite **30/01/2027 11:00** · caution 2 700 DT · [Tender-105387](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105387) (source : HAICOP)
 
 ### Tataouine
 
@@ -206,19 +214,32 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 ### Tunis
 
 - **APPEL D’OFFRE POUR L’APPROVISIONNEMENT DE L’HÔPITAL EN MILIEUX DE CULTURE** — Hôpital Aziza Othmana de Tunis · Biens/ Matériel Médical · date limite **20/01/2027 10:00** · caution 800 DT · [Tender-105410](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105410) (source : HAICOP)
-- **acquisition d'appareils pour les services de radiologie** — Caisse Nationale de la Sécurité Sociale · Biens/ Matériel Médical · date limite **04/02/2027 12:00** · caution 172 000 DT · [Tender-105395](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105395) (source : HAICOP)
+- **Equipements de laboratoire et banques du sang** — Ministère de la Santé Publique · Biens/ Matériel Médical · date limite **26/02/2027 09:30** · caution 221 000 DT · [Tender-105361](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105361) (source : HAICOP)
 
 ## Nettoyage / gardiennage (1)
 
-### National / non précisé
+### Ben Arous
 
-- **خدمات العناية بالمناطق الخضراء بالمنطقة السياحية من مفترق أغير الى مفترق تومانة مرورا بالمنطقة السياحية4** — Municipalité Jerba Midoune · Services/ Nettoyage · date limite **25/01/2027 10:00** · caution 1 000 DT · [Tender-105373](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105373) (source : HAICOP)
+- **A.O relatif à la réalisation des prestations de balayage et de nettoiement manuel à la Commune de Ben Arous** — Municipalité Ben Arous · Services/ Nettoyage · date limite **02/02/2027 10:00** · caution 4 999 DT · [Tender-105502](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105502) (source : HAICOP)
 
-## Transport / véhicules (4)
+## Transport / véhicules (7)
 
-### Médenine
+### Ariana
 
-- **fourniture des carburants** — Société Régionale de Transport de Médenine · Biens/ Autres Fournitures · date limite **29/01/2027 09:00** · caution 100 000 DT · [Tender-105404](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105404) (source : HAICOP)
+- **اقتناء معدات نقل** — Office de l'Aviation Civile et des Aéroports · Biens/ Matériels roulants · date limite **04/02/2027 10:00** · caution 37 300 DT · [Tender-105497](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105497) (source : HAICOP)
+
+### Kasserine
+
+- **اقتناء ازياء الشغل 2025 و2026** — Société Régionale de Transport Gouvernorat de Kasserine · Biens/ Habillement · date limite **01/02/2027 10:00** · caution 3 094 DT · [Tender-105490](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105490) (source : HAICOP)
+
+### Le Kef
+
+- **ddésignation d'un avocat pour la société regionale de transport kef pour les annees 2027-2028-2028** — Société Régionale de Transport Gouvernorat du Kef · Services/ Autres services · date limite **02/02/2027 10:00** · [Tender-105494](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105494) (source : HAICOP)
+
+### Sfax
+
+- **FOURNITURE DE MATERIEL ROULANT POUR LE TRANSPORT DES VOYAGEURS** — Société Régionale de Transport Gouvernorat de Sfax · Biens/ Matériel · date limite **05/02/2027 10:00** · caution 20 000 DT · [Tender-105512](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105512) (source : HAICOP)
+- **اقتناء قطع غيار لعتاد النقل من نوع " GOLDEN DRAGON"** — Société Régionale de Transport Gouvernorat de Sfax · Biens/ Autres Fournitures · date limite **09/02/2027 10:00** · caution 7 500 DT · [Tender-105503](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105503) (source : HAICOP)
 
 ### Sousse
 
@@ -227,27 +248,22 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 ### Tunis
 
 - **صبانة وتصليح السيارات الادارية وسيارات المصلحة والحافلات التابعة لولاية تونس** — Gouvernorat de Tunis · Services/ Transport / Déménage · date limite **04/01/2027 09:00** · caution 1 500 DT · [Tender-105430](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105430) (source : HAICOP)
-- **Fourniture de pièces de rechanges** — Société Nationale du Transport Inter Urbain · Biens/ Autres Fournitures · date limite **01/02/2027 10:00** · caution 25 100 DT · [Tender-105397](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105397) (source : HAICOP)
 
-## Autres (12)
+## Autres (14)
 
 ### Ben Arous
 
-- **ACQUISITION D'UNE NIVELEUSE** — Municipalité Fouchana · Biens/ Matériels roulants · date limite **01/02/2027 10:00** · caution 4 000 DT · [Tender-105380](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105380) (source : HAICOP)
 - **اقتناء معدات دارجة** — Société d'Exploitation du Canal et Adduction des Eaux du Nord · Biens/ Matériels roulants · date limite **02/02/2027 10:00** · caution 5 800 DT · [Tender-105406](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105406) (source : HAICOP)
-- **Expertise chaudière TV 3 de Rades A/B** — Société Tunisienne d’Electricité et de Gaz · Services/ Autres services · date limite **24/02/2027 09:00** · [Tender-105374](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105374) (source : HAICOP)
 
 ### Bizerte
 
 - **Confection et fourniture d'un bac d'acide de 15m en plastique avec une ossature métallique revêtue** — Société Tunisinne de Sidérurgie El Fouladh · Biens/ Autres Fournitures · date limite **11/02/2027 11:00** · caution 1 000 DT · [Tender-105377](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105377) (source : HAICOP)
+- **Fourniture de produits réfractaires** — Société Tunisinne de Sidérurgie El Fouladh · Biens/ Autres Fournitures · date limite **12/02/2027 11:00** · caution 11 600 DT · [Tender-105489](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105489) (source : HAICOP)
+- **Fourniture de câbles refroidis à l'eau** — Société Tunisinne de Sidérurgie El Fouladh · Biens/ Autres Fournitures · date limite **15/02/2027 11:00** · caution 3 000 DT · [Tender-105488](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105488) (source : HAICOP)
 
 ### Béja
 
-- **acquisition organes(moteur-boite vitesse)** — Société Régionale de Transport Gouvernorat de Béjà · Biens/ Autres Fournitures · date limite **05/02/2027 10:00** · caution 5 499 DT · [Tender-105400](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105400) (source : HAICOP)
-
-### Kasserine
-
-- **Acquisition d'azurant optique** — Société Nationale de la Cellulose et du Papier Alfa · Biens/ Fournitures · date limite **28/01/2027 10:00** · caution 9 500 DT · [Tender-105390](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105390) (source : HAICOP)
+- **Révision des Organes pour bus.** — Société Régionale de Transport Gouvernorat de Béjà · Biens/ Autres Fournitures · date limite **03/02/2027 10:00** · caution 8 800 DT · [Tender-105507](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105507) (source : HAICOP)
 
 ### National / non précisé
 
@@ -262,7 +278,10 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 - **AO-25-2026 relatif aux prestations d’organisation de réception officielles au profit de la Présidence de la République au titre de 2027** — Présidence de la République · Services/ Autres services · date limite **28/01/2027 10:00** · caution 3 000 DT · [Tender-105456](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105456) (source : HAICOP)
 - **Maintenance des équipements de stockage et de sécurité** — Centre Informatique du Ministère de la Santé Publique · Services/ Autres services · date limite **29/01/2027 10:00** · caution 3 500 DT · [Tender-105422](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105422) (source : HAICOP)
 - **إقتناء الواقي الذكري** — Office National de la Famille et de la Population · Biens/ Autres Fournitures · date limite **02/02/2027 10:00** · caution 6 000 DT · [Tender-105457](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105457) (source : HAICOP)
+- **Triacétine** — Régie Nationale des Tabacs et des Allumettes · Biens/ Autres Fournitures · date limite **09/02/2027 10:00** · caution 7 000 DT · [Tender-105493](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105493) (source : HAICOP)
+- **إقتناء تجهيزات مركز الإنذار المبكر** — Office National de la Protection Civile · Biens/ Matériel · date limite **15/02/2027 09:00** · caution 7 500 DT · [Tender-105479](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105479) (source : HAICOP)
 - **« la Fourniture de deux (02) vannes de régulation de pression (PCV) de dimensions 8’’ class 600 pour les stations de Bizerte et de Radès ».** — Société de Transport d Hydrocarbures par Pipes Lines · Biens/ Autres Fournitures · date limite **15/02/2027 10:00** · caution 3 000 DT · [Tender-105445](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105445) (source : HAICOP)
+- **ACQUISITION DES ÉQUIPEMENTS SPÉCIFIQUES INDIVIDUELS POUR LA DEUXIEME FOIS** — Office National de la Protection Civile · Biens/ Autres Fournitures · date limite **16/02/2027 09:00** · caution 6 000 DT · [Tender-105480](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105480) (source : HAICOP)
 
 ---
 Source : HAICOP — Haute Instance de la Commande Publique (www.marchespublics.gov.tn).

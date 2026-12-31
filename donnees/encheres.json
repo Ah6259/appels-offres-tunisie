@@ -1,19 +1,6 @@
 {
  "source": "Douane tunisienne - https://www.douane.gov.tn/ventes-aux-encheres-publiques/",
  "ventes": {
-  "Vente-c9f0e3b33d": {
-   "id": "Vente-c9f0e3b33d",
-   "date_publication": "2026-10-16",
-   "bureau": "Bureau régional des douanes de Médenine",
-   "objet": "Avis de vente aux enchères sous plis fermés N°14/2026 de diverses marchandises.",
-   "date_limite": "2026-10-31",
-   "heure": "",
-   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/10/2026-10-16_AV_OP_Médenine_N°14-2026.pdf",
-   "lien_cahier": "",
-   "gouvernorat": "Médenine",
-   "source": "Douane tunisienne",
-   "lu_le": "2026-10-17 10:11"
-  },
   "Vente-631e2c7a5d": {
    "id": "Vente-631e2c7a5d",
    "date_publication": "",
@@ -715,13 +702,65 @@
    "gouvernorat": "Monastir",
    "source": "Douane tunisienne",
    "lu_le": "2026-12-30 13:44"
+  },
+  "Vente-df195a1884": {
+   "id": "Vente-df195a1884",
+   "date_publication": "",
+   "bureau": "Bureau frontalier des douanes Bouchebka",
+   "objet": "Avis de vente sous pli fermé n° 2026/07 – Bouchebka",
+   "date_limite": "2027-01-14",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-30_AV_OP_BF_BOUCHEBKA_N°07-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "National / non précisé",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-31 14:01"
+  },
+  "Vente-27ab2c0cb5": {
+   "id": "Vente-27ab2c0cb5",
+   "date_publication": "",
+   "bureau": "Bureau frontalier des douanes de Tabarka",
+   "objet": "Avis de vente sous pli fermé n° 2026/25 au plus offrant portant sur un (01) lot composé de deux (02) mulets.",
+   "date_limite": "2027-01-04",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-30_AV_OP_BF_TABARKA_N°25-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Jendouba",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-31 14:01"
+  },
+  "Vente-30cdbff5ed": {
+   "id": "Vente-30cdbff5ed",
+   "date_publication": "",
+   "bureau": "Bureau frontalier des douanes de Rades",
+   "objet": "Avis de vente sous pli fermé n° 2026/20 au plus offrant portant sur vingt (20) lots de marchandises diverses.",
+   "date_limite": "2027-01-15",
+   "heure": "12:00",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-30_AV_OP_BF_RADES_N°20-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Ben Arous",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-31 14:01"
+  },
+  "Vente-d430e4f44d": {
+   "id": "Vente-d430e4f44d",
+   "date_publication": "",
+   "bureau": "Bureau frontalier des douanes de Tabarka",
+   "objet": "Avis de vente sous pli fermé n° 2026/24 portant, pour la première fois, sur une quantité de viande provenant de l’abattage de trente et un (31) caprins et de huit (08) ovins mâles, à l’abattoir municipal contrôlé de Tabarka.",
+   "date_limite": "2027-01-24",
+   "heure": "",
+   "lien_avis": "https://www.douane.gov.tn/wp-content/uploads/2026/12/2026-12-30_AV_OP_BF_TABARKA_N°24-2026.pdf",
+   "lien_cahier": "",
+   "gouvernorat": "Jendouba",
+   "source": "Douane tunisienne",
+   "lu_le": "2026-12-31 14:01"
   }
  },
- "lignes_lues": 54,
- "derniere_lecture_reussie": "2026-12-30 13:44",
+ "lignes_lues": 58,
+ "derniere_lecture_reussie": "2026-12-31 14:01",
  "statut_source": {
   "etat": "ok",
-  "depuis": "2026-12-30 13:44",
+  "depuis": "2026-12-31 14:01",
   "raison": ""
  }
 }
