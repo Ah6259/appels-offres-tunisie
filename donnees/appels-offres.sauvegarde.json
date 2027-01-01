@@ -41789,19 +41789,19 @@
    "gouvernorat": "Bizerte"
   }
  },
- "mis_a_jour": "2026-12-31 14:01",
+ "mis_a_jour": "2027-01-01 15:07",
  "dernier_passage": {
-  "date": "2026-12-31 14:01",
-  "liste_ok": true,
-  "lus": 40,
-  "echecs": 0,
+  "date": "2027-01-01 15:07",
+  "liste_ok": false,
+  "lus": 0,
+  "echecs": 40,
   "formats_inconnus": 0,
-  "reussi": true
+  "reussi": false
  },
  "derniere_lecture_reussie": "2026-12-31 14:01",
  "statut_source": {
-  "etat": "ok",
-  "depuis": "2026-12-31 14:01",
-  "raison": ""
+  "etat": "panne",
+  "depuis": "2027-01-01 15:07",
+  "raison": "liste des appels d'offres illisible ou presque vide (0 numéros au lieu de 40) ; 40 fiches injoignables"
  }
 }

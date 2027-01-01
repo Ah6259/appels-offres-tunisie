@@ -1,6 +1,6 @@
 # Appels d'offres publics — Tunisie
 
-Publiés entre le 29/12/2026 et le 31/12/2026 · 92 appels d'offres encore ouverts · mis à jour le 31/12/2026 à 14:01
+Publiés entre le 29/12/2026 et le 31/12/2026 · 90 appels d'offres encore ouverts · mis à jour le 01/01/2027 à 15:07
 
 _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fiche officielle fait foi. Cahier des charges à retirer sur TUNEPS._
 
@@ -17,12 +17,6 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 ### Tunis
 
 - **Acquisition des tickets restaurants et des tickets services au profit du personnel de la TRAPSA** — Compagnie des Tranports par Pipe Lines au Sahara · Services/ Services · date limite **05/02/2027 10:00** · caution 13 000 DT · [Tender-105508](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105508) (source : HAICOP)
-
-## Assurances (1)
-
-### Béja
-
-- **CONTRAT DES ASSURANCES 2026-2027-2028** — Société Régionale de Transport Gouvernorat de Béjà · Services/ Services · date limite **31/12/2026 13:05** · caution 10 000 DT · [Tender-103331](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-103331) (source : HAICOP)
 
 ## BTP / génie civil (33)
 
@@ -168,7 +162,7 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 - **Étude de faisabilité pour la mise en place d’un système intégré de production et de valorisation de la luzerne dans les régions du Centre et du Sud.** — OFFICE NATIONAL DES FOURRAGES · Etudes/ Consultation et assistance juridique · date limite **02/02/2027 10:00** · [Tender-105460](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105460) (source : HAICOP)
 - **Plan de continuité des activités PCA** — Centre National de l'Informatique · Etudes/ Etudes de Conseils en Informatique · date limite **04/02/2027 10:00** · caution 1 200 DT · [Tender-105481](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105481) (source : HAICOP)
 
-## Fournitures de bureau (3)
+## Fournitures de bureau (2)
 
 ### National / non précisé
 
@@ -176,7 +170,6 @@ _Source : HAICOP (www.marchespublics.gov.tn). Résumé indicatif : seule la fich
 
 ### Tunis
 
-- **اقتناء أثاث لفائدة جامعة تونس والمؤسسات الراجعة لها بالنظر** — Université de Tunis · Biens/ Autres Fournitures · date limite **31/12/2026 13:00** · caution 2 730 DT · [Tender-104698](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104698) (source : HAICOP)
 - **Papier de gainage** — Régie Nationale des Tabacs et des Allumettes · Biens/ Autres Fournitures · date limite **10/02/2027 10:00** · caution 11 000 DT · [Tender-105498](https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105498) (source : HAICOP)
 
 ## Informatique (6)
