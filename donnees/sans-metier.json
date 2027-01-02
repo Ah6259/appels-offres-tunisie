@@ -1,8 +1,48 @@
 {
  "maj": "2027-01-02",
  "explication": "Éléments lus par le robot mais rangés dans aucune catégorie (gardés 120 jours) : une routine y cherche les thèmes qui reviennent (règle commune § 40).",
- "nombre": 226,
+ "nombre": 235,
  "elements": [
+  {
+   "cle": "Tender-105530",
+   "texte": "Fourniture et montage de débitmètres électromagnétiques à insertion",
+   "type_commande": "Biens/ Matériels Hydrauliques",
+   "acheteur": "Société d'Exploitation du Canal et Adduction des Eaux du Nord",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105528",
+   "texte": "Acquisition et installation des systèmes d'alarme dans les centres de distribution et les bureaux de Poste",
+   "type_commande": "Biens/ Autres Fournitures",
+   "acheteur": "Office national de la Poste - Tunisie Poste",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105526",
+   "texte": "RÉPARATION DES BOÎTES DE VITESSE VOLVO B11R (TYPE I-SHIFT",
+   "type_commande": "Services/ Maintenance",
+   "acheteur": "Société Nationale du Transport Inter Urbain",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105516",
+   "texte": "Annonce d'un appel d'offre de Service des Architectes pour l'année 2027",
+   "type_commande": "Services/ Autres services",
+   "acheteur": "Direction régionale de la santé publique de Mahdia",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105514",
+   "texte": "Annonce d'un appel d'offre de Service des Ingénieurs pour l'année 2027",
+   "type_commande": "Services/ Services",
+   "acheteur": "Direction régionale de la santé publique de Mahdia",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
   {
    "cle": "Tender-105507",
    "texte": "Révision des Organes pour bus.",
@@ -52,6 +92,30 @@
    "dernier_vu": "2027-01-02"
   },
   {
+   "cle": "Tender-105474",
+   "texte": "Entretien et réparation de la flotte automobile de l'Agence de la Promotion de l'Industrie et de l'Innovation",
+   "type_commande": "Services/ Maintenance",
+   "acheteur": "Agence de Promotion de l’Industrie et de l'Innovation",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105464",
+   "texte": "Remplacement du ballon dessaleur 01V6 de l'unité Topping",
+   "type_commande": "Biens/ Autres Fournitures",
+   "acheteur": "Société Tunisienne des Industries de Raffinage",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105462",
+   "texte": "acquisition du matériel roulant",
+   "type_commande": "Biens/ Matériels roulants",
+   "acheteur": "Caisse Nationale de la Sécurité Sociale",
+   "premier_vu": "2027-01-02",
+   "dernier_vu": "2027-01-02"
+  },
+  {
    "cle": "Tender-105457",
    "texte": "إقتناء الواقي الذكري",
    "type_commande": "Biens/ Autres Fournitures",
@@ -89,6 +153,14 @@
    "type_commande": "Services/ Autres services",
    "acheteur": "Centre Informatique du Ministère de la Santé Publique",
    "premier_vu": "2026-12-29",
+   "dernier_vu": "2027-01-02"
+  },
+  {
+   "cle": "Tender-105420",
+   "texte": "Renouvellement de la solution XDR pour une durée de 3 ans",
+   "type_commande": "Services/ Services",
+   "acheteur": "Société Tunisienne des Industries de Raffinage",
+   "premier_vu": "2027-01-02",
    "dernier_vu": "2027-01-02"
   },
   {
