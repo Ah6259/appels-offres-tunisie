@@ -1363,5 +1363,15 @@ for (const f of ["abonnement/index.html", "ar/abonnement/index.html"]) {
   check(`cloche d'alerte : elle bouge sur toutes les pages (§ 19) ${fixes.slice(0, 3).join(" ")}`, !fixes.length && /\.cloche-vibre\{[^}]*animation:cloche-secoue[^}]*infinite/.test(css)
     && /prefers-reduced-motion:reduce\)\{\.cloche-vibre\{animation:none/.test(css));
 }
+// 02/01/2027 : toucher « ع » ou « Cette page en arabe » ramenait au français (le choix n'était pas gardé ; les tests ne regardaient que l'adresse)
+{ const J9 = JSDOM, pj = lire("assets/page.js");
+  const essai = (choix, clic) => { const w = new J9('<!doctype html><html lang="fr" data-langue-fixe="fr" data-autre-langue="ar/x/" data-racine="" data-site=""><body data-page="x"><header id="entete"></header><p class="autre-langue"><a href="/ar/x/" hreflang="ar">ع</a></p><footer id="pied"></footer></body></html>',
+      { url: "https://essai.test/x/", referrer: "https://essai.test/", runScripts: "outside-only" }).window;
+    w.allerVers = () => {}; w.matchMedia = w.matchMedia || (() => ({ matches: false, addEventListener() {}, addListener() {} })); w.localStorage.setItem("langue", choix);
+    try { w.eval(pj); w.document.dispatchEvent(new w.Event("DOMContentLoaded")); } catch (e) {}
+    if (clic) { const a = w.document.querySelector(clic); if (!a) return "pas de lien"; a.addEventListener("click", e => e.preventDefault()); a.dispatchEvent(new w.MouseEvent("click", { bubbles: true, cancelable: true })); w.document.dispatchEvent(new w.Event("DOMContentLoaded")); }
+    const r = w.localStorage.getItem("langue"); w.close(); return r; };
+  const r = [essai("fr", ".autre-langue a"), essai("fr", ".langue"), essai("ar", "")];
+  check("langue : le choix est gardé quand on touche le lien du bas ou le bouton, et une page que l'on quitte ne l'efface pas (" + r.join(", ") + ")", r.every(x => x === "ar")); }
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);

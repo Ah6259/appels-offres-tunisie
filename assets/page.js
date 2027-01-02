@@ -16,9 +16,17 @@
   langue = gardee || ((navigator.language || "").startsWith("ar") ? "ar" : "fr");
   const demande = new URLSearchParams(location.search).get("lang");
   if (demande === "ar" || demande === "fr") langue = demande;
+  // janvier 2027 : le choix de langue est GARDÉ avant d'ouvrir l'autre adresse (bouton du haut ET lien « Cette page en arabe » du bas) ; sinon la page
+  // arabe lisait l'ancien choix et renvoyait le visiteur au français. Une page que l'on quitte (« partie ») ne réécrit plus jamais ce choix.
+  let partie = false;
+  ["click", "auxclick"].forEach(ev => document.addEventListener(ev, e => {
+    const a = e.target && e.target.closest ? e.target.closest("a[hreflang]") : null;
+    if (a && a.host === location.host && /^(fr|ar)$/.test(a.hreflang)) { partie = a.hreflang !== html.lang; try { localStorage.setItem("langue", a.hreflang); } catch (x) {} }
+  }, true));
   const aller = (l) => {                                          // autre adresse de la même page, mêmes paramètres, même ancre
     const q = new URLSearchParams(location.search); q.delete("lang");
     const u = html.dataset.autreLangue + (q.toString() ? "?" + q : "") + location.hash;
+    partie = true;
     if (window.allerVers) return window.allerVers(u);            // pour les tests
     try { location.replace(u); } catch (e) {}
   };
@@ -100,7 +108,7 @@
   function appliquer(l) {
     if (FIXE) l = FIXE;                                           // page à une langue : jamais changée sur place
     html.lang = l; html.dir = l === "ar" ? "rtl" : "ltr";
-    try { localStorage.setItem("langue", l); } catch (e) {}
+    if (!partie) try { localStorage.setItem("langue", l); } catch (e) {}
     cadre();
     document.dispatchEvent(new Event("langue"));
   }
