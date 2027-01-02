@@ -822,5 +822,46 @@ try:
 finally:
     _ur.urlopen, R.PAUSE = _vrai_ouvrir, _vraie_pause
 
+# =========================================================== C. relais du PC (02/01/2027)
+print("C. Portail fermé à GitHub, lu par le PC d'Ahmed")
+def passage_relais(lecture_pc, *options, ids=()):
+    """Lance lire_haicop.main() sur un petit fichier temporaire, réseau simulé ; renvoie (code, données, fiches demandées)."""
+    garde = {k: getattr(R, k) for k in ("DOSSIER_DONNEES", "FICHIER_JSON", "FICHIER_MD", "liste_recente", "lire_fiche")}
+    demandes, argv = [], sys.argv
+    with tempfile.TemporaryDirectory(prefix="ao-relais-") as tmp:
+        R.DOSSIER_DONNEES, R.FICHIER_JSON, R.FICHIER_MD = tmp, os.path.join(tmp, "a.json"), os.path.join(tmp, "j.md")
+        d = donnees(NORMALES, lecture=lecture_pc)
+        d["lecture_pc"] = lecture_pc
+        ecrire_json(R.FICHIER_JSON, d)
+        R.liste_recente = lambda n: list(ids)
+        def faux(tid):
+            demandes.append(tid)
+            if not ids:
+                raise OSError("timed out")
+            return fiche(R.numero(tid)), 200
+        R.lire_fiche = faux
+        sys.argv = ["lire_haicop.py", "--max", "10", *options]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                code = R.main()
+            with open(R.FICHIER_JSON, encoding="utf-8") as f:
+                return code, json.load(f), demandes
+        finally:
+            sys.argv = argv
+            for k, v in garde.items():
+                setattr(R, k, v)
+il_y_a = lambda h: (dt.datetime.now() - dt.timedelta(hours=h)).strftime("%Y-%m-%d %H:%M")
+hier = il_y_a(20)
+code, d, dem = passage_relais(hier)
+check("PC a lu hier, GitHub bloqué : pas de panne, aucune fiche demandée, date de lecture du PC gardée",
+      code == 0 and d["statut_source"]["etat"] == "ok" and not dem and d["derniere_lecture_reussie"] == hier)
+code, d, dem = passage_relais(il_y_a(60))
+check("PC muet depuis plus de 2 jours, GitHub bloqué : vraie panne signalée", code == 1 and d["statut_source"]["etat"] == "panne")
+NEUFS = [f"Tender-{107000 + k}" for k in range(10)]
+code, d, dem = passage_relais(hier, ids=NEUFS)
+check("portail rouvert à GitHub : il relit tout seul", code == 0 and len(dem) == 10 and d["derniere_lecture_reussie"] > hier and d["lecture_pc"] == hier)
+code, d, dem = passage_relais("", "--pc", ids=NEUFS)
+check("lecture du PC : notée dans lecture_pc", code == 0 and d["lecture_pc"] == d["derniere_lecture_reussie"])
+
 print(f"\n{total - erreurs}/{total} scénarios réussis" + (f" — {erreurs} ÉCHEC(S) : ne pas publier." if erreurs else " — tout est bon."))
 sys.exit(1 if erreurs else 0)

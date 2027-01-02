@@ -55,6 +55,11 @@ DOSSIER_DONNEES = os.path.join(os.path.dirname(ICI), "donnees")
 FICHIER_JSON = os.path.join(DOSSIER_DONNEES, "appels-offres.json")
 FICHIER_MD = os.path.join(DOSSIER_DONNEES, "du-jour.md")
 
+# 02/01/2027 (accord d'Ahmed) : depuis le 01/01 le portail ne répond plus à GitHub, mais il s'ouvre depuis la Tunisie. Le PC d'Ahmed le lit
+# une fois par jour (projets-ahmed, outils communs/taches-pc/sources_tn_pc.py, option --pc). GitHub l'essaie encore UNE fois ; s'il ne
+# répond pas et que le PC l'a lu depuis moins de PC_HEURES heures, ce n'est pas une panne.
+PC_HEURES = 48
+
 _derniere_requete = [0.0]
 
 
@@ -439,11 +444,21 @@ def ecrire_du_jour(cache, jours):
     return len(choisis)
 
 
+def lu_par_le_pc(cache, maintenant=None):
+    """Vrai si le PC d'Ahmed a réussi la lecture depuis moins de PC_HEURES heures."""
+    try:
+        le = dt.datetime.strptime(str(cache.get("lecture_pc") or ""), "%Y-%m-%d %H:%M")
+    except ValueError:
+        return False
+    return (maintenant or dt.datetime.now()) - le < dt.timedelta(hours=PC_HEURES)
+
+
 # ------------------------------------------------------- programme
 def main():
     p = argparse.ArgumentParser(description="Lit les appels d'offres récents de la HAICOP.")
     p.add_argument("--max", type=int, default=30, help="nombre maximum de fiches à lire (défaut 30)")
     p.add_argument("--jours", type=int, default=3, help="du-jour.md : publiés ces N derniers jours (défaut 3)")
+    p.add_argument("--pc", action="store_true", help="lecture faite depuis le PC d'Ahmed (notée dans lecture_pc)")
     a = p.parse_args()
 
     if hasattr(sys.stdout, "reconfigure"):
@@ -457,8 +472,14 @@ def main():
         ao["gouvernorat"] = classer_gouvernorat(ao)
 
     print("1) Liste des appels d'offres récents…")
-    ids = ids_liste = liste_avec_reprise(max(a.max, 1), max(1, int(0.3 * a.max)))
-    if len(ids) < max(1, int(0.3 * a.max)) and connus:
+    minimum = max(1, int(0.3 * a.max))
+    pc = not a.pc and lu_par_le_pc(cache)
+    ids = ids_liste = liste_recente(max(a.max, 1)) if pc else liste_avec_reprise(max(a.max, 1), minimum)
+    relais = pc and len(ids) < minimum
+    if relais:
+        ids = []
+        print(f"  portail fermé à GitHub ; déjà lu par le PC le {cache['lecture_pc']} : rien d'autre à lire ici")
+    elif len(ids) < minimum and connus:
         # Plan B : remonter les numéros à partir du plus grand déjà connu
         dernier = max(numero(k) for k in connus)
         print(f"  plan B : on essaie les numéros après Tender-{dernier}")
@@ -498,7 +519,7 @@ def main():
     raisons = []
     if formats and formats >= lus:
         raisons.append(f"format des fiches changé ({formats} fiches illisibles)")
-    if not liste_ok and lus == 0:
+    if not liste_ok and lus == 0 and not relais:
         raisons.append("liste des appels d'offres illisible ou presque vide"
                        f" ({len(ids_liste)} numéros au lieu de {a.max})")
     if echecs >= 3 and echecs > lus:
@@ -508,8 +529,12 @@ def main():
     ancien = cache.get("statut_source") or {}
     cache["dernier_passage"] = {"date": maintenant, "liste_ok": liste_ok, "lus": lus, "echecs": echecs,
                                 "formats_inconnus": formats, "reussi": reussi}
-    if reussi:
+    if relais:
+        cache["statut_source"] = {"etat": "ok", "depuis": cache["lecture_pc"], "raison": ""}   # la vraie date de lecture reste celle du PC
+    elif reussi:
         cache["derniere_lecture_reussie"] = maintenant
+        if a.pc:
+            cache["lecture_pc"] = maintenant
         cache["statut_source"] = {"etat": "ok", "depuis": maintenant, "raison": ""}
     else:
         depuis = ancien.get("depuis") if ancien.get("etat") == "panne" else maintenant
