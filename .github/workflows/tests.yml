@@ -4,7 +4,7 @@ name: tests
 on:
   push:
     branches: [main, "entretien-tests/**"]
-    paths-ignore: ["**.md"]
+    paths-ignore: ["**.md", "donnees/**"]   # données seules (PC ou robot) : pages pas encore refaites, maj.yml les teste
   pull_request:
     paths-ignore: ["**.md"]
   workflow_dispatch:
