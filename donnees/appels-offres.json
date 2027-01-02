@@ -42893,11 +42893,11 @@
    "gouvernorat": "Tunis"
   }
  },
- "mis_a_jour": "2027-01-02 20:06",
+ "mis_a_jour": "2027-01-02 20:07",
  "dernier_passage": {
-  "date": "2027-01-02 20:06",
-  "liste_ok": true,
-  "lus": 36,
+  "date": "2027-01-02 20:07",
+  "liste_ok": false,
+  "lus": 0,
   "echecs": 0,
   "formats_inconnus": 0,
   "reussi": true
